@@ -16,8 +16,9 @@ Each entry is one Markdown file. The front matter holds the facts the site shows
 1. Fork the repository and create a branch, for example `add-my-tool`.
 2. Copy the closest existing file in the matching folder as a template.
 3. Fill in the front matter (see below) and write a short body.
-4. Run the validator: `node website/scripts/validate.mjs`. It must pass.
-5. Open a pull request. Describe what the resource does and why it belongs in the catalog.
+4. Run the validator: `npm --prefix website run validate`. It must pass. The pre-commit hook runs the same check.
+5. Preview the site locally if you changed the layout or data: `npm --prefix website run dev`.
+6. Open a pull request. Describe what the resource does and why it belongs in the catalog.
 
 ## Front matter
 
@@ -32,9 +33,38 @@ Required for every kind:
 
 Kind-specific fields are checked by the validator. Copy an existing file to see them, for example:
 
-- Skills: `repo`, `skillPath`, `setup` (install methods).
+- Skills: `repo`, `skillBundle` (optional), and `setup` with `docs` and `methods`. Each method needs `id`, `label`, `kind` (for example `plugin`) and `steps`, where each step has `run` and an optional `note`.
 - Agents: `emoji`, `author`, `opening`, `questions`.
-- MCP servers and tools: `vendor`, `repo`, `docs`, `pricing` or `setup`.
+- MCP servers: `vendor`, `trust` (`official`, `verified` or `community`), `transports` (`stdio`, `http` or `sse`), `auth`, `setup`, `server` (with `command` or `url`) and `tools`.
+- Tools: `vendor`, `deployment` (`self-hosted`, `hosted` or `hybrid`), `languages`, `pricing` and `why`.
+
+Copy a real file that matches your kind, such as `contents/skills/workflows/superpowers.md`, rather than writing the structure from memory.
+
+## Review checklist
+
+Before you open the pull request, confirm:
+
+- [ ] The file is in the folder that matches its `category`.
+- [ ] `npm --prefix website run validate` passes.
+- [ ] Every link resolves and points to the project's own repository or documentation.
+- [ ] Install commands match the project's current README.
+- [ ] The body explains the resource in your own words and is at least 60 characters long.
+- [ ] No secrets, tokens or personal paths appear anywhere in the file.
+
+## Updating or removing an entry
+
+- To fix facts, edit the file and say in the pull request which source you checked.
+- To remove an entry, open a pull request that explains why: the repository is gone, archived with no successor, or the maintainer asked.
+- Changing `tier` is an editorial decision. Explain the reason in the pull request.
+
+## Local setup
+
+Requires Node.js 22 or later.
+
+```bash
+npm --prefix website ci
+npm --prefix website run validate
+```
 
 ## Quality bar
 
