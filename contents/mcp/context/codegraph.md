@@ -6,6 +6,13 @@ summary: "Indexes a codebase into a local symbol graph across 30+ languages. Exp
 tags: ["code-graph", "indexing", "mcp", "codebase"]
 added: 2026-12-20
 tier: reliable
+vendor: "colbymchenry"
+trust: official
+transports: ["stdio"]
+auth: none
+setup: {"methods": [{"id": "npm", "label": "npm", "kind": "package", "steps": [{"run": "npm install -g @colbymchenry/codegraph"}, {"run": "codegraph init", "note": "Run inside the project to build its index."}]}]}
+server: {"name": "codegraph", "command": "codegraph", "args": ["serve", "--mcp"]}
+tools: [{"name": "codegraph_explore", "description": "Returns relevant symbols with their source and call paths in one call."}]
 license: MIT
 docs: "https://colbymchenry.github.io/codegraph/"
 ---

@@ -6,6 +6,11 @@ summary: "Keeps context across Claude Code sessions by recording earlier work an
 tags: ["memory", "sessions", "search", "claude-code"]
 added: 2026-12-20
 tier: reliable
+vendor: "thedotmack"
+deployment: self-hosted
+languages: ["TypeScript"]
+pricing: "Free; optional $12/month cloud sync"
+why: "Records earlier Claude Code work and searches past sessions by meaning, so a new session can pick up earlier context."
 license: Apache-2.0
 docs: "https://github.com/thedotmack/claude-mem"
 ---

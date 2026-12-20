@@ -6,6 +6,11 @@ summary: "Status line for Claude Code showing model, git branch, context use, ra
 tags: ["status-line", "context", "usage", "plugin"]
 added: 2026-12-20
 tier: reliable
+vendor: "jarrodwatts"
+deployment: self-hosted
+languages: ["TypeScript"]
+pricing: "Free (MIT)"
+why: "Adds a live status line to Claude Code showing context use, rate limits, running tools and todos."
 license: MIT
 docs: "https://github.com/jarrodwatts/claude-hud"
 ---

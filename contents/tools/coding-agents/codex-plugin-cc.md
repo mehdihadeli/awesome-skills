@@ -7,6 +7,10 @@ summary: "Runs Codex inside Claude Code for standard and adversarial review, del
 tags: ["codex", "review", "delegation", "plugin"]
 added: 2026-12-20
 tier: reliable
+deployment: hosted
+languages: ["JavaScript"]
+pricing: "Free plugin; needs ChatGPT plan or API key"
+why: "Runs Codex reviews and delegated tasks from inside Claude Code, so you can get a second agent's review without switching tools."
 docs: "https://github.com/openai/codex-plugin-cc"
 ---
 

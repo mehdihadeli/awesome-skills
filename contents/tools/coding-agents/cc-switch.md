@@ -6,6 +6,11 @@ summary: "Desktop manager that switches providers and settings for Claude Code, 
 tags: ["provider-switching", "desktop", "configuration", "multi-agent"]
 added: 2026-12-20
 tier: reliable
+vendor: "farion1231"
+deployment: self-hosted
+languages: ["Rust", "TypeScript"]
+pricing: "Free (MIT)"
+why: "Switches providers and settings for several coding agents from one desktop app, instead of editing each agent's config by hand."
 license: MIT
 docs: "https://ccswitch.io/"
 ---

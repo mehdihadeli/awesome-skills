@@ -6,6 +6,11 @@ summary: "A board for planning agent work, reviewing diffs and opening pull requ
 tags: ["kanban", "orchestration", "pull-requests", "agents"]
 added: 2026-12-20
 tier: reliable
+vendor: "BloopAI"
+deployment: self-hosted
+languages: ["Rust", "TypeScript"]
+pricing: "See project site"
+why: "Board for planning agent work and reviewing diffs before opening pull requests. The project has announced it is sunsetting."
 docs: "https://vibekanban.com/docs"
 ---
 

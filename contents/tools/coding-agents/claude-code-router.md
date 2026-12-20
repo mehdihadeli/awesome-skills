@@ -6,6 +6,11 @@ summary: "Routes Claude Code and other agent requests to chosen model providers,
 tags: ["router", "providers", "failover", "gateway"]
 added: 2026-12-20
 tier: reliable
+vendor: "musistudio"
+deployment: self-hosted
+languages: ["TypeScript"]
+pricing: "Free (MIT)"
+why: "Sends Claude Code requests to other model providers with failover, so non-Anthropic models work in the same workflow."
 license: MIT
 docs: "https://ccrdesk.top/"
 ---

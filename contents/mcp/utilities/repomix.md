@@ -7,6 +7,12 @@ summary: "Packs a repository into one AI-friendly file. Its MCP tools pack local
 tags: ["repository", "packing", "context", "export"]
 added: 2026-12-20
 tier: reliable
+trust: official
+transports: ["stdio"]
+auth: none
+setup: {"methods": [{"id": "npx", "label": "npx", "kind": "mcp", "steps": [{"run": "npx -y repomix --mcp"}]}]}
+server: {"name": "repomix", "command": "npx", "args": ["-y", "repomix", "--mcp"]}
+tools: [{"name": "pack_codebase", "description": "Packs a local repository into one AI-friendly file."}, {"name": "attach_packed_output", "description": "Reads an existing packed output so an agent can search it."}, {"name": "pack_remote_repository", "description": "Packs a remote repository by URL."}]
 docs: "https://repomix.com/"
 ---
 

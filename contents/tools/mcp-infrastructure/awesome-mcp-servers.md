@@ -6,6 +6,11 @@ summary: "A curated directory of Model Context Protocol servers grouped by use, 
 tags: ["mcp", "directory", "awesome-list", "servers"]
 added: 2026-12-20
 tier: reliable
+vendor: "punkpeye"
+deployment: hosted
+languages: ["Markdown"]
+pricing: "Free"
+why: "A curated list of MCP servers grouped by use, useful as a starting point for finding servers to review before installing."
 docs: "https://github.com/punkpeye/awesome-mcp-servers"
 ---
 

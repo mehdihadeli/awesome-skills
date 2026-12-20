@@ -6,6 +6,11 @@ summary: "Shared board for coding agents: assign issues to Claude Code, Codex an
 tags: ["orchestration", "team", "kanban", "agents"]
 added: 2026-12-20
 tier: reliable
+vendor: "multica-ai"
+deployment: hybrid
+languages: ["Go", "TypeScript"]
+pricing: "See project site"
+why: "Shared board where teams assign issues to coding agents, run recurring checks and review the resulting diffs."
 docs: "https://multica.ai/"
 ---
 
