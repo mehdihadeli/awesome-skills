@@ -3,7 +3,7 @@ name: "LlamaIndex"
 vendor: "LlamaIndex"
 repo: "run-llama/llama_index"
 category: agent-frameworks
-summary: "Event-driven workflows and a data layer for retrieval-heavy agents, covering ingestion, indexing and querying of private documents. A good fit when the agent's main job is answering questions over your data."
+summary: "Event-driven workflows and a data layer for retrieval-heavy agents, covering ingestion, indexing and querying private documents."
 tags: ["agent-frameworks"]
 added: 2026-12-18
 tier: emerging

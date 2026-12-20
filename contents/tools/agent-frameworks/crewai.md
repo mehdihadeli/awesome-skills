@@ -3,7 +3,7 @@ name: CrewAI
 vendor: CrewAI
 repo: crewAIInc/crewAI
 category: agent-frameworks
-summary: "Role-based multi-agent orchestration where each agent in a crew has assigned responsibilities, goals and tools. Suits workflows that map well onto a team of specialists handing work to each other."
+summary: "Role-based multi-agent orchestration where each agent in a crew has assigned responsibilities, goals and tools. Suits work split across specialists."
 tags: [multi-agent, roles, workflows]
 added: 2026-12-16
 tier: reliable

@@ -3,7 +3,7 @@ name: Cloudflare API
 vendor: Cloudflare
 repo: cloudflare/mcp
 category: developer-tools
-summary: "Cloudflare's hosted MCP server that exposes the whole Cloudflare API and developer docs through two Code Mode tools, search and execute. The agent writes small requests against the API instead of loading hundreds of separate tool definitions."
+summary: "Cloudflare's hosted MCP server for the Cloudflare API and docs, via two tools, search and execute. Agents write small requests rather than loading hundreds of tool definitions."
 tags: [cloudflare, dns, workers, zero-trust, api]
 added: 2026-12-16
 tier: reliable

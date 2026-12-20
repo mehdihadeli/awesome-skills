@@ -3,7 +3,7 @@ name: LangGraph
 vendor: LangChain
 repo: langchain-ai/langgraph
 category: agent-frameworks
-summary: "Graph-based orchestration for agents, with durable, inspectable state that survives restarts. Built for long-running workflows that need checkpoints, branching and human review steps."
+summary: "Graph-based agent orchestration with durable, inspectable state that survives restarts. Built for long workflows needing checkpoints and human review."
 tags: [orchestration, state-machine, checkpointing, multi-agent]
 added: 2026-12-16
 tier: cornerstone

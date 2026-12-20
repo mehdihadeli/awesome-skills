@@ -2,7 +2,7 @@
 name: Figma
 vendor: Figma
 category: developer-tools
-summary: "Figma's remote MCP server that turns designs into code and writes generated frames, components and diagrams back into Figma. Useful for moving between a design file and its implementation in the same session."
+summary: "Figma's remote MCP server that turns designs into code and writes frames and components back into Figma. Moves between a design file and its implementation in one session."
 tags: [figma, design, design-to-code, design-systems]
 added: 2026-12-16
 tier: reliable

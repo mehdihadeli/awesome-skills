@@ -3,7 +3,7 @@ name: "Turso"
 vendor: "Turso"
 repo: "tursodatabase/libsql"
 category: data-backend
-summary: "SQLite-compatible libSQL database served at the edge, cheap enough to run a separate database per tenant. Useful for multi-tenant apps where each customer's data should stay isolated."
+summary: "SQLite-compatible libSQL database served at the edge, cheap enough for a separate database per tenant. Isolates each customer's data in multi-tenant apps."
 tags: ["data-backend"]
 added: 2026-12-18
 tier: emerging

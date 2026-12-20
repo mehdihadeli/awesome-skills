@@ -2,7 +2,7 @@
 name: "Recursive Decomposition"
 repo: "massimodeluisa/recursive-decomposition-skill"
 category: agent-building
-summary: "Handles tasks of 100+ files or 50K+ tokens by splitting them recursively into subtasks small enough for an agent to finish. Keeps each step within context limits while preserving the overall goal."
+summary: "Splits tasks of 100+ files or 50K+ tokens into subtasks small enough for an agent to finish, keeping each step within context limits."
 tags: ["decomposition", "large-tasks", "recursive", "subtasks", "agent-building"]
 added: 2026-01-20
 tier: reliable

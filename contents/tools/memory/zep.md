@@ -3,7 +3,7 @@ name: "Zep"
 vendor: "Zep"
 repo: "getzep/graphiti"
 category: memory
-summary: "Temporal knowledge graph memory that tracks how facts change over time. Records when each fact was true, so the agent can answer questions about the past state of a user or project."
+summary: "Temporal knowledge graph memory that tracks how facts change over time, recording when each fact was true so agents can answer questions about past state."
 tags: ["memory"]
 added: 2026-12-18
 tier: emerging

@@ -3,7 +3,7 @@ name: Mem0
 vendor: Mem0
 repo: mem0ai/mem0
 category: memory
-summary: "A memory layer that extracts durable facts about users and tasks from conversations and recalls them in later sessions. Lets an agent remember preferences and past decisions without replaying full transcripts."
+summary: "Memory layer that extracts durable facts about users and tasks from conversations and recalls them later. Remembers preferences without full transcripts."
 tags: [memory, personalization]
 added: 2026-12-16
 tier: reliable

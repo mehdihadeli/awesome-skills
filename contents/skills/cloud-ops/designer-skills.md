@@ -2,7 +2,7 @@
 name: "Designer Skills Collection"
 repo: "Owl-Listener/designer-skills"
 category: cloud-ops
-summary: "The broadest design collection in the catalog, grouped into eight areas: design research, design systems, designer toolkit, interaction design, prototyping and testing, and UI design. Use it when a project needs more than one design discipline."
+summary: "The broadest design collection here, in eight areas: research, design systems, toolkit, interaction, prototyping and testing, and UI design."
 tags: ["design", "ux", "research", "bundle", "cloud-ops"]
 added: 2026-08-08
 tier: reliable

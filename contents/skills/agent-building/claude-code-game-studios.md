@@ -2,7 +2,7 @@
 name: "Claude Code Game Studios"
 repo: "Donchitos/Claude-Code-Game-Studios"
 category: agent-building
-summary: "A studio template of Claude Code agents and skills that move a game project through design, prototyping and production. Each stage has its own agents, so the work follows the way a real game studio is organized."
+summary: "A studio template of Claude Code agents and skills that move a game from design through prototyping to production, with agents for each stage."
 tags: ["game-dev", "agents", "template", "workflow"]
 added: 2026-12-20
 tier: reliable

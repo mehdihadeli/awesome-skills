@@ -3,7 +3,7 @@ name: "Mastra"
 vendor: "Mastra"
 repo: "mastra-ai/mastra"
 category: agent-frameworks
-summary: "TypeScript-native agent framework for building agents, workflows and tools inside Next.js apps and edge runtimes. Keeps the agent code in the same language and deployment as the web app."
+summary: "TypeScript-native agent framework for agents, workflows and tools inside Next.js apps and edge runtimes, in the same language as the web app."
 tags: ["agent-frameworks"]
 added: 2026-12-18
 tier: emerging

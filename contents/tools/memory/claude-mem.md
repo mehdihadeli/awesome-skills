@@ -2,7 +2,7 @@
 name: "Claude-Mem"
 repo: "thedotmack/claude-mem"
 category: memory
-summary: "Keeps context across Claude Code sessions by recording earlier work and letting you search past memories by meaning. Lets a new session pick up where the last one stopped without re-explaining the project."
+summary: "Keeps context across Claude Code sessions by recording earlier work and searching past memories by meaning, so a new session picks up where the last stopped."
 tags: ["memory", "sessions", "search", "claude-code"]
 added: 2026-12-20
 tier: reliable

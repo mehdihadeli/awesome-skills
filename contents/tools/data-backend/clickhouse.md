@@ -3,7 +3,7 @@ name: "ClickHouse"
 vendor: "ClickHouse"
 repo: "ClickHouse/ClickHouse"
 category: data-backend
-summary: "Columnar OLAP database for analytics over very large event tables. Returns aggregate queries over billions of rows quickly, so it suits dashboards and log analytics more than transactional writes."
+summary: "Columnar OLAP database for analytics over very large event tables. Returns aggregates over billions of rows quickly, suiting dashboards and log analytics."
 tags: ["data-backend"]
 added: 2026-12-18
 tier: emerging

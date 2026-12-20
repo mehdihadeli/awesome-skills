@@ -2,7 +2,7 @@
 name: "UI Skills"
 repo: "ibelick/skills"
 category: web-apps
-summary: "UI Skills is ibelick's collection for design engineers. The four original skills are short rule sets you apply to UI work, or run against one file to check for violations, each with its reasoning."
+summary: "ibelick's collection for design engineers: four short rule sets you apply to UI work or run against one file to check for violations."
 tags: ["ui", "frontend", "accessibility", "design-md", "tailwind", "mockups"]
 added: 2026-12-04
 tier: reliable

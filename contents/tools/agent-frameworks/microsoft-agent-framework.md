@@ -3,7 +3,7 @@ name: Microsoft Agent Framework
 vendor: Microsoft
 repo: microsoft/agent-framework
 category: agent-frameworks
-summary: "Microsoft's open-source framework for building agents and multi-agent workflows in .NET and Python. Provides a shared agent model across both languages, with tools, sessions and hosting support."
+summary: "Microsoft's open-source framework for agents and multi-agent workflows in .NET and Python, with a shared agent model, tools, sessions and hosting."
 tags: [dotnet, python, workflows]
 added: 2026-12-16
 tier: emerging

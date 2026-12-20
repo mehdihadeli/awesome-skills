@@ -3,7 +3,7 @@ name: "Helicone"
 vendor: "Helicone"
 repo: "Helicone/helicone"
 category: observability
-summary: "Open-source LLM gateway that sits between your app and model providers, with request logging, caching and cost tracking. Adds visibility to spending and latency with a configuration change."
+summary: "Open-source LLM gateway between your app and model providers, with request logging, caching and cost tracking, added with a configuration change."
 tags: ["observability"]
 added: 2026-12-18
 tier: emerging

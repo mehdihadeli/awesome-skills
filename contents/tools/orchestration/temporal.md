@@ -3,7 +3,7 @@ name: "Temporal"
 vendor: "Temporal Technologies"
 repo: "temporalio/temporal"
 category: orchestration
-summary: "Durable execution for workflows that survive process crashes, deploys and waits of days or weeks, such as a human approval step. Retries and timers are handled by the platform rather than your code."
+summary: "Durable execution for workflows that survive crashes, deploys and waits of days or weeks, such as approvals. Retries and timers are handled by the platform."
 tags: ["orchestration"]
 added: 2026-12-18
 tier: emerging

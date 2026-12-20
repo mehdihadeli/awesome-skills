@@ -2,7 +2,7 @@
 name: "Agent Skills"
 repo: "addyosmani/agent-skills"
 category: quality
-summary: "A single plugin with 25 skills covering the whole engineering lifecycle rather than one task, including spec-driven and test-driven development, incremental implementation and code review."
+summary: "One plugin with 25 skills covering the engineering lifecycle, including spec-driven and test-driven development, incremental work and code review."
 tags: ["engineering", "code-review", "testing", "debugging", "performance", "quality"]
 added: 2026-09-12
 tier: cornerstone

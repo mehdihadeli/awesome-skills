@@ -2,7 +2,7 @@
 name: "Alibaba Cloud Developer Docs"
 repo: "aliyun/alibabacloud-aiops-skills"
 category: cloud-ops
-summary: "Ask about an Alibaba Cloud product and the skill searches the official Help Center, reads the matching pages and answers with links to them. Answers stay tied to current documentation rather than memory."
+summary: "Searches the official Alibaba Cloud Help Center for a product, reads matching pages and answers with links to them, so answers track current docs."
 tags: ["alibaba-cloud", "cloud", "documentation", "pricing", "openapi", "troubleshooting"]
 added: 2026-11-26
 tier: reliable

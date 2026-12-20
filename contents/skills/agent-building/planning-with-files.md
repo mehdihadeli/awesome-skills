@@ -2,7 +2,7 @@
 name: "Planning With Files"
 repo: "OthmanAdi/planning-with-files"
 category: agent-building
-summary: "Targets the failure mode where a long-running task loses its own plan. The plan lives in markdown files rather than the context window, and is re-injected each turn so it stays in view."
+summary: "Keeps a long-running task's plan in markdown files instead of the context window, re-injecting it each turn so the agent does not lose its plan."
 tags: ["planning", "context", "long-running", "recovery", "agent-building"]
 added: 2026-09-16
 tier: cornerstone

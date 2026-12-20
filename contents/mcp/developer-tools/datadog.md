@@ -2,7 +2,7 @@
 name: Datadog
 vendor: Datadog
 category: developer-tools
-summary: "Datadog's remote MCP server for querying logs, APM traces, monitors, incidents and on-call schedules from an AI agent. Useful for investigating production issues from the editor without switching to the Datadog dashboard."
+summary: "Datadog's remote MCP server for logs, APM traces, monitors, incidents and on-call schedules. Investigate production issues from the editor without opening the dashboard."
 tags: [datadog, observability, logs, incidents]
 added: 2026-12-16
 tier: emerging

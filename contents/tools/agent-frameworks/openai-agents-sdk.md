@@ -3,7 +3,7 @@ name: OpenAI Agents SDK
 vendor: OpenAI
 repo: openai/openai-agents-python
 category: agent-frameworks
-summary: "A lightweight agent loop with handoffs between agents, guardrails for input and output checks, and tracing built in. Small enough to read in an afternoon, so you can see what the loop does."
+summary: "A lightweight agent loop with handoffs, input and output guardrails, and built-in tracing. Small enough to read in an afternoon."
 tags: [handoffs, guardrails, tracing]
 added: 2026-12-16
 tier: reliable

@@ -2,7 +2,7 @@
 name: "AWS Skills"
 repo: "zxkane/aws-skills"
 category: cloud-ops
-summary: "AWS development guidance covering CDK best practices, cost optimization and serverless patterns. Helps an agent write and review infrastructure code that follows AWS recommendations."
+summary: "AWS guidance on CDK best practices, cost optimization and serverless patterns, helping agents write and review infrastructure code per AWS recommendations."
 tags: ["aws", "cdk", "serverless", "cloud", "cloud-ops"]
 added: 2026-01-20
 tier: reliable

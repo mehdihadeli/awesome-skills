@@ -3,7 +3,7 @@ name: "Firecrawl"
 vendor: "Firecrawl"
 repo: "firecrawl/firecrawl-mcp-server"
 category: web-data
-summary: "Firecrawl's MCP server for scraping, mapping, crawling and searching websites, returning clean markdown, with agent and monitoring tools for larger jobs. Needs a Firecrawl API key, or a self-hosted instance."
+summary: "Firecrawl's MCP server for scraping, mapping, crawling and searching websites into clean markdown. Needs a Firecrawl API key, or a self-hosted instance."
 tags: ["web-scraping", "crawl", "markdown", "search"]
 added: 2026-12-20
 tier: reliable

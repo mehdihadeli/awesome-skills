@@ -3,7 +3,7 @@ name: Pydantic AI
 vendor: Pydantic
 repo: pydantic/pydantic-ai
 category: agent-frameworks
-summary: "Type-safe agents with validated structured output and dependency injection, from the Pydantic team. Model responses are checked against Python types, which catches malformed output early."
+summary: "Type-safe agents with validated structured output and dependency injection from the Pydantic team. Model responses are checked against Python types."
 tags: [python, type-safety, structured-output]
 added: 2026-12-16
 tier: cornerstone

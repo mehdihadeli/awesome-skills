@@ -2,7 +2,7 @@
 name: "Claude Code Router"
 repo: "musistudio/claude-code-router"
 category: coding-agents
-summary: "Routes Claude Code and other agent requests to the model providers you choose, with failover and a browser management UI. Lets you use non-Anthropic models with the same agent workflow."
+summary: "Routes Claude Code and other agent requests to chosen model providers, with failover and a browser UI. Use non-Anthropic models in the same workflow."
 tags: ["router", "providers", "failover", "gateway"]
 added: 2026-12-20
 tier: reliable

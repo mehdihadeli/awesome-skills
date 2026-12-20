@@ -3,7 +3,7 @@ name: Supabase
 vendor: Supabase
 repo: supabase/mcp
 category: developer-tools
-summary: "Supabase's hosted MCP server for database queries, migrations, Edge Functions, logs and security and performance advisors, scoped to one project. Lets an agent inspect and change a Supabase backend from the editor."
+summary: "Supabase's hosted MCP server for queries, migrations, Edge Functions, logs and advisors, scoped to one project. Lets an agent inspect and change the backend from the editor."
 tags: [supabase, postgres, database, edge-functions]
 added: 2026-12-16
 tier: reliable

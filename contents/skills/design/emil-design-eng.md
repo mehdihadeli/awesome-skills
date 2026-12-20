@@ -2,7 +2,7 @@
 name: "Emil Design Engineering"
 repo: "emilkowalski/skills"
 category: design
-summary: "Encodes the design-engineering judgment behind the Sonner and Vaul component libraries: how to build UI components, when animation earns its place and the small details that make software feel polished."
+summary: "Encodes the design-engineering judgment behind Sonner and Vaul: building UI components, when animation earns its place and the details that polish software."
 tags: ["design", "ui", "components", "animation"]
 added: 2026-07-21
 tier: cornerstone

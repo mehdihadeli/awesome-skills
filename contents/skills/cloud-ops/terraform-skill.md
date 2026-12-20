@@ -2,7 +2,7 @@
 name: "Terraform Skill"
 repo: "antonbabenko/terraform-skill"
 category: cloud-ops
-summary: "Community guidance on Terraform infrastructure-as-code, covering module layout, state handling and common patterns. A practical reference for writing and reviewing Terraform configurations."
+summary: "Community guidance on Terraform covering module layout, state handling and common patterns, as a reference for writing and reviewing configurations."
 tags: ["terraform", "iac", "best-practices", "community", "cloud-ops"]
 added: 2026-01-20
 tier: reliable

@@ -3,7 +3,7 @@ name: "Codex Plugin for Claude Code"
 vendor: "OpenAI"
 repo: "openai/codex-plugin-cc"
 category: coding-agents
-summary: "Runs Codex from inside Claude Code, with standard and adversarial code review, delegated rescue tasks and background job control. Lets you get a second model's review without leaving your session."
+summary: "Runs Codex inside Claude Code for standard and adversarial review, delegated rescue tasks and background job control."
 tags: ["codex", "review", "delegation", "plugin"]
 added: 2026-12-20
 tier: reliable

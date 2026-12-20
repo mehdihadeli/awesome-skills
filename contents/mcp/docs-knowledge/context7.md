@@ -3,7 +3,7 @@ name: Context7
 vendor: Upstash
 repo: upstash/context7
 category: docs-knowledge
-summary: "Pulls current, version-specific library documentation and code examples into the agent's context on demand. Reduces answers based on outdated APIs by fetching docs for the exact library version in use."
+summary: "Pulls current, version-specific library docs and code examples into context on demand. Reduces answers based on outdated APIs by fetching docs for the version in use."
 tags: [documentation, libraries, context, frameworks]
 added: 2026-12-16
 tier: cornerstone

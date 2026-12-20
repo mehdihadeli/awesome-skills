@@ -2,7 +2,7 @@
 name: Anthropic skills
 repo: anthropics/skills
 category: collections
-summary: "Anthropic's public repository of Agent Skills, including frontend-design for distinctive UI, document skills and reference examples for writing your own. A good baseline for how official skills are structured."
+summary: "Anthropic's public repository of Agent Skills, including frontend-design, document skills and examples for writing your own. A baseline for official skill structure."
 tags: [official, design, frontend, documents, reference]
 added: 2026-06-02
 tier: cornerstone

@@ -3,7 +3,7 @@ name: MCP Toolbox for Databases
 vendor: Google
 repo: googleapis/mcp-toolbox
 category: developer-tools
-summary: "Open source MCP server from Google that gives an agent prebuilt or custom SQL tools for Postgres, MySQL, BigQuery, Spanner and about twenty other databases. Tools are declared in configuration, so you choose which queries the agent can run."
+summary: "Google's open source MCP server with prebuilt or custom SQL tools for Postgres, MySQL, BigQuery, Spanner and about twenty other databases. Queries are declared in config."
 tags: [databases, sql, postgres, bigquery, mysql]
 added: 2026-12-16
 tier: reliable

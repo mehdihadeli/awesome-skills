@@ -2,7 +2,7 @@
 name: "Graphify"
 repo: "Graphify-Labs/graphify"
 category: agent-building
-summary: "Type /graphify in your project to map the code into a graph of components and how they connect, including calls, imports and inheritance across about 40 languages. Useful for understanding unfamiliar code before changing it."
+summary: "Type /graphify in your project to map code into a graph of components and their calls, imports and inheritance across about 40 languages."
 tags: ["knowledge-graph", "codebase-understanding", "code-navigation", "tree-sitter", "context", "python"]
 added: 2026-12-05
 tier: cornerstone

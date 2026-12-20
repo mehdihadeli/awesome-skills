@@ -2,7 +2,7 @@
 name: "wshobson Agents"
 repo: "wshobson/agents"
 category: collections
-summary: "A marketplace of ready-made agents and plugins for Claude Code, covering everyday engineering and design tasks. Install only the plugins you need, since each adds its own agents and commands."
+summary: "A marketplace of ready-made Claude Code agents and plugins for everyday engineering and design tasks. Install only the plugins you need, since each adds agents."
 tags: ["collection", "agents", "marketplace", "claude-code"]
 added: 2026-12-20
 tier: reliable

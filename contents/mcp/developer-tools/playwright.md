@@ -3,7 +3,7 @@ name: Playwright
 vendor: Microsoft
 repo: microsoft/playwright-mcp
 category: developer-tools
-summary: "Lets an agent drive a real browser through structured accessibility snapshots, so no screenshots or vision model are needed. Good for navigating pages, filling forms and checking page state during testing."
+summary: "Lets an agent drive a real browser via accessibility snapshots instead of screenshots. Useful for navigating pages, filling forms and checking page state in tests."
 tags: [browser, automation, testing]
 added: 2026-12-16
 tier: cornerstone

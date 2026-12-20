@@ -2,7 +2,7 @@
 name: "CodeGraph"
 repo: "colbymchenry/codegraph"
 category: context
-summary: "Indexes a codebase into a local symbol graph that tracks symbols, edges and files across 30+ languages. Its explore and query tools return the relevant source and call paths in one call, replacing a grep and read loop."
+summary: "Indexes a codebase into a local symbol graph across 30+ languages. Explore and query tools return relevant source and call paths in one call, replacing a grep and read loop."
 tags: ["code-graph", "indexing", "mcp", "codebase"]
 added: 2026-12-20
 tier: reliable
