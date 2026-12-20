@@ -101,8 +101,8 @@ export function validateSkills(entries, categories) {
     if (typeof data.repo !== "string" || !REPO.test(data.repo)) {
       fail("`repo` must look like owner/name");
     } else {
-      const key = data.repo.toLowerCase();
-      if (repos.has(key)) fail(`\`repo\` is already listed in ${repos.get(key)}`);
+      const key = `${data.repo.toLowerCase()}#${String(data.skillPath ?? "").toLowerCase()}`;
+      if (repos.has(key)) fail(`\`repo\` and \`skillPath\` are already listed in ${repos.get(key)}`);
       repos.set(key, file);
     }
 

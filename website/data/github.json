@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T20:07:02.962Z",
+  "generatedAt": "2026-12-20T12:05:02.767Z",
   "repos": {
     "addyosmani/agent-skills": {
-      "stars": 125622,
-      "forks": 13099,
+      "stars": 125855,
+      "forks": 13123,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-03T05:46:19Z",
+      "pushedAt": "2026-12-19T18:46:25Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 112,
+      "contributors": 119,
       "topics": [
         "agent-skills",
         "antigravity",
@@ -20,17 +20,17 @@
       ],
       "owner": "addyosmani",
       "avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
-      "fetchedAt": "2026-12-18T20:05:57.881Z"
+      "fetchedAt": "2026-12-20T12:04:23.477Z"
     },
     "affaan-m/everything-claude-code": {
-      "stars": 324679,
-      "forks": 47466,
+      "stars": 325423,
+      "forks": 47579,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T17:17:26Z",
+      "pushedAt": "2026-12-20T11:43:03Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 603,
+      "contributors": 607,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -43,11 +43,11 @@
       ],
       "owner": "affaan-m",
       "avatar": "https://avatars.githubusercontent.com/u/124439313?v=4",
-      "fetchedAt": "2026-12-18T20:04:35.219Z"
+      "fetchedAt": "2026-12-20T12:03:54.360Z"
     },
     "AgriciDaniel/claude-seo": {
-      "stars": 36228,
-      "forks": 4704,
+      "stars": 36363,
+      "forks": 4734,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-16T00:40:46Z",
@@ -65,11 +65,11 @@
       ],
       "owner": "AgriciDaniel",
       "avatar": "https://avatars.githubusercontent.com/u/223140489?v=4",
-      "fetchedAt": "2026-12-18T20:04:45.242Z"
+      "fetchedAt": "2026-12-20T12:03:56.056Z"
     },
     "Aider-AI/aider": {
-      "stars": 50520,
-      "forks": 5191,
+      "stars": 50542,
+      "forks": 5197,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-05-22T14:02:20Z",
@@ -93,7 +93,7 @@
       ],
       "owner": "Aider-AI",
       "avatar": "https://avatars.githubusercontent.com/u/172139148?v=4",
-      "fetchedAt": "2026-12-18T20:06:56.799Z"
+      "fetchedAt": "2026-12-20T12:04:55.961Z"
     },
     "aliyun/alibabacloud-aiops-skills": {
       "stars": 313,
@@ -107,11 +107,29 @@
       "topics": [],
       "owner": "aliyun",
       "avatar": "https://avatars.githubusercontent.com/u/941070?v=4",
-      "fetchedAt": "2026-12-18T20:04:26.050Z"
+      "fetchedAt": "2026-12-20T12:03:51.208Z"
+    },
+    "anthropics/claude-plugins-official": {
+      "stars": 50277,
+      "forks": 5364,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-18T20:29:09Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 50,
+      "topics": [
+        "claude-code",
+        "mcp",
+        "skills"
+      ],
+      "owner": "anthropics",
+      "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "fetchedAt": "2026-12-20T12:03:52.842Z"
     },
     "anthropics/knowledge-work-plugins": {
-      "stars": 38429,
-      "forks": 4341,
+      "stars": 38481,
+      "forks": 4347,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-18T19:16:27Z",
@@ -121,11 +139,11 @@
       "topics": [],
       "owner": "anthropics",
       "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-      "fetchedAt": "2026-12-18T20:05:06.032Z"
+      "fetchedAt": "2026-12-20T12:04:03.569Z"
     },
     "anthropics/skills": {
-      "stars": 209381,
-      "forks": 24514,
+      "stars": 210052,
+      "forks": 24578,
       "language": "Python",
       "license": null,
       "pushedAt": "2026-12-17T21:38:31Z",
@@ -137,10 +155,10 @@
       ],
       "owner": "anthropics",
       "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-      "fetchedAt": "2026-12-18T20:04:30.031Z"
+      "fetchedAt": "2026-12-20T12:03:52.312Z"
     },
     "antonbabenko/terraform-skill": {
-      "stars": 2542,
+      "stars": 2543,
       "forks": 234,
       "language": null,
       "license": null,
@@ -162,17 +180,17 @@
       ],
       "owner": "antonbabenko",
       "avatar": "https://avatars.githubusercontent.com/u/393243?v=4",
-      "fetchedAt": "2026-12-18T20:04:29.989Z"
+      "fetchedAt": "2026-12-20T12:03:52.315Z"
     },
     "Arize-ai/phoenix": {
-      "stars": 12725,
-      "forks": 1412,
+      "stars": 12739,
+      "forks": 1420,
       "language": "Python",
       "license": null,
-      "pushedAt": "2026-12-18T20:03:16Z",
+      "pushedAt": "2026-12-20T11:10:44Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 321,
+      "contributors": 323,
       "topics": [
         "agents",
         "ai-monitoring",
@@ -193,14 +211,14 @@
       ],
       "owner": "Arize-ai",
       "avatar": "https://avatars.githubusercontent.com/u/59858760?v=4",
-      "fetchedAt": "2026-12-18T20:06:56.871Z"
+      "fetchedAt": "2026-12-20T12:05:00.201Z"
     },
     "asklokesh/claudeskill-loki-mode": {
-      "stars": 1138,
-      "forks": 209,
+      "stars": 1139,
+      "forks": 208,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2026-12-18T11:34:02Z",
+      "pushedAt": "2026-12-20T02:30:24Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 8,
@@ -221,7 +239,7 @@
       ],
       "owner": "asklokesh",
       "avatar": "https://avatars.githubusercontent.com/u/49921737?v=4",
-      "fetchedAt": "2026-12-18T20:04:26.736Z"
+      "fetchedAt": "2026-12-20T12:03:50.876Z"
     },
     "atherio-danp/cde-dotnetcc": {
       "stars": 110,
@@ -235,11 +253,11 @@
       "topics": [],
       "owner": "atherio-danp",
       "avatar": "https://avatars.githubusercontent.com/u/220263847?v=4",
-      "fetchedAt": "2026-12-18T20:05:26.202Z"
+      "fetchedAt": "2026-12-20T12:04:09.361Z"
     },
     "Auriti-Labs/geo-optimizer-skill": {
-      "stars": 1518,
-      "forks": 186,
+      "stars": 1525,
+      "forks": 187,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-18T14:26:15Z",
@@ -270,11 +288,11 @@
       ],
       "owner": "Auriti-Labs",
       "avatar": "https://avatars.githubusercontent.com/u/263856294?v=4",
-      "fetchedAt": "2026-12-18T20:05:22.537Z"
+      "fetchedAt": "2026-12-20T12:04:08.246Z"
     },
     "Automattic/agent-skills": {
       "stars": 211,
-      "forks": 37,
+      "forks": 36,
       "language": "JavaScript",
       "license": null,
       "pushedAt": "2026-02-01T05:25:09Z",
@@ -284,10 +302,10 @@
       "topics": [],
       "owner": "Automattic",
       "avatar": "https://avatars.githubusercontent.com/u/887802?v=4",
-      "fetchedAt": "2026-12-18T20:06:48.003Z"
+      "fetchedAt": "2026-12-20T12:04:40.924Z"
     },
     "AvdLee/SwiftUI-Agent-Skill": {
-      "stars": 3983,
+      "stars": 3987,
       "forks": 191,
       "language": "Python",
       "license": "MIT",
@@ -298,7 +316,7 @@
       "topics": [],
       "owner": "AvdLee",
       "avatar": "https://avatars.githubusercontent.com/u/4329185?v=4",
-      "fetchedAt": "2026-12-18T20:05:49.098Z"
+      "fetchedAt": "2026-12-20T12:04:19.043Z"
     },
     "better-auth/skills": {
       "stars": 235,
@@ -312,14 +330,14 @@
       "topics": [],
       "owner": "better-auth",
       "avatar": "https://avatars.githubusercontent.com/u/163827765?v=4",
-      "fetchedAt": "2026-12-18T20:06:22.716Z"
+      "fetchedAt": "2026-12-20T12:04:31.592Z"
     },
     "blader/humanizer": {
-      "stars": 82146,
-      "forks": 6541,
+      "stars": 82675,
+      "forks": 6593,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-13T07:49:04Z",
+      "pushedAt": "2026-12-19T23:47:48Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 32,
@@ -340,11 +358,31 @@
       ],
       "owner": "blader",
       "avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
-      "fetchedAt": "2026-12-18T20:06:26.326Z"
+      "fetchedAt": "2026-12-20T12:04:35.463Z"
+    },
+    "BloopAI/vibe-kanban": {
+      "stars": 29059,
+      "forks": 3099,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-05T10:39:54Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 69,
+      "topics": [
+        "agent",
+        "ai-agents",
+        "kanban",
+        "management",
+        "task-manager"
+      ],
+      "owner": "BloopAI",
+      "avatar": "https://avatars.githubusercontent.com/u/75376775?v=4",
+      "fetchedAt": "2026-12-20T12:05:01.406Z"
     },
     "callstackincubator/agent-skills": {
-      "stars": 1745,
-      "forks": 122,
+      "stars": 1746,
+      "forks": 121,
       "language": "Shell",
       "license": "MIT",
       "pushedAt": "2026-10-08T19:06:40Z",
@@ -354,11 +392,11 @@
       "topics": [],
       "owner": "callstackincubator",
       "avatar": "https://avatars.githubusercontent.com/u/40356278?v=4",
-      "fetchedAt": "2026-12-18T20:05:47.757Z"
+      "fetchedAt": "2026-12-20T12:04:18.637Z"
     },
     "charlie947/social-media-skills": {
-      "stars": 4977,
-      "forks": 1057,
+      "stars": 4982,
+      "forks": 1058,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-10-18T20:20:39Z",
@@ -368,7 +406,7 @@
       "topics": [],
       "owner": "charlie947",
       "avatar": "https://avatars.githubusercontent.com/u/255382850?v=4",
-      "fetchedAt": "2026-12-18T20:06:28.789Z"
+      "fetchedAt": "2026-12-20T12:04:36.478Z"
     },
     "chrisvoncsefalvay/claude-d3js-skill": {
       "stars": 264,
@@ -382,14 +420,14 @@
       "topics": [],
       "owner": "chrisvoncsefalvay",
       "avatar": "https://avatars.githubusercontent.com/u/2670100?v=4",
-      "fetchedAt": "2026-12-18T20:04:40.397Z"
+      "fetchedAt": "2026-12-20T12:03:55.718Z"
     },
     "chroma-core/chroma": {
-      "stars": 29910,
-      "forks": 2672,
+      "stars": 29914,
+      "forks": 2676,
       "language": "Rust",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-11T21:11:13Z",
+      "pushedAt": "2026-12-18T21:07:57Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 197,
@@ -403,14 +441,14 @@
       ],
       "owner": "chroma-core",
       "avatar": "https://avatars.githubusercontent.com/u/105881770?v=4",
-      "fetchedAt": "2026-12-18T20:06:56.863Z"
+      "fetchedAt": "2026-12-20T12:05:01.875Z"
     },
     "ClickHouse/agent-skills": {
-      "stars": 586,
+      "stars": 587,
       "forks": 41,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-17T16:29:28Z",
+      "pushedAt": "2026-12-18T21:57:48Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 20,
@@ -420,17 +458,17 @@
       ],
       "owner": "ClickHouse",
       "avatar": "https://avatars.githubusercontent.com/u/54801242?v=4",
-      "fetchedAt": "2026-12-18T20:04:46.877Z"
+      "fetchedAt": "2026-12-20T12:03:56.160Z"
     },
     "ClickHouse/ClickHouse": {
-      "stars": 51596,
-      "forks": 9480,
+      "stars": 51622,
+      "forks": 9491,
       "language": "C++",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T20:06:16Z",
+      "pushedAt": "2026-12-20T11:55:48Z",
       "defaultBranch": "master",
       "archived": false,
-      "contributors": 3588,
+      "contributors": 3608,
       "topics": [
         "ai",
         "analytics",
@@ -452,11 +490,11 @@
       ],
       "owner": "ClickHouse",
       "avatar": "https://avatars.githubusercontent.com/u/54801242?v=4",
-      "fetchedAt": "2026-12-18T20:06:56.989Z"
+      "fetchedAt": "2026-12-20T12:04:57.236Z"
     },
     "cline/cline": {
-      "stars": 72266,
-      "forks": 8166,
+      "stars": 72257,
+      "forks": 8194,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-18T12:41:03Z",
@@ -466,11 +504,11 @@
       "topics": [],
       "owner": "cline",
       "avatar": "https://avatars.githubusercontent.com/u/184127137?v=4",
-      "fetchedAt": "2026-12-18T20:06:57.490Z"
+      "fetchedAt": "2026-12-20T12:04:57.213Z"
     },
     "CloudAI-X/threejs-skills": {
-      "stars": 5396,
-      "forks": 637,
+      "stars": 5446,
+      "forks": 642,
       "language": null,
       "license": "MIT",
       "pushedAt": "2026-10-19T05:17:24Z",
@@ -480,11 +518,30 @@
       "topics": [],
       "owner": "CloudAI-X",
       "avatar": "https://avatars.githubusercontent.com/u/252792870?v=4",
-      "fetchedAt": "2026-12-18T20:06:43.595Z"
+      "fetchedAt": "2026-12-20T12:04:39.216Z"
+    },
+    "cloudflare/mcp": {
+      "stars": 1288,
+      "forks": 212,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-19T18:35:51Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 24,
+      "topics": [
+        "cloudflare",
+        "cloudflare-workers",
+        "mcp",
+        "mcp-server"
+      ],
+      "owner": "cloudflare",
+      "avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
+      "fetchedAt": "2026-12-20T12:04:52.368Z"
     },
     "cloudflare/security-audit-skill": {
-      "stars": 88773,
-      "forks": 6105,
+      "stars": 89110,
+      "forks": 6141,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2026-12-17T12:50:39Z",
@@ -494,11 +551,11 @@
       "topics": [],
       "owner": "cloudflare",
       "avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
-      "fetchedAt": "2026-12-18T20:06:14.068Z"
+      "fetchedAt": "2026-12-20T12:04:29.265Z"
     },
     "cloudflare/skills": {
-      "stars": 3735,
-      "forks": 397,
+      "stars": 3743,
+      "forks": 394,
       "language": "Shell",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-17T18:34:58Z",
@@ -513,10 +570,10 @@
       ],
       "owner": "cloudflare",
       "avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
-      "fetchedAt": "2026-12-18T20:04:28.510Z"
+      "fetchedAt": "2026-12-20T12:03:51.602Z"
     },
     "codewithmukesh/dotnet-agent-kit": {
-      "stars": 875,
+      "stars": 878,
       "forks": 195,
       "language": "C#",
       "license": "MIT",
@@ -527,11 +584,25 @@
       "topics": [],
       "owner": "codewithmukesh",
       "avatar": "https://avatars.githubusercontent.com/u/85019168?v=4",
-      "fetchedAt": "2026-12-18T20:05:27.439Z"
+      "fetchedAt": "2026-12-20T12:04:09.879Z"
+    },
+    "colbymchenry/codegraph": {
+      "stars": 80518,
+      "forks": 5377,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-13T02:27:45Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 57,
+      "topics": [],
+      "owner": "colbymchenry",
+      "avatar": "https://avatars.githubusercontent.com/u/18431132?v=4",
+      "fetchedAt": "2026-12-20T12:04:52.383Z"
     },
     "ComposioHQ/awesome-claude-skills": {
-      "stars": 81863,
-      "forks": 10398,
+      "stars": 81951,
+      "forks": 10435,
       "language": "Python",
       "license": null,
       "pushedAt": "2026-09-18T07:16:11Z",
@@ -559,11 +630,11 @@
       ],
       "owner": "ComposioHQ",
       "avatar": "https://avatars.githubusercontent.com/u/128464815?v=4",
-      "fetchedAt": "2026-12-18T20:06:23.959Z"
+      "fetchedAt": "2026-12-20T12:04:32.322Z"
     },
     "ConardLi/garden-skills": {
-      "stars": 16923,
-      "forks": 1875,
+      "stars": 16977,
+      "forks": 1876,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2026-12-13T17:20:38Z",
@@ -580,10 +651,10 @@
       ],
       "owner": "ConardLi",
       "avatar": "https://avatars.githubusercontent.com/u/30708545?v=4",
-      "fetchedAt": "2026-12-18T20:05:05.139Z"
+      "fetchedAt": "2026-12-20T12:04:02.979Z"
     },
     "conorluddy/ios-simulator-skill": {
-      "stars": 1367,
+      "stars": 1369,
       "forks": 107,
       "language": "Python",
       "license": "MIT",
@@ -615,11 +686,11 @@
       ],
       "owner": "conorluddy",
       "avatar": "https://avatars.githubusercontent.com/u/846373?v=4",
-      "fetchedAt": "2026-12-18T20:05:46.263Z"
+      "fetchedAt": "2026-12-20T12:04:17.055Z"
     },
     "coreyhaines31/marketingskills": {
-      "stars": 67054,
-      "forks": 10033,
+      "stars": 67340,
+      "forks": 10086,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2026-12-17T20:00:15Z",
@@ -650,7 +721,7 @@
       ],
       "owner": "coreyhaines31",
       "avatar": "https://avatars.githubusercontent.com/u/34802794?v=4",
-      "fetchedAt": "2026-12-18T20:06:27.023Z"
+      "fetchedAt": "2026-12-20T12:04:35.479Z"
     },
     "CosmoBlk/email-marketing-bible": {
       "stars": 398,
@@ -679,14 +750,14 @@
       ],
       "owner": "CosmoBlk",
       "avatar": "https://avatars.githubusercontent.com/u/5387356?v=4",
-      "fetchedAt": "2026-12-18T20:06:24.448Z"
+      "fetchedAt": "2026-12-20T12:04:32.280Z"
     },
     "crewAIInc/crewAI": {
-      "stars": 62022,
-      "forks": 9578,
+      "stars": 62074,
+      "forks": 9587,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-18T18:13:56Z",
+      "pushedAt": "2026-12-20T09:24:25Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 423,
@@ -699,11 +770,11 @@
       ],
       "owner": "crewAIInc",
       "avatar": "https://avatars.githubusercontent.com/u/170677839?v=4",
-      "fetchedAt": "2026-12-18T20:06:58.303Z"
+      "fetchedAt": "2026-12-20T12:04:54.777Z"
     },
     "daytonaio/daytona": {
-      "stars": 71099,
-      "forks": 5632,
+      "stars": 71095,
+      "forks": 5633,
       "language": null,
       "license": null,
       "pushedAt": "2026-07-24T07:12:07Z",
@@ -722,11 +793,11 @@
       ],
       "owner": "daytonaio",
       "avatar": "https://avatars.githubusercontent.com/u/130513197?v=4",
-      "fetchedAt": "2026-12-18T20:06:58.314Z"
+      "fetchedAt": "2026-12-20T12:05:01.455Z"
     },
     "DietrichGebert/ponytail": {
-      "stars": 215957,
-      "forks": 12684,
+      "stars": 216924,
+      "forks": 12777,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2026-12-14T17:44:57Z",
@@ -747,30 +818,57 @@
       ],
       "owner": "DietrichGebert",
       "avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
-      "fetchedAt": "2026-12-18T20:06:49.544Z"
+      "fetchedAt": "2026-12-20T12:04:42.204Z"
     },
-    "dotnet/skills": {
-      "stars": 6591,
-      "forks": 536,
-      "language": "C#",
+    "Donchitos/Claude-Code-Game-Studios": {
+      "stars": 43810,
+      "forks": 5810,
+      "language": "Shell",
       "license": "MIT",
-      "pushedAt": "2026-12-18T19:53:58Z",
+      "pushedAt": "2026-11-09T23:33:14Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 74,
+      "contributors": 1,
+      "topics": [
+        "ai-agents",
+        "ai-assisted-development",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "game-design",
+        "game-development",
+        "gamedev",
+        "godot",
+        "indie-game-dev",
+        "unity",
+        "unreal-engine"
+      ],
+      "owner": "Donchitos",
+      "avatar": "https://avatars.githubusercontent.com/u/150119193?v=4",
+      "fetchedAt": "2026-12-20T12:03:50.032Z"
+    },
+    "dotnet/skills": {
+      "stars": 6594,
+      "forks": 537,
+      "language": "C#",
+      "license": "MIT",
+      "pushedAt": "2026-12-19T22:35:56Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 77,
       "topics": [
         "agent-skills"
       ],
       "owner": "dotnet",
       "avatar": "https://avatars.githubusercontent.com/u/9141961?v=4",
-      "fetchedAt": "2026-12-18T20:05:41.435Z"
+      "fetchedAt": "2026-12-20T12:04:15.388Z"
     },
     "e2b-dev/E2B": {
-      "stars": 15290,
-      "forks": 1223,
+      "stars": 15303,
+      "forks": 1226,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T15:09:23Z",
+      "pushedAt": "2026-12-20T07:43:09Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 68,
@@ -796,10 +894,10 @@
       ],
       "owner": "e2b-dev",
       "avatar": "https://avatars.githubusercontent.com/u/129434473?v=4",
-      "fetchedAt": "2026-12-18T20:06:58.285Z"
+      "fetchedAt": "2026-12-20T12:05:01.449Z"
     },
     "ehmo/platform-design-skills": {
-      "stars": 704,
+      "stars": 706,
       "forks": 61,
       "language": null,
       "license": "MIT",
@@ -810,11 +908,11 @@
       "topics": [],
       "owner": "ehmo",
       "avatar": "https://avatars.githubusercontent.com/u/558128?v=4",
-      "fetchedAt": "2026-12-18T20:05:14.268Z"
+      "fetchedAt": "2026-12-20T12:04:05.176Z"
     },
     "elayadesign/ai-design-skills": {
-      "stars": 17767,
-      "forks": 1463,
+      "stars": 17794,
+      "forks": 1468,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-11-01T23:24:10Z",
@@ -824,11 +922,11 @@
       "topics": [],
       "owner": "elayadesign",
       "avatar": "https://avatars.githubusercontent.com/u/218383883?v=4",
-      "fetchedAt": "2026-12-18T20:05:09.022Z"
+      "fetchedAt": "2026-12-20T12:04:04.803Z"
     },
     "emilkowalski/skills": {
-      "stars": 66600,
-      "forks": 4045,
+      "stars": 66914,
+      "forks": 4069,
       "language": "Markdown",
       "license": "MIT",
       "pushedAt": "2026-12-17T15:15:45Z",
@@ -845,24 +943,58 @@
       ],
       "owner": "emilkowalski",
       "avatar": "https://avatars.githubusercontent.com/u/36730035?v=4",
-      "fetchedAt": "2026-12-18T20:05:06.768Z"
+      "fetchedAt": "2026-12-20T12:04:04.239Z"
     },
     "expo/skills": {
-      "stars": 4424,
+      "stars": 4431,
       "forks": 304,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-17T15:31:49Z",
+      "pushedAt": "2026-12-18T20:21:14Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 33,
       "topics": [],
       "owner": "expo",
       "avatar": "https://avatars.githubusercontent.com/u/12504344?v=4",
-      "fetchedAt": "2026-12-18T20:05:50.359Z"
+      "fetchedAt": "2026-12-20T12:04:19.182Z"
+    },
+    "farion1231/cc-switch": {
+      "stars": 162697,
+      "forks": 10562,
+      "language": "Rust",
+      "license": "MIT",
+      "pushedAt": "2026-12-20T11:52:04Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 445,
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "grok",
+        "grokbuild",
+        "hermes",
+        "kimi-code",
+        "mcp",
+        "open-source",
+        "opencode",
+        "pi",
+        "provider-management",
+        "rust",
+        "skills",
+        "skills-management",
+        "tauri",
+        "wsl-support"
+      ],
+      "owner": "farion1231",
+      "avatar": "https://avatars.githubusercontent.com/u/44939412?v=4",
+      "fetchedAt": "2026-12-20T12:04:55.895Z"
     },
     "firecrawl/cli": {
-      "stars": 709,
+      "stars": 711,
       "forks": 131,
       "language": "TypeScript",
       "license": null,
@@ -880,14 +1012,64 @@
       ],
       "owner": "firecrawl",
       "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
-      "fetchedAt": "2026-12-18T20:05:51.589Z"
+      "fetchedAt": "2026-12-20T12:04:19.626Z"
+    },
+    "firecrawl/firecrawl-mcp-server": {
+      "stars": 8108,
+      "forks": 980,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-19T16:33:20Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 42,
+      "topics": [
+        "batch-processing",
+        "claude",
+        "content-extraction",
+        "data-collection",
+        "firecrawl",
+        "firecrawl-ai",
+        "gemini-cli-extension",
+        "javascript-rendering",
+        "llm-tools",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "search-api",
+        "web-crawler",
+        "web-scraping"
+      ],
+      "owner": "firecrawl",
+      "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
+      "fetchedAt": "2026-12-20T12:04:54.607Z"
+    },
+    "garrytan/gstack": {
+      "stars": 145070,
+      "forks": 21473,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-20T11:20:00Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 18,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
+      "owner": "garrytan",
+      "avatar": "https://avatars.githubusercontent.com/u/19957?v=4",
+      "fetchedAt": "2026-12-20T12:04:40.917Z"
     },
     "get-convex/convex-backend": {
-      "stars": 12866,
+      "stars": 12868,
       "forks": 878,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2026-12-18T19:19:37Z",
+      "pushedAt": "2026-12-20T08:45:05Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 47,
@@ -900,10 +1082,10 @@
       ],
       "owner": "convex",
       "avatar": "https://avatars.githubusercontent.com/u/81530787?v=4",
-      "fetchedAt": "2026-12-18T20:06:58.259Z"
+      "fetchedAt": "2026-12-20T12:04:59.069Z"
     },
     "getsentry/skills": {
-      "stars": 1258,
+      "stars": 1261,
       "forks": 79,
       "language": "Python",
       "license": "Apache-2.0",
@@ -916,14 +1098,14 @@
       ],
       "owner": "getsentry",
       "avatar": "https://avatars.githubusercontent.com/u/1396951?v=4",
-      "fetchedAt": "2026-12-18T20:05:58.161Z"
+      "fetchedAt": "2026-12-20T12:04:23.478Z"
     },
     "getzep/graphiti": {
-      "stars": 33668,
-      "forks": 3490,
+      "stars": 33691,
+      "forks": 3498,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T02:17:41Z",
+      "pushedAt": "2026-12-19T19:32:17Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 69,
@@ -935,7 +1117,7 @@
       ],
       "owner": "getzep",
       "avatar": "https://avatars.githubusercontent.com/u/132832125?v=4",
-      "fetchedAt": "2026-12-18T20:07:02.943Z"
+      "fetchedAt": "2026-12-20T12:04:59.528Z"
     },
     "GhostPawJS/affinity": {
       "stars": 1,
@@ -968,17 +1150,17 @@
       ],
       "owner": "GhostPawJS",
       "avatar": "https://avatars.githubusercontent.com/u/269927917?v=4",
-      "fetchedAt": "2026-12-18T20:05:54.555Z"
+      "fetchedAt": "2026-12-20T12:04:20.688Z"
     },
     "github/github-mcp-server": {
-      "stars": 35367,
-      "forks": 5576,
+      "stars": 35422,
+      "forks": 5590,
       "language": "Go",
       "license": "MIT",
-      "pushedAt": "2026-12-18T10:47:57Z",
+      "pushedAt": "2026-12-20T10:15:52Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 188,
+      "contributors": 191,
       "topics": [
         "github",
         "mcp",
@@ -986,14 +1168,14 @@
       ],
       "owner": "github",
       "avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
-      "fetchedAt": "2026-12-18T20:06:55.962Z"
+      "fetchedAt": "2026-12-20T12:04:52.387Z"
     },
     "gnawbit/tabretake": {
-      "stars": 166,
-      "forks": 8,
+      "stars": 184,
+      "forks": 9,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-17T01:31:35Z",
+      "pushedAt": "2026-12-20T11:06:59Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 4,
@@ -1014,14 +1196,14 @@
       ],
       "owner": "gnawbit",
       "avatar": "https://avatars.githubusercontent.com/u/107710200?v=4",
-      "fetchedAt": "2026-12-18T20:04:59.435Z"
+      "fetchedAt": "2026-12-20T12:04:00.524Z"
     },
     "google-gemini/gemini-cli": {
-      "stars": 110057,
-      "forks": 15178,
+      "stars": 110126,
+      "forks": 15188,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T18:45:48Z",
+      "pushedAt": "2026-12-20T01:11:18Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 708,
@@ -1036,11 +1218,11 @@
       ],
       "owner": "google-gemini",
       "avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
-      "fetchedAt": "2026-12-18T20:06:58.299Z"
+      "fetchedAt": "2026-12-20T12:04:57.199Z"
     },
     "google-labs-code/stitch-skills": {
-      "stars": 18423,
-      "forks": 1806,
+      "stars": 18531,
+      "forks": 1810,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-16T22:04:54Z",
@@ -1050,11 +1232,46 @@
       "topics": [],
       "owner": "google-labs-code",
       "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
-      "fetchedAt": "2026-12-18T20:05:17.008Z"
+      "fetchedAt": "2026-12-20T12:04:06.082Z"
+    },
+    "googleapis/mcp-toolbox": {
+      "stars": 17311,
+      "forks": 1863,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-19T15:48:26Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 187,
+      "topics": [
+        "agent",
+        "agents",
+        "ai",
+        "bigquery",
+        "clickhouse",
+        "cockroachdb",
+        "database",
+        "elasticsearch",
+        "firestore",
+        "genai",
+        "llm",
+        "mcp",
+        "mongodb",
+        "mysql",
+        "oracle",
+        "postgresql",
+        "redis",
+        "server",
+        "spanner",
+        "tidb"
+      ],
+      "owner": "googleapis",
+      "avatar": "https://avatars.githubusercontent.com/u/16785467?v=4",
+      "fetchedAt": "2026-12-20T12:04:52.411Z"
     },
     "Graphify-Labs/graphify": {
-      "stars": 162425,
-      "forks": 15691,
+      "stars": 162999,
+      "forks": 15770,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-18T09:30:57Z",
@@ -1085,10 +1302,24 @@
       ],
       "owner": "Graphify-Labs",
       "avatar": "https://avatars.githubusercontent.com/u/297659074?v=4",
-      "fetchedAt": "2026-12-18T20:04:25.239Z"
+      "fetchedAt": "2026-12-20T12:03:50.692Z"
+    },
+    "greensock/gsap-skills": {
+      "stars": 20193,
+      "forks": 1357,
+      "language": null,
+      "license": "MIT",
+      "pushedAt": "2026-07-29T17:36:08Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 4,
+      "topics": [],
+      "owner": "greensock",
+      "avatar": "https://avatars.githubusercontent.com/u/2386673?v=4",
+      "fetchedAt": "2026-12-20T12:04:38.197Z"
     },
     "hashicorp/agent-skills": {
-      "stars": 956,
+      "stars": 958,
       "forks": 138,
       "language": "HCL",
       "license": "MPL-2.0",
@@ -1101,11 +1332,11 @@
       ],
       "owner": "hashicorp",
       "avatar": "https://avatars.githubusercontent.com/u/761456?v=4",
-      "fetchedAt": "2026-12-18T20:04:28.594Z"
+      "fetchedAt": "2026-12-20T12:03:52.321Z"
     },
     "Helicone/helicone": {
       "stars": 6320,
-      "forks": 723,
+      "forks": 721,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-17T12:06:01Z",
@@ -1135,11 +1366,11 @@
       ],
       "owner": "Helicone",
       "avatar": "https://avatars.githubusercontent.com/u/114524975?v=4",
-      "fetchedAt": "2026-12-18T20:06:58.491Z"
+      "fetchedAt": "2026-12-20T12:05:00.487Z"
     },
     "heydamir/unslop": {
-      "stars": 31577,
-      "forks": 2135,
+      "stars": 32103,
+      "forks": 2162,
       "language": "JavaScript",
       "license": "CC-BY-4.0",
       "pushedAt": "2026-12-18T15:01:16Z",
@@ -1149,7 +1380,42 @@
       "topics": [],
       "owner": "heydamir",
       "avatar": "https://avatars.githubusercontent.com/u/97800728?v=4",
-      "fetchedAt": "2026-12-18T20:05:20.344Z"
+      "fetchedAt": "2026-12-20T12:04:07.227Z"
+    },
+    "heygen-com/hyperframes": {
+      "stars": 110784,
+      "forks": 10354,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-20T09:12:30Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 193,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "owner": "heygen-com",
+      "avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
+      "fetchedAt": "2026-12-20T12:04:38.230Z"
     },
     "hlibsuslov/telegram-bot-ui": {
       "stars": 30,
@@ -1184,10 +1450,10 @@
       ],
       "owner": "hlibsuslov",
       "avatar": "https://avatars.githubusercontent.com/u/243413156?v=4",
-      "fetchedAt": "2026-12-18T20:05:00.602Z"
+      "fetchedAt": "2026-12-20T12:04:01.641Z"
     },
     "huggingface/skills": {
-      "stars": 11529,
+      "stars": 11539,
       "forks": 837,
       "language": "Python",
       "license": "Apache-2.0",
@@ -1198,25 +1464,25 @@
       "topics": [],
       "owner": "huggingface",
       "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-      "fetchedAt": "2026-12-18T20:04:48.062Z"
+      "fetchedAt": "2026-12-20T12:03:57.635Z"
     },
     "huggingface/smolagents": {
-      "stars": 30891,
-      "forks": 3363,
+      "stars": 30906,
+      "forks": 3378,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-17T13:50:52Z",
+      "pushedAt": "2026-12-20T07:40:37Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 225,
       "topics": [],
       "owner": "huggingface",
       "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-      "fetchedAt": "2026-12-18T20:07:01.692Z"
+      "fetchedAt": "2026-12-20T12:04:55.924Z"
     },
     "ibelick/skills": {
-      "stars": 3497,
-      "forks": 157,
+      "stars": 3525,
+      "forks": 161,
       "language": "Markdown",
       "license": "MIT",
       "pushedAt": "2026-12-11T08:53:32Z",
@@ -1228,21 +1494,80 @@
       ],
       "owner": "ibelick",
       "avatar": "https://avatars.githubusercontent.com/u/14288396?v=4",
-      "fetchedAt": "2026-12-18T20:06:46.440Z"
+      "fetchedAt": "2026-12-20T12:04:40.926Z"
+    },
+    "Imbad0202/academic-research-skills": {
+      "stars": 61264,
+      "forks": 4647,
+      "language": "Python",
+      "license": null,
+      "pushedAt": "2026-12-20T12:02:22Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 43,
+      "topics": [
+        "academic-pipeline",
+        "academic-writing",
+        "ai-research",
+        "claude",
+        "claude-code",
+        "literature-review",
+        "peer-review",
+        "prompt-engineering"
+      ],
+      "owner": "Imbad0202",
+      "avatar": "https://avatars.githubusercontent.com/u/132531341?v=4",
+      "fetchedAt": "2026-12-20T12:04:25.701Z"
     },
     "jakubkrehel/skills": {
-      "stars": 14304,
-      "forks": 574,
+      "stars": 14336,
+      "forks": 575,
       "language": "Markdown",
       "license": "MIT",
-      "pushedAt": "2026-12-12T16:30:24Z",
+      "pushedAt": "2026-12-19T15:30:32Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 4,
       "topics": [],
       "owner": "jakubkrehel",
       "avatar": "https://avatars.githubusercontent.com/u/87530089?v=4",
-      "fetchedAt": "2026-12-18T20:06:00.894Z"
+      "fetchedAt": "2026-12-20T12:04:24.066Z"
+    },
+    "janestreet/agent_skills": {
+      "stars": 20729,
+      "forks": 1443,
+      "language": null,
+      "license": "MIT",
+      "pushedAt": "2026-11-30T15:10:47Z",
+      "defaultBranch": "master",
+      "archived": false,
+      "contributors": 3,
+      "topics": [],
+      "owner": "janestreet",
+      "avatar": "https://avatars.githubusercontent.com/u/3384712?v=4",
+      "fetchedAt": "2026-12-20T12:03:53.841Z"
+    },
+    "jarrodwatts/claude-hud": {
+      "stars": 29424,
+      "forks": 1361,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-17T14:23:40Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 144,
+      "topics": [
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cli",
+        "plugin",
+        "statusline",
+        "typescript"
+      ],
+      "owner": "jarrodwatts",
+      "avatar": "https://avatars.githubusercontent.com/u/35651410?v=4",
+      "fetchedAt": "2026-12-20T12:05:00.618Z"
     },
     "johnpuksta/clean-architecture-agents": {
       "stars": 6,
@@ -1256,11 +1581,11 @@
       "topics": [],
       "owner": "johnpuksta",
       "avatar": "https://avatars.githubusercontent.com/u/128403355?v=4",
-      "fetchedAt": "2026-12-18T20:05:26.577Z"
+      "fetchedAt": "2026-12-20T12:04:09.370Z"
     },
     "JuliusBrussee/caveman": {
-      "stars": 127483,
-      "forks": 7474,
+      "stars": 127760,
+      "forks": 7497,
       "language": "Go",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-16T05:14:27Z",
@@ -1281,11 +1606,11 @@
       ],
       "owner": "JuliusBrussee",
       "avatar": "https://avatars.githubusercontent.com/u/104168679?v=4",
-      "fetchedAt": "2026-12-18T20:05:40.215Z"
+      "fetchedAt": "2026-12-20T12:04:14.298Z"
     },
     "K-Dense-AI/claude-scientific-skills": {
-      "stars": 60925,
-      "forks": 5301,
+      "stars": 61069,
+      "forks": 5311,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-14T09:21:10Z",
@@ -1313,7 +1638,7 @@
       ],
       "owner": "K-Dense-AI",
       "avatar": "https://avatars.githubusercontent.com/u/238572432?v=4",
-      "fetchedAt": "2026-12-18T20:04:46.250Z"
+      "fetchedAt": "2026-12-20T12:03:56.688Z"
     },
     "kaiyihe699-max/codex-skills": {
       "stars": 3,
@@ -1336,14 +1661,46 @@
       ],
       "owner": "kaiyihe699-max",
       "avatar": "https://avatars.githubusercontent.com/u/221076012?v=4",
-      "fetchedAt": "2026-12-18T20:05:59.648Z"
+      "fetchedAt": "2026-12-20T12:04:23.679Z"
+    },
+    "KnowifyLab/Understand-Anything": {
+      "stars": 97123,
+      "forks": 8252,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-19T13:31:13Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 111,
+      "topics": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis",
+        "codex",
+        "codex-skills",
+        "developer-tools-ai-agent",
+        "gemini-cli-skills",
+        "karpathy-llm-wiki",
+        "knowledge-base",
+        "knowledge-graph",
+        "memory",
+        "opencode-skills",
+        "pi-agent",
+        "understandcode",
+        "vibe-coding"
+      ],
+      "owner": "KnowifyLab",
+      "avatar": "https://avatars.githubusercontent.com/u/369397582?v=4",
+      "fetchedAt": "2026-12-20T12:03:50.538Z"
     },
     "kreuzberg-dev/kreuzberg": {
       "stars": 9722,
-      "forks": 635,
+      "forks": 634,
       "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2026-12-18T18:21:15Z",
+      "pushedAt": "2026-12-20T11:55:52Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 90,
@@ -1371,10 +1728,10 @@
       ],
       "owner": "xberg-io",
       "avatar": "https://avatars.githubusercontent.com/u/241328462?v=4",
-      "fetchedAt": "2026-12-18T20:04:51.020Z"
+      "fetchedAt": "2026-12-20T12:03:59.128Z"
     },
     "lackeyjb/playwright-skill": {
-      "stars": 3375,
+      "stars": 3377,
       "forks": 264,
       "language": "JavaScript",
       "license": "MIT",
@@ -1396,14 +1753,14 @@
       ],
       "owner": "lackeyjb",
       "avatar": "https://avatars.githubusercontent.com/u/9823496?v=4",
-      "fetchedAt": "2026-12-18T20:06:00.896Z"
+      "fetchedAt": "2026-12-20T12:04:24.685Z"
     },
     "langchain-ai/langgraph": {
-      "stars": 46491,
-      "forks": 8095,
+      "stars": 46542,
+      "forks": 8114,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-18T19:55:11Z",
+      "pushedAt": "2026-12-20T00:27:00Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 297,
@@ -1429,14 +1786,14 @@
       ],
       "owner": "langchain-ai",
       "avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
-      "fetchedAt": "2026-12-18T20:06:59.431Z"
+      "fetchedAt": "2026-12-20T12:04:54.723Z"
     },
     "langfuse/langfuse": {
-      "stars": 38804,
-      "forks": 4496,
+      "stars": 38847,
+      "forks": 4503,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2026-12-18T19:59:06Z",
+      "pushedAt": "2026-12-20T06:50:56Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 255,
@@ -1464,14 +1821,14 @@
       ],
       "owner": "langfuse",
       "avatar": "https://avatars.githubusercontent.com/u/134601687?v=4",
-      "fetchedAt": "2026-12-18T20:06:59.433Z"
+      "fetchedAt": "2026-12-20T12:05:00.534Z"
     },
     "Leonxlnx/taste-skill": {
-      "stars": 130966,
-      "forks": 8884,
+      "stars": 131496,
+      "forks": 8938,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T17:17:40Z",
+      "pushedAt": "2026-12-20T11:53:21Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 36,
@@ -1490,11 +1847,11 @@
       ],
       "owner": "Leonxlnx",
       "avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
-      "fetchedAt": "2026-12-18T20:05:17.708Z"
+      "fetchedAt": "2026-12-20T12:04:06.224Z"
     },
     "letta-ai/letta": {
-      "stars": 25768,
-      "forks": 2708,
+      "stars": 25779,
+      "forks": 2707,
       "language": null,
       "license": "Apache-2.0",
       "pushedAt": "2026-10-18T22:28:04Z",
@@ -1509,7 +1866,7 @@
       ],
       "owner": "letta-ai",
       "avatar": "https://avatars.githubusercontent.com/u/177780362?v=4",
-      "fetchedAt": "2026-12-18T20:06:59.392Z"
+      "fetchedAt": "2026-12-20T12:04:59.515Z"
     },
     "massimodeluisa/recursive-decomposition-skill": {
       "stars": 56,
@@ -1533,14 +1890,14 @@
       ],
       "owner": "massimodeluisa",
       "avatar": "https://avatars.githubusercontent.com/u/7761927?v=4",
-      "fetchedAt": "2026-12-18T20:04:25.294Z"
+      "fetchedAt": "2026-12-20T12:03:50.524Z"
     },
     "mastra-ai/mastra": {
-      "stars": 30274,
-      "forks": 3239,
+      "stars": 30299,
+      "forks": 3248,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2026-12-18T20:02:49Z",
+      "pushedAt": "2026-12-20T12:00:49Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 706,
@@ -1561,25 +1918,25 @@
       ],
       "owner": "mastra-ai",
       "avatar": "https://avatars.githubusercontent.com/u/149120496?v=4",
-      "fetchedAt": "2026-12-18T20:06:59.404Z"
+      "fetchedAt": "2026-12-20T12:04:54.865Z"
     },
     "mattpocock/skills": {
-      "stars": 351909,
-      "forks": 29841,
+      "stars": 353459,
+      "forks": 29953,
       "language": "Shell",
       "license": "MIT",
-      "pushedAt": "2026-12-18T14:01:40Z",
+      "pushedAt": "2026-12-19T13:36:11Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 10,
       "topics": [],
       "owner": "mattpocock",
       "avatar": "https://avatars.githubusercontent.com/u/28293365?v=4",
-      "fetchedAt": "2026-12-18T20:06:48.002Z"
+      "fetchedAt": "2026-12-20T12:04:42.194Z"
     },
     "mem0ai/mem0": {
-      "stars": 70689,
-      "forks": 8467,
+      "stars": 70743,
+      "forks": 8478,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-16T11:30:24Z",
@@ -1604,28 +1961,28 @@
       ],
       "owner": "mem0ai",
       "avatar": "https://avatars.githubusercontent.com/u/137054526?v=4",
-      "fetchedAt": "2026-12-18T20:07:00.757Z"
+      "fetchedAt": "2026-12-20T12:04:59.584Z"
     },
     "MengTo/Skills": {
-      "stars": 10878,
-      "forks": 1217,
+      "stars": 11456,
+      "forks": 1278,
       "language": "HTML",
       "license": "MIT",
-      "pushedAt": "2026-12-17T12:05:54Z",
+      "pushedAt": "2026-12-20T11:06:34Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 3,
       "topics": [],
       "owner": "MengTo",
       "avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
-      "fetchedAt": "2026-12-18T20:05:06.682Z"
+      "fetchedAt": "2026-12-20T12:04:03.540Z"
     },
     "microsoft/agent-framework": {
-      "stars": 419,
-      "forks": 2708,
+      "stars": 435,
+      "forks": 2711,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-18T18:32:26Z",
+      "pushedAt": "2026-12-20T08:27:09Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 349,
@@ -1643,11 +2000,11 @@
       ],
       "owner": "microsoft",
       "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "fetchedAt": "2026-12-18T20:07:00.745Z"
+      "fetchedAt": "2026-12-20T12:04:55.699Z"
     },
     "microsoft/markitdown": {
-      "stars": 202624,
-      "forks": 15560,
+      "stars": 203009,
+      "forks": 15591,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-14T08:12:46Z",
@@ -1665,11 +2022,11 @@
       ],
       "owner": "microsoft",
       "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "fetchedAt": "2026-12-18T20:06:55.942Z"
+      "fetchedAt": "2026-12-20T12:04:53.727Z"
     },
     "microsoft/playwright-mcp": {
-      "stars": 41215,
-      "forks": 3637,
+      "stars": 41255,
+      "forks": 3643,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-17T23:28:40Z",
@@ -1682,11 +2039,11 @@
       ],
       "owner": "microsoft",
       "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "fetchedAt": "2026-12-18T20:06:55.933Z"
+      "fetchedAt": "2026-12-20T12:04:52.467Z"
     },
     "microsoft/skills": {
-      "stars": 3353,
-      "forks": 393,
+      "stars": 3357,
+      "forks": 394,
       "language": "TypeScript",
       "license": "MIT",
       "pushedAt": "2026-12-18T11:03:18Z",
@@ -1704,14 +2061,14 @@
       ],
       "owner": "microsoft",
       "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "fetchedAt": "2026-12-18T20:04:28.369Z"
+      "fetchedAt": "2026-12-20T12:03:51.662Z"
     },
     "MicrosoftDocs/Agent-Skills": {
-      "stars": 843,
+      "stars": 844,
       "forks": 135,
       "language": null,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-15T06:25:34Z",
+      "pushedAt": "2026-12-20T02:41:13Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 8,
@@ -1738,11 +2095,11 @@
       ],
       "owner": "MicrosoftDocs",
       "avatar": "https://avatars.githubusercontent.com/u/22479449?v=4",
-      "fetchedAt": "2026-12-18T20:04:49.604Z"
+      "fetchedAt": "2026-12-20T12:03:57.793Z"
     },
     "MicrosoftDocs/mcp": {
-      "stars": 2054,
-      "forks": 302,
+      "stars": 2057,
+      "forks": 303,
       "language": "TypeScript",
       "license": "CC-BY-4.0",
       "pushedAt": "2026-12-17T01:36:58Z",
@@ -1765,14 +2122,14 @@
       ],
       "owner": "MicrosoftDocs",
       "avatar": "https://avatars.githubusercontent.com/u/22479449?v=4",
-      "fetchedAt": "2026-12-18T20:06:07.352Z"
+      "fetchedAt": "2026-12-20T12:04:26.313Z"
     },
     "milvus-io/milvus": {
-      "stars": 46910,
-      "forks": 4377,
+      "stars": 46914,
+      "forks": 4381,
       "language": "Go",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T15:58:25Z",
+      "pushedAt": "2026-12-20T09:36:20Z",
       "defaultBranch": "master",
       "archived": false,
       "contributors": 433,
@@ -1798,14 +2155,14 @@
       ],
       "owner": "milvus-io",
       "avatar": "https://avatars.githubusercontent.com/u/51735404?v=4",
-      "fetchedAt": "2026-12-18T20:07:00.432Z"
+      "fetchedAt": "2026-12-20T12:05:01.880Z"
     },
     "modelcontextprotocol/registry": {
       "stars": 7585,
       "forks": 1086,
       "language": "Go",
       "license": null,
-      "pushedAt": "2026-12-18T13:29:39Z",
+      "pushedAt": "2026-12-19T18:17:09Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 91,
@@ -1815,28 +2172,28 @@
       ],
       "owner": "modelcontextprotocol",
       "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
-      "fetchedAt": "2026-12-18T20:07:00.206Z"
+      "fetchedAt": "2026-12-20T12:04:59.529Z"
     },
     "modelcontextprotocol/servers": {
-      "stars": 92997,
+      "stars": 93022,
       "forks": 12088,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2026-12-18T07:16:32Z",
+      "pushedAt": "2026-12-20T07:23:40Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 1073,
       "topics": [],
       "owner": "modelcontextprotocol",
       "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
-      "fetchedAt": "2026-12-18T20:06:55.885Z"
+      "fetchedAt": "2026-12-20T12:04:53.710Z"
     },
     "mongodb/mongo": {
-      "stars": 28751,
+      "stars": 28750,
       "forks": 5861,
       "language": "C++",
       "license": null,
-      "pushedAt": "2026-12-18T19:16:13Z",
+      "pushedAt": "2026-12-20T02:45:06Z",
       "defaultBranch": "master",
       "archived": false,
       "contributors": 1528,
@@ -1848,17 +2205,17 @@
       ],
       "owner": "mongodb",
       "avatar": "https://avatars.githubusercontent.com/u/45120?v=4",
-      "fetchedAt": "2026-12-18T20:07:01.086Z"
+      "fetchedAt": "2026-12-20T12:04:58.228Z"
     },
     "morluto/rea": {
-      "stars": 503859,
-      "forks": 120528,
+      "stars": 505192,
+      "forks": 120729,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T20:05:17Z",
+      "pushedAt": "2026-12-20T12:04:22Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 568,
+      "contributors": 570,
       "topics": [
         "agent-skills",
         "ai",
@@ -1883,59 +2240,101 @@
       ],
       "owner": "morluto",
       "avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
-      "fetchedAt": "2026-12-18T20:06:11.801Z"
+      "fetchedAt": "2026-12-20T12:04:27.336Z"
     },
-    "mvanhorn/last30days-skill": {
-      "stars": 85622,
-      "forks": 7747,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-18T11:49:47Z",
+    "multica-ai/andrej-karpathy-skills": {
+      "stars": 242136,
+      "forks": 24104,
+      "language": null,
+      "license": null,
+      "pushedAt": "2026-04-20T10:05:04Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 227,
+      "contributors": 7,
+      "topics": [],
+      "owner": "multica-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
+      "fetchedAt": "2026-12-20T12:04:40.919Z"
+    },
+    "multica-ai/multica": {
+      "stars": 61020,
+      "forks": 8029,
+      "language": "Go",
+      "license": null,
+      "pushedAt": "2026-12-20T12:03:12Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 476,
+      "topics": [],
+      "owner": "multica-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
+      "fetchedAt": "2026-12-20T12:05:00.458Z"
+    },
+    "musistudio/claude-code-router": {
+      "stars": 38648,
+      "forks": 3278,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-11-21T10:16:35Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 82,
+      "topics": [],
+      "owner": "musistudio",
+      "avatar": "https://avatars.githubusercontent.com/u/21162426?v=4",
+      "fetchedAt": "2026-12-20T12:04:56.853Z"
+    },
+    "mvanhorn/last30days-skill": {
+      "stars": 86013,
+      "forks": 7800,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-20T06:25:38Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 236,
       "topics": [
         "agent-skills",
+        "ai-agents",
         "artificial-intelligence",
         "automation",
-        "bot",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-skills",
         "codex",
-        "command-line",
-        "data-science",
-        "dsh",
-        "dsh-plugin",
-        "golang",
+        "cursor",
         "instagram",
         "llms",
-        "nlp",
+        "mcp-server",
+        "openclaw",
         "osint",
         "python3",
         "reddit",
-        "terminal",
         "tiktok",
         "twitter",
         "youtube"
       ],
       "owner": "mvanhorn",
       "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-      "fetchedAt": "2026-12-18T20:05:54.547Z"
+      "fetchedAt": "2026-12-20T12:04:21.387Z"
     },
     "neondatabase/agent-skills": {
-      "stars": 128,
+      "stars": 129,
       "forks": 28,
       "language": "JavaScript",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T18:24:06Z",
+      "pushedAt": "2026-12-19T00:28:15Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 19,
       "topics": [],
       "owner": "neondatabase",
       "avatar": "https://avatars.githubusercontent.com/u/77690634?v=4",
-      "fetchedAt": "2026-12-18T20:05:02.138Z"
+      "fetchedAt": "2026-12-20T12:04:01.745Z"
     },
     "neondatabase/neon": {
-      "stars": 23530,
+      "stars": 23534,
       "forks": 1166,
       "language": "Rust",
       "license": "Apache-2.0",
@@ -1952,17 +2351,17 @@
       ],
       "owner": "neondatabase",
       "avatar": "https://avatars.githubusercontent.com/u/77690634?v=4",
-      "fetchedAt": "2026-12-18T20:07:00.734Z"
+      "fetchedAt": "2026-12-20T12:04:58.171Z"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "stars": 165330,
-      "forks": 17319,
+      "stars": 165867,
+      "forks": 17378,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-18T16:04:35Z",
+      "pushedAt": "2026-12-20T04:07:37Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 154,
+      "contributors": 155,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -1986,7 +2385,7 @@
       ],
       "owner": "nextlevelbuilder",
       "avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
-      "fetchedAt": "2026-12-18T20:05:19.401Z"
+      "fetchedAt": "2026-12-20T12:04:07.281Z"
     },
     "novotnyllc/dotnet-artisan": {
       "stars": 240,
@@ -2000,11 +2399,11 @@
       "topics": [],
       "owner": "novotnyllc",
       "avatar": "https://avatars.githubusercontent.com/u/58307267?v=4",
-      "fetchedAt": "2026-12-18T20:05:30.959Z"
+      "fetchedAt": "2026-12-20T12:04:10.585Z"
     },
     "obra/superpowers": {
-      "stars": 340355,
-      "forks": 30298,
+      "stars": 341095,
+      "forks": 30350,
       "language": "Shell",
       "license": "MIT",
       "pushedAt": "2026-12-18T17:52:18Z",
@@ -2023,7 +2422,42 @@
       ],
       "owner": "obra",
       "avatar": "https://avatars.githubusercontent.com/u/45416?v=4",
-      "fetchedAt": "2026-12-18T20:06:51.016Z"
+      "fetchedAt": "2026-12-20T12:04:43.330Z"
+    },
+    "obsidianmd/obsidian-skills": {
+      "stars": 59385,
+      "forks": 4121,
+      "language": "Shell",
+      "license": "MIT",
+      "pushedAt": "2026-12-14T17:54:00Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 32,
+      "topics": [
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
+      ],
+      "owner": "obsidianmd",
+      "avatar": "https://avatars.githubusercontent.com/u/65011256?v=4",
+      "fetchedAt": "2026-12-20T12:04:22.065Z"
     },
     "omkamal/pypict-claude-skill": {
       "stars": 107,
@@ -2037,11 +2471,11 @@
       "topics": [],
       "owner": "omkamal",
       "avatar": "https://avatars.githubusercontent.com/u/7251307?v=4",
-      "fetchedAt": "2026-12-18T20:06:07.322Z"
+      "fetchedAt": "2026-12-20T12:04:25.426Z"
     },
     "op7418/NanoBanana-PPT-Skills": {
-      "stars": 3452,
-      "forks": 355,
+      "stars": 3454,
+      "forks": 356,
       "language": "Python",
       "license": null,
       "pushedAt": "2026-01-19T03:07:23Z",
@@ -2051,28 +2485,42 @@
       "topics": [],
       "owner": "op7418",
       "avatar": "https://avatars.githubusercontent.com/u/13505770?v=4",
-      "fetchedAt": "2026-12-18T20:05:24.218Z"
+      "fetchedAt": "2026-12-20T12:04:08.326Z"
     },
     "openai/codex": {
-      "stars": 139061,
-      "forks": 21994,
+      "stars": 139275,
+      "forks": 22035,
       "language": "Rust",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T19:27:26Z",
+      "pushedAt": "2026-12-20T09:48:20Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 779,
+      "contributors": 781,
       "topics": [],
       "owner": "openai",
       "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-      "fetchedAt": "2026-12-18T20:07:01.505Z"
+      "fetchedAt": "2026-12-20T12:04:57.189Z"
+    },
+    "openai/codex-plugin-cc": {
+      "stars": 36050,
+      "forks": 2510,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-07-08T00:17:31Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 13,
+      "topics": [],
+      "owner": "openai",
+      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "fetchedAt": "2026-12-20T12:04:57.208Z"
     },
     "openai/openai-agents-python": {
-      "stars": 31359,
-      "forks": 5266,
+      "stars": 31399,
+      "forks": 5283,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-18T17:02:53Z",
+      "pushedAt": "2026-12-20T11:55:11Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 409,
@@ -2087,11 +2535,11 @@
       ],
       "owner": "openai",
       "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-      "fetchedAt": "2026-12-18T20:07:01.462Z"
+      "fetchedAt": "2026-12-20T12:04:55.732Z"
     },
     "openai/skills": {
-      "stars": 30465,
-      "forks": 2180,
+      "stars": 30526,
+      "forks": 2192,
       "language": "Python",
       "license": null,
       "pushedAt": "2026-10-28T17:31:41Z",
@@ -2101,17 +2549,17 @@
       "topics": [],
       "owner": "openai",
       "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-      "fetchedAt": "2026-12-18T20:04:48.062Z"
+      "fetchedAt": "2026-12-20T12:03:57.643Z"
     },
     "OthmanAdi/planning-with-files": {
-      "stars": 28666,
-      "forks": 2368,
+      "stars": 28689,
+      "forks": 2369,
       "language": "Shell",
       "license": "MIT",
-      "pushedAt": "2026-12-17T04:56:50Z",
+      "pushedAt": "2026-12-19T11:42:01Z",
       "defaultBranch": "master",
       "archived": false,
-      "contributors": 84,
+      "contributors": 85,
       "topics": [
         "agent-skills",
         "autonomous-agents",
@@ -2136,10 +2584,10 @@
       ],
       "owner": "OthmanAdi",
       "avatar": "https://avatars.githubusercontent.com/u/78882424?v=4",
-      "fetchedAt": "2026-12-18T20:04:25.323Z"
+      "fetchedAt": "2026-12-20T12:03:50.093Z"
     },
     "Owl-Listener/designer-skills": {
-      "stars": 3745,
+      "stars": 3753,
       "forks": 478,
       "language": "Markdown",
       "license": "MIT",
@@ -2161,17 +2609,17 @@
       ],
       "owner": "Owl-Listener",
       "avatar": "https://avatars.githubusercontent.com/u/200631076?v=4",
-      "fetchedAt": "2026-12-18T20:04:28.509Z"
+      "fetchedAt": "2026-12-20T12:03:51.782Z"
     },
     "pbakaus/impeccable": {
-      "stars": 128106,
-      "forks": 7819,
+      "stars": 128701,
+      "forks": 7860,
       "language": "Rust",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T19:08:40Z",
+      "pushedAt": "2026-12-20T08:50:03Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 76,
+      "contributors": 78,
       "topics": [
         "agent-skills",
         "ai",
@@ -2181,14 +2629,36 @@
       ],
       "owner": "pbakaus",
       "avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
-      "fetchedAt": "2026-12-18T20:05:09.010Z"
+      "fetchedAt": "2026-12-20T12:04:04.242Z"
+    },
+    "phuryn/pm-skills": {
+      "stars": 28862,
+      "forks": 2899,
+      "language": null,
+      "license": "MIT",
+      "pushedAt": "2026-11-08T23:10:04Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 4,
+      "topics": [
+        "agent-skill-repository",
+        "agent-skills",
+        "agentic-skills",
+        "claude-code-marketplace",
+        "claude-code-plugins",
+        "claude-cowork-plugin",
+        "product-management"
+      ],
+      "owner": "phuryn",
+      "avatar": "https://avatars.githubusercontent.com/u/7837354?v=4",
+      "fetchedAt": "2026-12-20T12:04:22.056Z"
     },
     "prompt-security/clawsec": {
-      "stars": 1145,
+      "stars": 1146,
       "forks": 113,
       "language": "JavaScript",
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-18T12:28:38Z",
+      "pushedAt": "2026-12-20T10:24:05Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 8,
@@ -2215,7 +2685,7 @@
       ],
       "owner": "prompt-security",
       "avatar": "https://avatars.githubusercontent.com/u/131779717?v=4",
-      "fetchedAt": "2026-12-18T20:06:13.482Z"
+      "fetchedAt": "2026-12-20T12:04:28.841Z"
     },
     "PSPDFKit-labs/nutrient-agent-skill": {
       "stars": 20,
@@ -2240,14 +2710,31 @@
       ],
       "owner": "PSPDFKit-labs",
       "avatar": "https://avatars.githubusercontent.com/u/10983927?v=4",
-      "fetchedAt": "2026-12-18T20:05:25.435Z"
+      "fetchedAt": "2026-12-20T12:04:08.716Z"
+    },
+    "punkpeye/awesome-mcp-servers": {
+      "stars": 99390,
+      "forks": 23268,
+      "language": null,
+      "license": "MIT",
+      "pushedAt": "2026-12-16T21:59:06Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 5164,
+      "topics": [
+        "ai",
+        "mcp"
+      ],
+      "owner": "punkpeye",
+      "avatar": "https://avatars.githubusercontent.com/u/108313943?v=4",
+      "fetchedAt": "2026-12-20T12:04:58.193Z"
     },
     "pydantic/pydantic-ai": {
-      "stars": 21782,
-      "forks": 3499,
+      "stars": 21812,
+      "forks": 3514,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-18T20:06:58Z",
+      "pushedAt": "2026-12-20T11:41:19Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 669,
@@ -2262,14 +2749,14 @@
       ],
       "owner": "pydantic",
       "avatar": "https://avatars.githubusercontent.com/u/110818415?v=4",
-      "fetchedAt": "2026-12-18T20:07:01.833Z"
+      "fetchedAt": "2026-12-20T12:04:56.015Z"
     },
     "qdrant/qdrant": {
-      "stars": 36088,
-      "forks": 2933,
+      "stars": 36104,
+      "forks": 2937,
       "language": "Rust",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T19:22:18Z",
+      "pushedAt": "2026-12-19T12:42:24Z",
       "defaultBranch": "master",
       "archived": false,
       "contributors": 231,
@@ -2297,11 +2784,11 @@
       ],
       "owner": "qdrant",
       "avatar": "https://avatars.githubusercontent.com/u/73504361?v=4",
-      "fetchedAt": "2026-12-18T20:07:01.713Z"
+      "fetchedAt": "2026-12-20T12:05:02.339Z"
     },
     "remotion-dev/skills": {
-      "stars": 9712,
-      "forks": 1111,
+      "stars": 9843,
+      "forks": 1125,
       "language": "TypeScript",
       "license": null,
       "pushedAt": "2026-12-14T14:18:04Z",
@@ -2311,11 +2798,11 @@
       "topics": [],
       "owner": "remotion-dev",
       "avatar": "https://avatars.githubusercontent.com/u/85344006?v=4",
-      "fetchedAt": "2026-12-18T20:06:39.543Z"
+      "fetchedAt": "2026-12-20T12:04:39.211Z"
     },
     "resend/resend-skills": {
-      "stars": 224,
-      "forks": 39,
+      "stars": 226,
+      "forks": 40,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2026-12-18T18:39:43Z",
@@ -2325,7 +2812,7 @@
       "topics": [],
       "owner": "resend",
       "avatar": "https://avatars.githubusercontent.com/u/109384852?v=4",
-      "fetchedAt": "2026-12-18T20:06:41.338Z"
+      "fetchedAt": "2026-12-20T12:04:39.229Z"
     },
     "ronnythedev/dotnet-clean-architecture-skills": {
       "stars": 83,
@@ -2354,11 +2841,11 @@
       ],
       "owner": "ronnythedev",
       "avatar": "https://avatars.githubusercontent.com/u/1872418?v=4",
-      "fetchedAt": "2026-12-18T20:05:34.893Z"
+      "fetchedAt": "2026-12-20T12:04:11.228Z"
     },
     "run-llama/llama_index": {
-      "stars": 53294,
-      "forks": 8850,
+      "stars": 53308,
+      "forks": 8859,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-17T19:18:34Z",
@@ -2379,14 +2866,14 @@
       ],
       "owner": "run-llama",
       "avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
-      "fetchedAt": "2026-12-18T20:06:59.426Z"
+      "fetchedAt": "2026-12-20T12:04:54.709Z"
     },
     "sanity-io/agent-toolkit": {
       "stars": 205,
       "forks": 33,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T11:21:32Z",
+      "pushedAt": "2026-12-19T17:17:16Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 25,
@@ -2402,7 +2889,7 @@
       ],
       "owner": "sanity-io",
       "avatar": "https://avatars.githubusercontent.com/u/17177659?v=4",
-      "fetchedAt": "2026-12-18T20:06:27.885Z"
+      "fetchedAt": "2026-12-20T12:04:36.110Z"
     },
     "sanjay3290/ai-skills": {
       "stars": 468,
@@ -2437,7 +2924,7 @@
       ],
       "owner": "sanjay3290",
       "avatar": "https://avatars.githubusercontent.com/u/24948667?v=4",
-      "fetchedAt": "2026-12-18T20:04:46.874Z"
+      "fetchedAt": "2026-12-20T12:03:56.685Z"
     },
     "sanjay3290/postgres-skill": {
       "stars": 468,
@@ -2472,10 +2959,10 @@
       ],
       "owner": "sanjay3290",
       "avatar": "https://avatars.githubusercontent.com/u/24948667?v=4",
-      "fetchedAt": "2026-12-18T20:04:52.115Z"
+      "fetchedAt": "2026-12-20T12:03:58.913Z"
     },
     "seo-skills/seo-audit-skill": {
-      "stars": 1265,
+      "stars": 1273,
       "forks": 137,
       "language": "TypeScript",
       "license": "MIT",
@@ -2493,14 +2980,14 @@
       ],
       "owner": "seo-skills",
       "avatar": "https://avatars.githubusercontent.com/u/256791564?v=4",
-      "fetchedAt": "2026-12-18T20:06:16.434Z"
+      "fetchedAt": "2026-12-20T12:04:29.221Z"
     },
     "shadcn-ui/ui": {
-      "stars": 130966,
-      "forks": 11115,
+      "stars": 131085,
+      "forks": 11130,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T17:48:09Z",
+      "pushedAt": "2026-12-19T08:16:40Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 651,
@@ -2525,7 +3012,7 @@
       ],
       "owner": "shadcn-ui",
       "avatar": "https://avatars.githubusercontent.com/u/139895814?v=4",
-      "fetchedAt": "2026-12-18T20:05:17.010Z"
+      "fetchedAt": "2026-12-20T12:04:06.150Z"
     },
     "SHADOWPR0/beautiful_prose": {
       "stars": 62,
@@ -2539,7 +3026,32 @@
       "topics": [],
       "owner": "SHADOWPR0",
       "avatar": "https://avatars.githubusercontent.com/u/141282786?v=4",
-      "fetchedAt": "2026-12-18T20:06:22.301Z"
+      "fetchedAt": "2026-12-20T12:04:30.480Z"
+    },
+    "shareAI-lab/learn-claude-code": {
+      "stars": 81843,
+      "forks": 12998,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-11-15T13:41:46Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 64,
+      "topics": [
+        "agent",
+        "agent-development",
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "educational",
+        "llm",
+        "python",
+        "teaching",
+        "tutorial"
+      ],
+      "owner": "shareAI-lab",
+      "avatar": "https://avatars.githubusercontent.com/u/189210346?v=4",
+      "fetchedAt": "2026-12-20T12:04:42.206Z"
     },
     "sigmastudioz/agent-skills": {
       "stars": 2,
@@ -2553,11 +3065,11 @@
       "topics": [],
       "owner": "sigmastudioz",
       "avatar": "https://avatars.githubusercontent.com/u/7210532?v=4",
-      "fetchedAt": "2026-12-18T20:05:02.906Z"
+      "fetchedAt": "2026-12-20T12:04:03.001Z"
     },
     "sirmalloc/ccstatusline": {
-      "stars": 13815,
-      "forks": 630,
+      "stars": 13824,
+      "forks": 629,
       "language": "TypeScript",
       "license": "MIT",
       "pushedAt": "2026-12-07T08:44:51Z",
@@ -2578,11 +3090,11 @@
       ],
       "owner": "sirmalloc",
       "avatar": "https://avatars.githubusercontent.com/u/2913994?v=4",
-      "fetchedAt": "2026-12-18T20:06:22.735Z"
+      "fetchedAt": "2026-12-20T12:04:32.384Z"
     },
     "siteboon/claudecodeui": {
-      "stars": 15057,
-      "forks": 2241,
+      "stars": 15077,
+      "forks": 2243,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "pushedAt": "2026-12-18T19:55:16Z",
@@ -2606,7 +3118,7 @@
       ],
       "owner": "siteboon",
       "avatar": "https://avatars.githubusercontent.com/u/194797703?v=4",
-      "fetchedAt": "2026-12-18T20:06:23.709Z"
+      "fetchedAt": "2026-12-20T12:04:32.297Z"
     },
     "squirrelscan/skills": {
       "stars": 113,
@@ -2631,17 +3143,17 @@
       ],
       "owner": "squirrelscan",
       "avatar": "https://avatars.githubusercontent.com/u/252655516?v=4",
-      "fetchedAt": "2026-12-18T20:06:12.274Z"
+      "fetchedAt": "2026-12-20T12:04:27.758Z"
     },
     "stablyai/orca": {
-      "stars": 194265,
-      "forks": 12553,
+      "stars": 197854,
+      "forks": 12811,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T20:06:23Z",
+      "pushedAt": "2026-12-20T12:04:26Z",
       "defaultBranch": "main",
       "archived": false,
-      "contributors": 1185,
+      "contributors": 1217,
       "topics": [
         "ade",
         "agent-ide",
@@ -2666,11 +3178,34 @@
       ],
       "owner": "stablyai",
       "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
-      "fetchedAt": "2026-12-18T20:06:27.234Z"
+      "fetchedAt": "2026-12-20T12:04:36.332Z"
+    },
+    "stripe/agent-toolkit": {
+      "stars": 2147,
+      "forks": 409,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-19T00:27:03Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 42,
+      "topics": [
+        "ai",
+        "gemini-cli-extension",
+        "llm",
+        "llm-agents",
+        "mcp",
+        "python",
+        "typescript",
+        "workflows"
+      ],
+      "owner": "stripe",
+      "avatar": "https://avatars.githubusercontent.com/u/856813?v=4",
+      "fetchedAt": "2026-12-20T12:04:53.806Z"
     },
     "supabase/agent-skills": {
-      "stars": 3251,
-      "forks": 307,
+      "stars": 3257,
+      "forks": 310,
       "language": "TypeScript",
       "license": "MIT",
       "pushedAt": "2026-12-17T16:52:45Z",
@@ -2685,17 +3220,31 @@
       ],
       "owner": "supabase",
       "avatar": "https://avatars.githubusercontent.com/u/54469796?v=4",
-      "fetchedAt": "2026-12-18T20:04:56.869Z"
+      "fetchedAt": "2026-12-20T12:04:00.308Z"
     },
-    "supabase/supabase": {
-      "stars": 116148,
-      "forks": 14758,
+    "supabase/mcp": {
+      "stars": 3065,
+      "forks": 475,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T19:36:24Z",
+      "pushedAt": "2026-12-18T20:34:14Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 53,
+      "topics": [],
+      "owner": "supabase",
+      "avatar": "https://avatars.githubusercontent.com/u/54469796?v=4",
+      "fetchedAt": "2026-12-20T12:04:53.683Z"
+    },
+    "supabase/supabase": {
+      "stars": 116220,
+      "forks": 14773,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-20T04:34:37Z",
       "defaultBranch": "master",
       "archived": false,
-      "contributors": 2232,
+      "contributors": 2240,
       "topics": [
         "ai",
         "alternative",
@@ -2719,10 +3268,10 @@
       ],
       "owner": "supabase",
       "avatar": "https://avatars.githubusercontent.com/u/54469796?v=4",
-      "fetchedAt": "2026-12-18T20:07:02.092Z"
+      "fetchedAt": "2026-12-20T12:04:58.258Z"
     },
     "tavily-ai/tavily-mcp": {
-      "stars": 2532,
+      "stars": 2537,
       "forks": 313,
       "language": "TypeScript",
       "license": "MIT",
@@ -2733,14 +3282,14 @@
       "topics": [],
       "owner": "tavily-ai",
       "avatar": "https://avatars.githubusercontent.com/u/170207473?v=4",
-      "fetchedAt": "2026-12-18T20:06:55.894Z"
+      "fetchedAt": "2026-12-20T12:04:54.670Z"
     },
     "temporalio/temporal": {
-      "stars": 25157,
-      "forks": 2227,
+      "stars": 25171,
+      "forks": 2230,
       "language": "Go",
       "license": "MIT",
-      "pushedAt": "2026-12-18T19:52:02Z",
+      "pushedAt": "2026-12-20T01:17:21Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 343,
@@ -2764,14 +3313,43 @@
       ],
       "owner": "temporalio",
       "avatar": "https://avatars.githubusercontent.com/u/56493103?v=4",
-      "fetchedAt": "2026-12-18T20:07:02.414Z"
+      "fetchedAt": "2026-12-20T12:05:00.567Z"
     },
-    "The-PR-Agent/pr-agent": {
-      "stars": 17139,
-      "forks": 2309,
+    "teng-lin/notebooklm-py": {
+      "stars": 20619,
+      "forks": 2717,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-16T11:48:28Z",
+      "pushedAt": "2026-12-13T22:04:26Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 45,
+      "topics": [
+        "agentic-skill",
+        "claude-skills",
+        "gemini-notebook",
+        "gemini-notebook-api",
+        "gemini-notebook-skill",
+        "google-notebooklm",
+        "notebooklm",
+        "notebooklm-api",
+        "notebooklm-skill",
+        "openclaw-skills",
+        "python",
+        "python-api",
+        "sdk",
+        "skills"
+      ],
+      "owner": "teng-lin",
+      "avatar": "https://avatars.githubusercontent.com/u/737447?v=4",
+      "fetchedAt": "2026-12-20T12:04:26.738Z"
+    },
+    "The-PR-Agent/pr-agent": {
+      "stars": 17160,
+      "forks": 2311,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-19T20:57:15Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 498,
@@ -2788,14 +3366,49 @@
       ],
       "owner": "The-PR-Agent",
       "avatar": "https://avatars.githubusercontent.com/u/264152072?v=4",
-      "fetchedAt": "2026-12-18T20:06:04.751Z"
+      "fetchedAt": "2026-12-20T12:04:24.897Z"
+    },
+    "thedotmack/claude-mem": {
+      "stars": 123532,
+      "forks": 10873,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-20T08:47:03Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 482,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb",
+        "claude",
+        "claude-agent-sdk",
+        "claude-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "embeddings",
+        "long-term-memory",
+        "mem0",
+        "memory-engine",
+        "openmemory",
+        "rag",
+        "sqlite",
+        "supermemory"
+      ],
+      "owner": "thedotmack",
+      "avatar": "https://avatars.githubusercontent.com/u/683968?v=4",
+      "fetchedAt": "2026-12-20T12:04:59.525Z"
     },
     "thesysdev/openui": {
-      "stars": 24426,
-      "forks": 1620,
+      "stars": 24605,
+      "forks": 1637,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T19:59:40Z",
+      "pushedAt": "2026-12-20T11:59:02Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 66,
@@ -2813,7 +3426,7 @@
       ],
       "owner": "thesysdev",
       "avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
-      "fetchedAt": "2026-12-18T20:05:11.352Z"
+      "fetchedAt": "2026-12-20T12:04:04.807Z"
     },
     "tinybirdco/tinybird-agent-skills": {
       "stars": 21,
@@ -2827,11 +3440,11 @@
       "topics": [],
       "owner": "tinybirdco",
       "avatar": "https://avatars.githubusercontent.com/u/53208553?v=4",
-      "fetchedAt": "2026-12-18T20:05:01.858Z"
+      "fetchedAt": "2026-12-20T12:04:01.904Z"
     },
     "trailofbits/skills": {
-      "stars": 9035,
-      "forks": 802,
+      "stars": 9056,
+      "forks": 804,
       "language": "Python",
       "license": "CC-BY-SA-4.0",
       "pushedAt": "2026-12-17T16:36:14Z",
@@ -2843,11 +3456,11 @@
       ],
       "owner": "trailofbits",
       "avatar": "https://avatars.githubusercontent.com/u/2314423?v=4",
-      "fetchedAt": "2026-12-18T20:06:18.857Z"
+      "fetchedAt": "2026-12-20T12:04:29.839Z"
     },
     "triggerdotdev/trigger.dev": {
-      "stars": 16978,
-      "forks": 1574,
+      "stars": 16988,
+      "forks": 1579,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-18T11:03:12Z",
@@ -2871,11 +3484,11 @@
       ],
       "owner": "triggerdotdev",
       "avatar": "https://avatars.githubusercontent.com/u/95297378?v=4",
-      "fetchedAt": "2026-12-18T20:07:02.517Z"
+      "fetchedAt": "2026-12-20T12:05:01.274Z"
     },
     "tursodatabase/libsql": {
-      "stars": 17485,
-      "forks": 589,
+      "stars": 17487,
+      "forks": 590,
       "language": "C",
       "license": "MIT",
       "pushedAt": "2026-12-16T17:23:58Z",
@@ -2891,7 +3504,7 @@
       ],
       "owner": "tursodatabase",
       "avatar": "https://avatars.githubusercontent.com/u/139391156?v=4",
-      "fetchedAt": "2026-12-18T20:07:02.941Z"
+      "fetchedAt": "2026-12-20T12:04:58.264Z"
     },
     "ugurozpinar/agent-ready": {
       "stars": 0,
@@ -2910,14 +3523,14 @@
       ],
       "owner": "ugurozpinar",
       "avatar": "https://avatars.githubusercontent.com/u/1502043?v=4",
-      "fetchedAt": "2026-12-18T20:05:21.639Z"
+      "fetchedAt": "2026-12-20T12:04:07.232Z"
     },
     "upstash/context7": {
-      "stars": 66621,
-      "forks": 3400,
+      "stars": 66717,
+      "forks": 3416,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T15:43:42Z",
+      "pushedAt": "2026-12-18T21:17:19Z",
       "defaultBranch": "master",
       "archived": false,
       "contributors": 149,
@@ -2929,11 +3542,11 @@
       ],
       "owner": "upstash",
       "avatar": "https://avatars.githubusercontent.com/u/74989412?v=4",
-      "fetchedAt": "2026-12-18T20:06:55.893Z"
+      "fetchedAt": "2026-12-20T12:04:53.682Z"
     },
     "vercel-labs/agent-skills": {
-      "stars": 36085,
-      "forks": 3166,
+      "stars": 36143,
+      "forks": 3177,
       "language": "JavaScript",
       "license": null,
       "pushedAt": "2026-12-11T12:34:38Z",
@@ -2943,11 +3556,11 @@
       "topics": [],
       "owner": "vercel-labs",
       "avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
-      "fetchedAt": "2026-12-18T20:05:44.728Z"
+      "fetchedAt": "2026-12-20T12:04:16.756Z"
     },
     "vercel-labs/skills": {
-      "stars": 44172,
-      "forks": 3984,
+      "stars": 44363,
+      "forks": 4010,
       "language": "TypeScript",
       "license": "MIT",
       "pushedAt": "2026-12-17T05:11:03Z",
@@ -2957,7 +3570,7 @@
       "topics": [],
       "owner": "vercel-labs",
       "avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
-      "fetchedAt": "2026-12-18T20:06:28.947Z"
+      "fetchedAt": "2026-12-20T12:04:36.736Z"
     },
     "VladislavFurdak/dotnet-architecture-skills": {
       "stars": 25,
@@ -2971,11 +3584,11 @@
       "topics": [],
       "owner": "VladislavFurdak",
       "avatar": "https://avatars.githubusercontent.com/u/4522419?v=4",
-      "fetchedAt": "2026-12-18T20:05:30.397Z"
+      "fetchedAt": "2026-12-20T12:04:09.913Z"
     },
     "VoltAgent/claude-code-skills": {
-      "stars": 38216,
-      "forks": 4523,
+      "stars": 38262,
+      "forks": 4533,
       "language": null,
       "license": "MIT",
       "pushedAt": "2026-12-15T13:24:16Z",
@@ -2998,14 +3611,14 @@
       ],
       "owner": "VoltAgent",
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
-      "fetchedAt": "2026-12-18T20:04:31.432Z"
+      "fetchedAt": "2026-12-20T12:03:54.396Z"
     },
     "weaviate/weaviate": {
-      "stars": 17003,
-      "forks": 1459,
+      "stars": 17005,
+      "forks": 1458,
       "language": "Go",
       "license": null,
-      "pushedAt": "2026-12-18T17:54:14Z",
+      "pushedAt": "2026-12-19T13:30:23Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 194,
@@ -3033,7 +3646,7 @@
       ],
       "owner": "weaviate",
       "avatar": "https://avatars.githubusercontent.com/u/37794290?v=4",
-      "fetchedAt": "2026-12-18T20:07:02.951Z"
+      "fetchedAt": "2026-12-20T12:05:02.766Z"
     },
     "wrsmith108/varlock-claude-skill": {
       "stars": 34,
@@ -3053,10 +3666,10 @@
       ],
       "owner": "wrsmith108",
       "avatar": "https://avatars.githubusercontent.com/u/62075823?v=4",
-      "fetchedAt": "2026-12-18T20:06:20.072Z"
+      "fetchedAt": "2026-12-20T12:04:30.484Z"
     },
     "wshaddix/dotnet-skills": {
-      "stars": 95,
+      "stars": 97,
       "forks": 14,
       "language": "Python",
       "license": null,
@@ -3067,11 +3680,11 @@
       "topics": [],
       "owner": "wshaddix",
       "avatar": "https://avatars.githubusercontent.com/u/1106396?v=4",
-      "fetchedAt": "2026-12-18T20:05:35.131Z"
+      "fetchedAt": "2026-12-20T12:04:13.629Z"
     },
     "wshobson/agents": {
-      "stars": 43922,
-      "forks": 4642,
+      "stars": 43969,
+      "forks": 4646,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-14T17:34:46Z",
@@ -3102,10 +3715,10 @@
       ],
       "owner": "wshobson",
       "avatar": "https://avatars.githubusercontent.com/u/553618?v=4",
-      "fetchedAt": "2026-12-18T20:06:41.390Z"
+      "fetchedAt": "2026-12-20T12:04:39.244Z"
     },
     "wshuyi/x-article-publisher-skill": {
-      "stars": 882,
+      "stars": 883,
       "forks": 102,
       "language": "Python",
       "license": "MIT",
@@ -3116,11 +3729,46 @@
       "topics": [],
       "owner": "wshuyi",
       "avatar": "https://avatars.githubusercontent.com/u/4951629?v=4",
-      "fetchedAt": "2026-12-18T20:06:32.041Z"
+      "fetchedAt": "2026-12-20T12:04:36.621Z"
+    },
+    "yamadashy/repomix": {
+      "stars": 30027,
+      "forks": 1716,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-20T11:48:40Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "contributors": 95,
+      "topics": [
+        "ai",
+        "anthropic",
+        "artificial-intelligence",
+        "chatbot",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "developer-tools",
+        "gemini",
+        "genai",
+        "generative-ai",
+        "gpt",
+        "javascript",
+        "language-model",
+        "llama",
+        "llm",
+        "mcp",
+        "nodejs",
+        "openai",
+        "typescript"
+      ],
+      "owner": "yamadashy",
+      "avatar": "https://avatars.githubusercontent.com/u/5019072?v=4",
+      "fetchedAt": "2026-12-20T12:04:53.594Z"
     },
     "yusufkaraaslan/Skill_Seekers": {
-      "stars": 15527,
-      "forks": 1607,
+      "stars": 15530,
+      "forks": 1611,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-16T19:51:05Z",
@@ -3149,11 +3797,11 @@
       ],
       "owner": "yusufkaraaslan",
       "avatar": "https://avatars.githubusercontent.com/u/11597362?v=4",
-      "fetchedAt": "2026-12-18T20:05:56.040Z"
+      "fetchedAt": "2026-12-20T12:04:22.616Z"
     },
     "zarazhangrui/frontend-slides": {
-      "stars": 34735,
-      "forks": 2618,
+      "stars": 34804,
+      "forks": 2621,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2026-06-23T20:08:19Z",
@@ -3174,10 +3822,10 @@
       ],
       "owner": "zarazhangrui",
       "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
-      "fetchedAt": "2026-12-18T20:06:36.711Z"
+      "fetchedAt": "2026-12-20T12:04:37.767Z"
     },
     "zechenzhangAGI/AI-research-SKILLs": {
-      "stars": 15309,
+      "stars": 15332,
       "forks": 1062,
       "language": "TeX",
       "license": "MIT",
@@ -3203,21 +3851,21 @@
       ],
       "owner": "Orchestra-Research",
       "avatar": "https://avatars.githubusercontent.com/u/255636098?v=4",
-      "fetchedAt": "2026-12-18T20:04:41.996Z"
+      "fetchedAt": "2026-12-20T12:03:56.717Z"
     },
     "zubair-trabzada/geo-seo-claude": {
-      "stars": 12383,
-      "forks": 1828,
+      "stars": 12398,
+      "forks": 1831,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-18T06:27:06Z",
+      "pushedAt": "2026-12-20T06:25:24Z",
       "defaultBranch": "main",
       "archived": false,
       "contributors": 25,
       "topics": [],
       "owner": "zubair-trabzada",
       "avatar": "https://avatars.githubusercontent.com/u/13802400?v=4",
-      "fetchedAt": "2026-12-18T20:05:22.873Z"
+      "fetchedAt": "2026-12-20T12:04:08.248Z"
     },
     "zxkane/aws-skills": {
       "stars": 381,
@@ -3245,7 +3893,7 @@
       ],
       "owner": "zxkane",
       "avatar": "https://avatars.githubusercontent.com/u/843303?v=4",
-      "fetchedAt": "2026-12-18T20:04:25.266Z"
+      "fetchedAt": "2026-12-20T12:03:51.231Z"
     }
   }
 }
