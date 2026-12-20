@@ -1,0 +1,127 @@
+[
+  {
+    "name": "agents-sdk",
+    "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package.",
+    "path": "skills/agents-sdk/SKILL.md"
+  },
+  {
+    "name": "artifacts",
+    "description": "Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST API, or Git clients. Use for the env.ARTIFACTS binding, creating, forking, or importing repositories, repo-scoped tokens, and pushing commits from a Worker.",
+    "path": "skills/artifacts/SKILL.md"
+  },
+  {
+    "name": "basin",
+    "description": "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. Use for streaming data into R2 Iceberg tables, managing catalogs, or querying those tables; also use for requests using the former Data Platform, Pipelines, R2 Data Catalog, or R2 SQL names.",
+    "path": "skills/basin/SKILL.md"
+  },
+  {
+    "name": "cf-cli",
+    "description": "Cloudflare's official cf CLI (1.0, generally available) — the recommended default CLI for all new and existing Cloudflare projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf docs search, cf init/dev/build/deploy, migrating Wrangler projects with cf migrate, resource commands for DNS, zones, D1, KV, and R2 — and for choosi",
+    "path": "skills/cf-cli/SKILL.md"
+  },
+  {
+    "name": "cloudflare-app-bootstrap",
+    "description": "Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application behavior. Use for app setup or onboarding after the project exists; use frameworks-on-cloudflare or cf-cli to create or configure the project, and wrangler or cf-cli for isolated commands.",
+    "path": "skills/cloudflare-app-bootstrap/SKILL.md"
+  },
+  {
+    "name": "cloudflare-email-service",
+    "description": "Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration.",
+    "path": "skills/cloudflare-email-service/SKILL.md"
+  },
+  {
+    "name": "cloudflare-one-migrations",
+    "description": "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout.",
+    "path": "skills/cloudflare-one-migrations/SKILL.md"
+  },
+  {
+    "name": "cloudflare-one",
+    "description": "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors. Also use when an agent, script, crawler, or other non-browser client needs to reach a webpage or API protected by Cloudflare Access.",
+    "path": "skills/cloudflare-one/SKILL.md"
+  },
+  {
+    "name": "cloudflare",
+    "description": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need without naming a Cloudflare product; then find the relevant skill or documentation. Also use when a Cloudflare-proxied site shows a Cloudflare error page, a `52x` status, a 1xxx error code, or a Cloudflare `403`, ",
+    "path": "skills/cloudflare/SKILL.md"
+  },
+  {
+    "name": "durable-objects",
+    "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.",
+    "path": "skills/durable-objects/SKILL.md"
+  },
+  {
+    "name": "flagship",
+    "description": "Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation API, or Wrangler. Use for the Flagship binding, targeting rules, percentage rollouts and A/B splits, kill switches, local flag stores, and flag-related API tokens.",
+    "path": "skills/flagship/SKILL.md"
+  },
+  {
+    "name": "frameworks-on-cloudflare",
+    "description": "Build, migrate, and deploy web-framework applications on Cloudflare Workers. Use when a framework project such as Astro, SvelteKit, React Router, TanStack Start, Nuxt, Hono, or a React or Vue SPA targets Cloudflare, or when a framework repository contains Workers deployment configuration.",
+    "path": "skills/frameworks-on-cloudflare/SKILL.md"
+  },
+  {
+    "name": "gateway-workers",
+    "description": "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation.",
+    "path": "skills/gateway-workers/SKILL.md"
+  },
+  {
+    "name": "k2",
+    "description": "Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. Use for stream setup, producing from Workers or HTTP, configuring retention and inputs, and consuming through subscriptions.",
+    "path": "skills/k2/SKILL.md"
+  },
+  {
+    "name": "nextjs-on-cloudflare",
+    "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext for Workers. For setup, migration, or deployment, install vinext's upstream skills with `npx skills add cloudflare/vinext` if missing, then read and follow the applicable skill and",
+    "path": "skills/nextjs-on-cloudflare/SKILL.md"
+  },
+  {
+    "name": "programmable-flow-protection",
+    "description": "Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP packets for Magic Transit. Use for `cf_ebpf_main`, pfp-tools, pfp-verifier errors, PCAP debugging, PFP rules, state, challenges, and parameter maps, and for custom UDP protocols, such as gaming or VoIP, that must survive spoofed floods.",
+    "path": "skills/programmable-flow-protection/SKILL.md"
+  },
+  {
+    "name": "sandbox-migrate-to-next",
+    "description": "Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview.",
+    "path": "skills/sandbox-migrate-to-next/SKILL.md"
+  },
+  {
+    "name": "sandbox-next",
+    "description": "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app.",
+    "path": "skills/sandbox-next/SKILL.md"
+  },
+  {
+    "name": "sandbox-stable",
+    "description": "Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations.",
+    "path": "skills/sandbox-stable/SKILL.md"
+  },
+  {
+    "name": "turnstile-spin",
+    "description": "Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify.",
+    "path": "skills/turnstile-spin/SKILL.md"
+  },
+  {
+    "name": "web-perf",
+    "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
+    "path": "skills/web-perf/SKILL.md"
+  },
+  {
+    "name": "workers-best-practices",
+    "description": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+    "path": "skills/workers-best-practices/SKILL.md"
+  },
+  {
+    "name": "workers-development",
+    "description": "Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite plugin, using Local Explorer to read and seed binding data and query local traces and logs. Also routes production debugging to Workers observability. Use for debugging requests whether or not the project uses Wrangler.",
+    "path": "skills/workers-development/SKILL.md"
+  },
+  {
+    "name": "workers-profiling",
+    "description": "Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this information to optimize your code.",
+    "path": "skills/workers-profiling/SKILL.md"
+  },
+  {
+    "name": "wrangler",
+    "description": "Run or troubleshoot Wrangler CLI commands in existing projects that still have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. Cloudflare CLI (cf) 1.0 is the recommended default for all new applications, and existing Wrangler projects are advised to attempt migrating to cf with cf migrate.",
+    "path": "skills/wrangler/SKILL.md"
+  }
+]

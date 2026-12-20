@@ -1,0 +1,88 @@
+/* Skill detail page components. Uses the role tokens from shared.css only. */
+
+/* Breadcrumb and byline */
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.5rem; font-size: 0.875rem; color: var(--muted); }
+.crumbs a:hover { color: var(--accent-fg); }
+.crumbs a.cat { display: inline-flex; align-items: center; gap: 0.4rem; }
+.crumbs [aria-current] { color: var(--ink); font-weight: 600; }
+.byline { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.65rem; font-size: 0.9rem; }
+.byline .avatar { width: 1.75rem; height: 1.75rem; }
+.byline a { font-weight: 600; }
+.byline a:hover { color: var(--accent-fg); }
+.detail-title { font-size: clamp(2.5rem, 1.2rem + 5vw, 4.25rem); }
+.detail-sum { max-width: 40rem; color: var(--muted); font-size: 1.125rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.actions svg { width: 1rem; height: 1rem; }
+
+/* Stats */
+.stat-row { display: grid; gap: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; }
+@media (min-width: 768px) { .stat-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.stat { padding: 1rem 1.1rem; border-radius: 1rem; border: 1px solid var(--line); background: var(--surface); }
+.stat dt { display: flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; }
+.stat dt svg { width: 0.9rem; height: 0.9rem; color: var(--accent-fg); }
+.stat dd { margin: 0.15rem 0 0; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 1.9rem); font-weight: 800; font-stretch: 90%; letter-spacing: -0.02em; line-height: 1.15; font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stat dd small { font-size: 0.8rem; font-weight: 600; color: var(--accent-fg); letter-spacing: 0; font-stretch: 100%; }
+
+/* Install panel */
+.install { border-radius: 1.1rem; border: 1px solid var(--line); background: var(--surface); overflow: hidden; }
+.install-head { padding: 0.9rem 1.1rem 0; }
+.install-head h2, .install-head h3 { font-size: 1rem; font-weight: 700; }
+.install .tabs { padding-inline: 0.6rem; }
+.install [role=tabpanel] { padding: 1rem 1.1rem 1.1rem; }
+.cmd { display: flex; align-items: stretch; border-radius: 0.8rem; border: 1px solid var(--line); background: var(--subtle); overflow: hidden; }
+.cmd code { flex: 1; min-width: 0; padding: 0.8rem 1rem; overflow-x: auto; white-space: pre; font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.6; scrollbar-width: thin; }
+.cmd code::before { content: "$ "; color: var(--muted); user-select: none; }
+.cmd code.plain::before { content: none; }
+.copy { display: inline-flex; align-items: center; gap: 0.4rem; flex: none; min-height: 2.75rem; padding: 0 0.9rem; border: 0; border-inline-start: 1px solid var(--line); background: var(--surface); font-size: 0.85rem; font-weight: 600; color: var(--ink); }
+.copy:hover { background: var(--accent-soft); color: var(--accent-soft-fg); }
+.copy svg { width: 1rem; height: 1rem; }
+.copy[data-done] { background: var(--accent-soft); color: var(--accent-soft-fg); }
+.install .note { margin-block-start: 0.75rem; color: var(--muted); font-size: 0.875rem; }
+
+/* Side cards */
+.side { display: grid; gap: 1.75rem; align-content: start; }
+.side h2 { margin-block-end: 0.7rem; font-size: 0.95rem; font-weight: 700; }
+.facts { margin: 0; border-radius: 1rem; border: 1px solid var(--line); background: var(--surface); padding-inline: 1rem; }
+.facts div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-block: 0.7rem; font-size: 0.9rem; border-block-end: 1px solid var(--line); }
+.facts div:last-child { border-block-end: 0; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: end; font-weight: 600; font-variant-numeric: tabular-nums; }
+.rankbox { border-radius: 1rem; border: 1px solid var(--line); background: var(--surface); padding: 0.4rem; }
+.rankbox li { display: grid; grid-template-columns: 1.75rem minmax(0, 1fr) auto; align-items: center; gap: 0.5rem; padding: 0.5rem 0.6rem; border-radius: 0.7rem; font-size: 0.875rem; }
+.rankbox li[aria-current] { background: var(--accent-soft); color: var(--accent-soft-fg); font-weight: 700; }
+.rankbox .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+.rankbox li[aria-current] .n { color: inherit; }
+.rankbox .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rankbox .bar { grid-column: 2 / 4; height: 0.3rem; border-radius: 999px; background: var(--line); overflow: hidden; }
+.rankbox .bar i { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+.rankbox li[aria-current] .bar { background: color-mix(in oklch, var(--accent) 25%, transparent); }
+
+/* Rendered Markdown */
+.prose { max-width: 44rem; font-size: 1rem; line-height: 1.7; }
+.prose > * + * { margin-block-start: 1rem; }
+.prose h3, .prose h4 { margin-block-start: 2rem; font-weight: 800; font-stretch: 90%; letter-spacing: -0.015em; line-height: 1.2; }
+.prose h3 { font-size: 1.4rem; }
+.prose h4 { font-size: 1.1rem; }
+.prose a { color: var(--accent-fg); text-decoration: underline; text-underline-offset: 3px; }
+.prose ul { padding-inline-start: 1.25rem; list-style: disc; }
+.prose ul li + li { margin-block-start: 0.35rem; }
+.prose li::marker { color: var(--accent-fg); }
+.prose code { padding: 0.12rem 0.35rem; border-radius: 0.35rem; background: var(--subtle); border: 1px solid var(--line); font-family: var(--font-mono); font-size: 0.85em; }
+.prose pre { padding: 1rem 1.1rem; border-radius: 0.85rem; border: 1px solid var(--line); background: var(--subtle); overflow-x: auto; line-height: 1.6; }
+.prose pre code { padding: 0; border: 0; background: none; font-size: 0.8125rem; }
+.prose blockquote { margin-inline: 0; padding: 0.25rem 0 0.25rem 1rem; border-inline-start: 3px solid var(--accent); color: var(--muted); }
+.prose .tbl { overflow-x: auto; border-radius: 0.85rem; border: 1px solid var(--line); }
+.prose table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 26rem; }
+.prose th, .prose td { padding: 0.6rem 0.9rem; text-align: start; border-block-end: 1px solid var(--line); }
+.prose tr:last-child td { border-block-end: 0; }
+.prose thead th { background: var(--subtle); }
+.readme-box { max-height: 40rem; overflow: auto; overscroll-behavior: contain; padding: 1.25rem; border-radius: 1.1rem; border: 1px solid var(--line); background: var(--surface); }
+@media (min-width: 640px) { .readme-box { padding: 2rem; } }
+.src-note { margin-block-start: 0.4rem; color: var(--muted); font-size: 0.875rem; }
+.src-note a { color: var(--accent-fg); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.dsec { padding-block-start: 3rem; }
+.dsec > h2 { font-size: 1.75rem; font-weight: 800; font-stretch: 88%; letter-spacing: -0.02em; line-height: 1.1; margin-block-end: 1.25rem; }
+
+/* Mockup control: choose which skill is shown */
+.mock-pick { display: inline-flex; align-items: center; gap: 0.4rem; padding-inline: 0.5rem 0.25rem; color: var(--muted); font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+.mock-pick select { max-width: 11rem; min-height: 2rem; padding: 0 0.5rem; border-radius: 0.6rem; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font: inherit; font-size: 0.85rem; }

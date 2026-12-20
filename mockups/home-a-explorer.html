@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home A: Explorer. awesome-skills mockup</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..900&family=Instrument+Serif:ital@0;1&family=Spline+Sans+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="shared.css" />
+    <script src="shared.js"></script>
+    <style>
+      :root {
+        --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+        --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+      }
+      .display,
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-sans);
+        letter-spacing: -0.02em;
+      }
+      h1 em,
+      h2 em {
+        font-family: var(--font-serif);
+        font-style: italic;
+        font-weight: 400;
+        font-size: 1.12em;
+        letter-spacing: 0;
+        color: var(--accent-fg);
+      }
+      .hero {
+        border-block-end: 1px solid var(--line);
+        background: radial-gradient(
+          60rem 24rem at 85% -10%,
+          color-mix(in oklch, var(--accent) 14%, transparent),
+          transparent 70%
+        );
+      }
+      .hero .wrap {
+        display: grid;
+        gap: 2.5rem;
+        padding-block: 3.5rem 3rem;
+      }
+      @media (min-width: 1024px) {
+        .hero .wrap {
+          grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+          align-items: center;
+          gap: 4rem;
+          padding-block: 5rem 4.5rem;
+        }
+      }
+      .hero h1 {
+        font-size: clamp(2.75rem, 1.2rem + 5.5vw, 4.75rem);
+      }
+      .hero .lede {
+        margin-block-start: 1.25rem;
+        max-width: 30rem;
+        font-size: 1.2rem;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+      .hero .facts {
+        margin-block-start: 2.25rem;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+      .hero .facts span {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        padding-inline-start: 1rem;
+        border-inline-start: 2px solid var(--accent-soft);
+        color: var(--muted);
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .hero .facts b {
+        color: var(--ink);
+        font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.25rem);
+        font-weight: 800;
+        font-stretch: 86%;
+        line-height: 1;
+        letter-spacing: -0.02em;
+        text-transform: none;
+      }
+      .hero h1 {
+        font-weight: 600;
+        line-height: 0.98;
+      }
+      .eyebrow {
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        font-weight: 500;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--accent-fg);
+      }
+      .live {
+        display: inline-block;
+        width: 0.5rem;
+        height: 0.5rem;
+        margin-inline-end: 0.55rem;
+        border-radius: 50%;
+        background: var(--accent-fg);
+        box-shadow: 0 0 0 4px var(--accent-soft);
+        vertical-align: middle;
+      }
+      .install {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        margin-block-start: 1.5rem;
+        padding: 0.6rem 0.9rem;
+        border-radius: 0.8rem;
+        border: 1px solid var(--line);
+        background: var(--subtle);
+        font-family: var(--font-mono);
+        font-size: 0.9rem;
+        color: var(--ink);
+      }
+      .install .prompt {
+        color: var(--accent-fg);
+      }
+
+      .steps {
+        padding-block: 3.5rem 0;
+      }
+      .steps h2 {
+        margin-block-start: 0.75rem;
+        max-width: 36rem;
+        font-size: clamp(1.9rem, 1.2rem + 2.2vw, 2.75rem);
+        font-weight: 800;
+        font-stretch: 86%;
+        letter-spacing: -0.02em;
+        line-height: 1.05;
+      }
+      .step-grid {
+        display: grid;
+        gap: 1px;
+        margin-block-start: 2.5rem;
+        border: 1px solid var(--line);
+        border-radius: 1.25rem;
+        overflow: hidden;
+        background: var(--line);
+      }
+      @media (min-width: 900px) {
+        .step-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+      .step-grid li {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 1.75rem;
+        background: var(--surface);
+      }
+      .step-grid .num {
+        font-family: var(--font-mono);
+        font-size: 0.85rem;
+        color: var(--accent-fg);
+        letter-spacing: 0.08em;
+      }
+      .step-grid h3 {
+        font-size: 1.45rem;
+        font-weight: 800;
+        font-stretch: 86%;
+        letter-spacing: -0.01em;
+      }
+      .step-grid p {
+        color: var(--muted);
+      }
+      .cmd {
+        margin-block-start: auto;
+        padding: 0.6rem 0.8rem;
+        border-radius: 0.7rem;
+        background: var(--subtle);
+        font-family: var(--font-mono);
+        font-size: 0.82rem;
+        overflow-x: auto;
+        white-space: nowrap;
+      }
+      .pal {
+        border-radius: 1.25rem;
+        border: 1px solid var(--line-strong);
+        background: var(--surface);
+        box-shadow: var(--shadow-lift);
+        overflow: hidden;
+      }
+      .pal .search {
+        border: 0;
+        border-radius: 0;
+        border-block-end: 1px solid var(--line);
+        min-height: 3.75rem;
+        outline: none;
+      }
+      .pal .search:focus-within {
+        outline: none;
+        background: var(--subtle);
+      }
+      .pal-head {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.75rem 1.25rem 0.35rem;
+        color: var(--muted);
+        font-size: 0.8rem;
+        font-weight: 600;
+      }
+      .pal ul[data-results] {
+        padding: 0.35rem 0.5rem 0.5rem;
+      }
+      .pal li[role="option"] {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        padding: 0.6rem 0.75rem;
+        border-radius: 0.75rem;
+        cursor: pointer;
+      }
+      .pal li[aria-selected="true"] {
+        background: var(--accent-soft);
+      }
+      .pal-text {
+        flex: 1;
+        min-width: 0;
+        display: grid;
+      }
+      .pal-text b {
+        font-weight: 700;
+      }
+      .pal-text small {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+      .pal-empty {
+        padding: 1.25rem 0.75rem;
+        color: var(--muted);
+      }
+      .pal-foot {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.25rem;
+        padding: 0.7rem 1.25rem;
+        border-block-start: 1px solid var(--line);
+        background: var(--subtle);
+        color: var(--muted);
+        font-size: 0.8rem;
+      }
+      .pal-foot span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      .cat-strip {
+        display: grid;
+        gap: 0.75rem;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding-block: 2rem;
+      }
+      @media (min-width: 640px) {
+        .cat-strip {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+      }
+      @media (min-width: 1024px) {
+        .cat-strip {
+          grid-template-columns: repeat(8, minmax(0, 1fr));
+        }
+      }
+      .cat-link {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 0.9rem;
+        border-radius: 1rem;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        transition:
+          border-color 0.15s,
+          background 0.15s;
+      }
+      .cat-link:hover {
+        border-color: var(--accent-fg);
+        background: var(--accent-soft);
+      }
+      .cat-link b {
+        font-size: 0.9rem;
+        line-height: 1.2;
+        font-weight: 600;
+      }
+      .cat-link small {
+        display: block;
+        margin-block-start: 0.15rem;
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+
+      .hub {
+        padding-block: 1.5rem 0;
+      }
+      .hub .head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 0.75rem 1.5rem;
+      }
+      .hub h2 {
+        font-size: 1.75rem;
+        font-weight: 800;
+        font-stretch: 88%;
+        letter-spacing: -0.02em;
+      }
+      .hub .note {
+        margin-block: 0.25rem 0;
+        color: var(--muted);
+      }
+      .hub .tabs {
+        margin-block: 1.25rem 1.5rem;
+      }
+
+      .cta {
+        margin-block-start: 4rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        padding: 2rem;
+        border-radius: 1.25rem;
+        background: var(--band);
+        color: var(--on-band);
+      }
+      .cta h2 {
+        font-size: clamp(2rem, 1.2rem + 2.5vw, 2.75rem);
+        font-weight: 800;
+        font-stretch: 86%;
+        letter-spacing: -0.02em;
+        line-height: 1.05;
+      }
+      .cta h2 em {
+        color: inherit;
+      }
+      .cta p {
+        margin-block-start: 0.5rem;
+        max-width: 34rem;
+        color: var(--on-band-muted);
+      }
+      .cta .btn {
+        border-color: color-mix(in oklch, white 50%, transparent);
+      }
+      .cta .btn:hover {
+        background: color-mix(in oklch, white 14%, transparent);
+        border-color: white;
+      }
+      .cta .btn-primary {
+        background: var(--band-action);
+        color: var(--on-band-action);
+        border-color: var(--band-action);
+      }
+      .cta .btn-primary:hover {
+        background: var(--violet-100);
+      }
+      .display,
+      .hero h1,
+      .steps h2,
+      .hub h2,
+      .cta h2,
+      .step-grid h3 {
+        font-weight: 600;
+        font-stretch: 100%;
+        letter-spacing: -0.025em;
+      }
+      .center {
+        text-align: center;
+      }
+      .center .note {
+        margin-inline: auto;
+        max-width: 36rem;
+      }
+      .steps .center h2 {
+        margin-inline: auto;
+        max-width: none;
+      }
+      .step-grid li {
+        align-items: center;
+        text-align: center;
+      }
+      .step-ico {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 3rem;
+        height: 3rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 0.5rem;
+        color: var(--ink);
+      }
+      .step-grid .cmd {
+        margin-block-start: 0.5rem;
+        max-width: 100%;
+      }
+      .cats-sec {
+        padding-block: 3rem 0;
+      }
+      .cats-sec h2 {
+        margin-block: 0.75rem 2rem;
+        font-size: clamp(1.9rem, 1.2rem + 2.2vw, 2.75rem);
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        line-height: 1.05;
+      }
+      .cat-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        border-inline-start: 1px solid var(--line);
+        border-block-start: 1px solid var(--line);
+        border-radius: 0.5rem;
+        overflow: hidden;
+      }
+      @media (min-width: 640px) {
+        .cat-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (min-width: 1024px) {
+        .cat-grid {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+      }
+      .cat-grid li {
+        border-inline-end: 1px solid var(--line);
+        border-block-end: 1px solid var(--line);
+      }
+      .cat-cell {
+        display: flex;
+        flex-direction: column;
+        gap: 0.85rem;
+        height: 100%;
+        padding: 1.25rem;
+        background: var(--surface);
+        transition: background 0.15s;
+      }
+      .cat-cell:hover {
+        background: var(--accent-soft);
+      }
+      .cat-head {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+      .cat-head b {
+        display: block;
+        font-size: 0.95rem;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+      .cat-head small {
+        color: var(--muted);
+        font-size: 0.75rem;
+      }
+      .cat-cell > p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.85rem;
+        line-height: 1.5;
+      }
+      .cat-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        margin: auto 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .cat-tags li {
+        padding: 0.15rem 0.4rem;
+        border: 1px solid var(--line);
+        border-radius: 0.35rem;
+        background: var(--subtle);
+        font-family: var(--font-mono);
+        font-size: 0.64rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header data-mount="header"></header>
+
+    <main>
+      <section class="hero" aria-labelledby="t">
+        <div class="wrap">
+          <div>
+            <p class="eyebrow">
+              <span class="live" aria-hidden="true"></span>Curated skill
+              directory
+            </p>
+            <h1 id="t" class="display" style="margin-block-start: 1rem">
+              Find the skill your agent is <em>missing</em>
+            </h1>
+            <p class="lede">
+              Agent skills you can install, ranked by GitHub stars and kept as
+              Markdown files in this repository.
+            </p>
+            <p class="facts nums" id="facts"></p>
+            <p class="install nums">
+              <span class="prompt" aria-hidden="true">$</span> npx skills add
+              owner/repo@skill-name
+            </p>
+          </div>
+          <div class="pal" id="pal">
+            <label class="search">
+              <span data-search-icon></span>
+              <span class="sr-only">Search skills</span>
+              <input
+                type="search"
+                placeholder="Search by name, tag or category"
+                autocomplete="off"
+              />
+              <span class="kbd" aria-hidden="true">/</span>
+            </label>
+            <div class="pal-head">
+              <span data-label>Trending now</span
+              ><span>by stars gained this week</span>
+            </div>
+            <ul data-results role="listbox" aria-label="Results"></ul>
+            <div class="pal-foot">
+              <span
+                ><span class="kbd">↑</span><span class="kbd">↓</span> to
+                move</span
+              ><span><span class="kbd">Enter</span> to open</span
+              ><span><span class="kbd">/</span> to search from anywhere</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap cats-sec" aria-labelledby="cats-t">
+        <p class="eyebrow">By discipline</p>
+        <h2 id="cats-t">Browse by <em>category</em></h2>
+        <ul class="cat-grid" id="cats" aria-label="Categories"></ul>
+      </section>
+
+      <section class="wrap hub" aria-labelledby="hub-t">
+        <div class="head">
+          <div>
+            <p class="eyebrow">Catalogue</p>
+            <h2 id="hub-t" style="margin-block-start: 0.5rem">
+              Explore the <em>catalogue</em>
+            </h2>
+            <p class="note">
+              One place for every view. Switch tabs instead of scrolling past
+              five sections.
+            </p>
+          </div>
+          <a class="more-link" href="#">Browse all skills</a>
+        </div>
+        <div id="hub">
+          <div class="tabs" role="tablist" aria-label="Views">
+            <button class="tab" role="tab">Trending</button>
+            <button class="tab" role="tab">
+              New this week <span class="tab-count" id="n-new"></span>
+            </button>
+            <button class="tab" role="tab">Featured</button>
+            <button class="tab" role="tab">Latest</button>
+            <button class="tab" role="tab">Most starred</button>
+          </div>
+          <div role="tabpanel"><ol class="card-grid" id="p0"></ol></div>
+          <div role="tabpanel"><ul class="card-grid" id="p1"></ul></div>
+          <div role="tabpanel"><ul class="card-grid" id="p2"></ul></div>
+          <div role="tabpanel"><ul class="card-grid" id="p3"></ul></div>
+          <div role="tabpanel"><ol class="card-grid" id="p4"></ol></div>
+        </div>
+      </section>
+
+      <section class="wrap steps" aria-labelledby="steps-t">
+        <div class="center">
+          <p class="eyebrow">Three steps</p>
+          <h2 id="steps-t">How it <em>works</em></h2>
+          <p class="note">From discovery to install in under a minute</p>
+        </div>
+        <ol class="step-grid">
+          <li>
+            <span class="step-ico" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" /></svg></span
+            ><span class="num">01</span>
+            <h3>Discover</h3>
+            <p>
+              Browse the verified catalogue across every category. Filter by
+              platform, quality and use case.
+            </p>
+            <code class="cmd">agentskills.io/skills</code>
+          </li>
+          <li>
+            <span class="step-ico" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m4 17 6-5-6-5M12 19h8" /></svg></span
+            ><span class="num">02</span>
+            <h3>Install</h3>
+            <p>
+              One command through the CLI, or drop the SKILL.md file into your
+              agent's skills folder.
+            </p>
+            <code class="cmd">npx skills add owner/repo@skill-name</code>
+          </li>
+          <li>
+            <span class="step-ico" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1 0-2.9s-2.1-.7-3 0zM12 15l-3-3a22 22 0 0 1 2-3.9A12 12 0 0 1 21 3c0 4-1.2 7.3-3.9 9.9L12 15z"
+                /></svg></span
+            ><span class="num">03</span>
+            <h3>Supercharge</h3>
+            <p>
+              Your agent gains the new capability at once. Works across Claude
+              Code, Codex, Cursor and more.
+            </p>
+            <code class="cmd">Works everywhere</code>
+          </li>
+        </ol>
+
+                <div class="cta">
+          <div>
+            <h2 class="display">Missing a <em>skill</em>?</h2>
+            <p>
+              Each entry is one Markdown file in the skills folder. Open a pull
+              request with yours, or file an issue and we will add it.
+            </p>
+          </div>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap">
+            <a class="btn btn-primary" href="#">Read the guide</a
+            ><a class="btn" href="#">Suggest a skill</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer data-mount="footer"></footer>
+    <div data-mount="switcher" data-current="home-a-explorer.html"></div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var A = AS;
+        document.querySelector("[data-search-icon]").innerHTML = A.searchIcon;
+        document.getElementById("facts").innerHTML =
+          "<span><b>" +
+          A.skills.length +
+          "</b> skills</span><span><b>" +
+          A.fmt(A.totalStars) +
+          "</b> GitHub stars</span><span><b>" +
+          A.cats.length +
+          "</b> categories</span>";
+        document.getElementById("cats").innerHTML = A.cats
+          .map(function (c) {
+            var tags = A.skills
+              .filter(function (s) {
+                return s.cat === c.id;
+              })
+              .slice(0, 3);
+            return (
+              '<li><a class="cat-cell" href="#" style="' +
+              A.hv(c) +
+              '"><span class="cat-head"><span class="cat-tile">' +
+              A.icon(c.id) +
+              "</span><span><b>" +
+              A.esc(c.name) +
+              "</b><small>" +
+              c.count +
+              (c.count === 1 ? " skill" : " skills") +
+              "</small></span></span><p>" +
+              A.esc(c.desc) +
+              '</p><ul class="cat-tags">' +
+              tags
+                .map(function (s) {
+                  return "<li>" + A.esc(s.slug) + "</li>";
+                })
+                .join("") +
+              "</ul></a></li>"
+            );
+          })
+          .join("");
+        document.getElementById("n-new").textContent = A.fresh.length;
+        function fill(id, list, opt) {
+          document.getElementById(id).innerHTML = list
+            .slice(0, 6)
+            .map(function (s, i) {
+              return (
+                "<li>" +
+                A.card(s, typeof opt === "function" ? opt(i) : opt) +
+                "</li>"
+              );
+            })
+            .join("");
+        }
+        fill("p0", A.trending, function (i) {
+          return { rank: i + 1, delta: true };
+        });
+        fill("p1", A.fresh, { badge: "New", date: true });
+        fill("p2", A.featured, { badge: "Featured" });
+        fill("p3", A.latest, { date: true });
+        fill("p4", A.popular, function (i) {
+          return { rank: i + 1 };
+        });
+        A.tabs(document.getElementById("hub"));
+        A.palette(document.getElementById("pal"), 5);
+      });
+    </script>
+  </body>
+</html>

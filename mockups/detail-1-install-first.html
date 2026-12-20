@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detail 1: Install first. awesome-skills mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="detail.css">
+<script src="shared.js"></script>
+<script src="detail.js"></script>
+<style>
+  .top { border-block-end: 1px solid var(--line); background:
+    radial-gradient(50rem 22rem at 90% -20%, color-mix(in oklch, var(--accent) 13%, transparent), transparent 70%), var(--subtle); }
+  .top .wrap { padding-block: 1.5rem 2.5rem; }
+  .top-grid { display: grid; gap: 2rem; margin-block-start: 2rem; }
+  @media (min-width: 1024px) { .top-grid { grid-template-columns: minmax(0, 1fr) 25rem; gap: 3.5rem; align-items: start; } }
+  .top-grid .detail-title { margin-block-start: 1rem; }
+  .top-grid .detail-sum { margin-block-start: 1.1rem; }
+  .top-grid .actions { margin-block-start: 1.5rem; }
+  .top-grid .tags { margin-block-start: 1.25rem; }
+  .stats-wrap { padding-block-start: 2rem; }
+  .cols { display: grid; gap: 2.5rem; padding-block-start: 3rem; }
+  @media (min-width: 1024px) { .cols { grid-template-columns: minmax(0, 1fr) 20rem; gap: 3.5rem; } .side { position: sticky; top: 5.5rem; align-self: start; } }
+  .cols .main section + section { margin-block-start: 3rem; }
+  .top .tags li { background: var(--surface); border: 1px solid var(--line); }
+  .cols h2.big, .cols .main h2 { margin-block-end: 1.25rem; font-size: 1.75rem; font-weight: 800; font-stretch: 88%; letter-spacing: -0.02em; line-height: 1.1; }
+  .related { padding-block-start: 4rem; }
+</style>
+</head>
+<body>
+<header data-mount="header"></header>
+
+<main id="app"></main>
+
+<footer data-mount="footer"></footer>
+<div data-mount="switcher" data-current="detail-1-install-first.html"></div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var s = DS.get(), c = AS.cat(s);
+  document.title = s.name + ". awesome-skills mockup";
+  document.getElementById("app").innerHTML =
+    '<div class="top"><div class="wrap">' + DS.crumbs(s) +
+      '<div class="top-grid"><div>' + DS.byline(s) +
+        '<h1 class="detail-title display">' + AS.esc(s.name) + "</h1>" +
+        '<p class="detail-sum">' + AS.esc(s.summary) + "</p>" + DS.actions(s) + DS.tags(s) + "</div>" +
+      DS.install(s) + "</div></div></div>" +
+    '<div class="wrap stats-wrap">' + DS.stats(s) + "</div>" +
+    '<div class="wrap cols"><div class="main" style="min-width:0">' +
+      '<section aria-labelledby="ov"><h2 id="ov">Overview</h2>' + DS.overview(s) + "</section>" +
+      '<section aria-labelledby="rd"><h2 id="rd">From the README</h2>' + DS.readmeBlock(s) + "</section></div>" +
+      '<aside class="side" aria-label="Details"><section aria-labelledby="rk"><h2 id="rk">Where it ranks</h2>' + DS.rank(s) + "</section>" +
+      '<section aria-labelledby="ft"><h2 id="ft">Details</h2>' + DS.facts(s) + "</section></aside></div>" +
+    '<section class="wrap related" aria-labelledby="rel"><div class="section-head"><div><h2 id="rel">Related skills</h2></div><a class="more-link" href="#">More in ' + AS.esc(c.name) + '</a></div><ul class="card-grid" style="grid-template-columns:repeat(auto-fill,minmax(16rem,1fr))">' + DS.related(s) + "</ul></section>";
+  var bar = document.querySelector(".mock-bar nav");
+  var pick = document.createElement("span");
+  pick.setAttribute("data-pick", "");
+  bar.appendChild(pick);
+  DS.wire();
+});
+</script>
+</body>
+</html>

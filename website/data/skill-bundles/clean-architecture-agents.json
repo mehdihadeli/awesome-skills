@@ -1,0 +1,157 @@
+[
+  {
+    "name": "dotnet-clean-architecture",
+    "description": "Scaffolds a complete .NET solution following Clean Architecture principles with proper layer separation (API, Application, Domain, Infrastructure). Creates project structure, dependency injection setup, and cross-cutting concerns configuration.",
+    "path": "skills/01-dotnet-clean-architecture/SKILL.md"
+  },
+  {
+    "name": "cqrs-command-generator",
+    "description": "Generates CQRS Commands with Handlers, Validators, and Request DTOs following Clean Architecture patterns. Commands represent actions that modify state and return Result types for proper error handling.",
+    "path": "skills/02-cqrs-command-generator/SKILL.md"
+  },
+  {
+    "name": "cqrs-query-generator",
+    "description": "Generates CQRS Queries with Handlers and Response DTOs for read operations. Uses Dapper for optimized read queries, bypassing the domain model for better performance.",
+    "path": "skills/03-cqrs-query-generator/SKILL.md"
+  },
+  {
+    "name": "domain-entity-generator",
+    "description": "Generates Domain Entities following DDD principles with factory methods, private setters, domain events, and proper encapsulation. Supports aggregate roots, child entities, and value objects.",
+    "path": "skills/04-domain-entity-generator/SKILL.md"
+  },
+  {
+    "name": "repository-pattern",
+    "description": "Generates Repository interfaces and implementations following the Repository pattern. Provides data access abstraction for aggregate roots with EF Core implementations.",
+    "path": "skills/05-repository-pattern/SKILL.md"
+  },
+  {
+    "name": "ef-core-configuration",
+    "description": "Generates Entity Framework Core configurations using Fluent API. Maps domain entities to database tables with proper relationships, constraints, and conventions.",
+    "path": "skills/06-ef-core-configuration/SKILL.md"
+  },
+  {
+    "name": "api-controller-generator",
+    "description": "Generates RESTful API Controllers with proper routing, versioning, authorization, and MediatR integration. Follows REST conventions and Clean Architecture patterns.",
+    "path": "skills/07-legacy-api-controllers/SKILL.md"
+  },
+  {
+    "name": "minimal-api-endpoints",
+    "description": "Generates Minimal API endpoints following Microsoft's recommended approach. Creates fast, testable HTTP APIs with minimal code using MapGet/MapPost/MapPut/MapDelete. Preferred over controller-based APIs for new projects.",
+    "path": "skills/07-minimal-api-endpoints/SKILL.md"
+  },
+  {
+    "name": "result-pattern",
+    "description": "Implements the Result pattern for explicit error handling without exceptions. Provides Result, Result<T>, and Error types for clean, predictable control flow in domain-driven applications.",
+    "path": "skills/08-result-pattern/SKILL.md"
+  },
+  {
+    "name": "domain-events-generator",
+    "description": "Generates Domain Events and their handlers following DDD patterns. Implements event raising in entities, MediatR notification handlers, and the Outbox pattern for reliable event processing.",
+    "path": "skills/09-domain-events-generator/SKILL.md"
+  },
+  {
+    "name": "pipeline-behaviors",
+    "description": "Generates MediatR Pipeline Behaviors for cross-cutting concerns like logging, validation, exception handling, caching, and performance monitoring. Implements the decorator pattern around handlers.",
+    "path": "skills/10-pipeline-behaviors/SKILL.md"
+  },
+  {
+    "name": "fluent-validation",
+    "description": "Generates FluentValidation validators for commands and queries. Includes common validation rules, custom validators, async validation, and integration with MediatR pipeline behaviors.",
+    "path": "skills/11-fluent-validation/SKILL.md"
+  },
+  {
+    "name": "jwt-authentication",
+    "description": "Configures JWT Bearer authentication for .NET APIs. Includes token generation, validation, refresh tokens, and user context extraction from claims.",
+    "path": "skills/12-jwt-authentication/SKILL.md"
+  },
+  {
+    "name": "permission-authorization",
+    "description": "Implements permission-based authorization with custom attributes, policy providers, and authorization handlers. Provides granular access control beyond simple role-based authorization.",
+    "path": "skills/13-permission-authorization/SKILL.md"
+  },
+  {
+    "name": "outbox-pattern",
+    "description": "Implements the Outbox pattern for reliable domain event processing. Ensures events are persisted in the same transaction as the aggregate changes and processed asynchronously with guaranteed delivery.",
+    "path": "skills/14-outbox-pattern/SKILL.md"
+  },
+  {
+    "name": "quartz-background-jobs",
+    "description": "Generates scheduled background jobs using Quartz.NET. Includes job definitions, triggers, cron scheduling, dependency injection, and persistent job store configuration.",
+    "path": "skills/15-quartz-background-jobs/SKILL.md"
+  },
+  {
+    "name": "email-service",
+    "description": "Implements email service abstraction with SendGrid provider. Includes template support, localization, async sending, and domain event integration for transactional emails.",
+    "path": "skills/16.1-email-service-sendgrid/SKILL.md"
+  },
+  {
+    "name": "email-service-aws-ses",
+    "description": "Implements email service using AWS SES for .NET APIs. Designed for applications with HTML template support, placeholder replacement, and Result pattern error handling.",
+    "path": "skills/16.2-email-service-aws-ses/SKILL.md"
+  },
+  {
+    "name": "health-checks",
+    "description": "Configures health checks for database, external services, and custom application checks. Provides liveness and readiness endpoints for container orchestration.",
+    "path": "skills/17-health-checks/SKILL.md"
+  },
+  {
+    "name": "audit-trail",
+    "description": "Generates audit trail infrastructure for entities. Implements IAuditable interface, EF Core SaveChanges interceptor, and automatic population of CreatedAt, UpdatedAt, CreatedBy, and UpdatedBy fields.",
+    "path": "skills/18-audit-trail/SKILL.md"
+  },
+  {
+    "name": "dapper-query-builder",
+    "description": "Generates optimized read queries using Dapper. Includes multi-mapping for joins, pagination, dynamic filtering, CTEs, and best practices for high-performance data access.",
+    "path": "skills/19-dapper-query-builder/SKILL.md"
+  },
+  {
+    "name": "specification-pattern",
+    "description": "Implements the Specification pattern for encapsulating query logic. Enables composable, reusable, and testable query criteria with support for includes, ordering, and pagination.",
+    "path": "skills/20-specification-pattern/SKILL.md"
+  },
+  {
+    "name": "unit-testing",
+    "description": "Generates unit tests for command and query handlers using xUnit and NSubstitute. Implements Arrange-Act-Assert pattern with comprehensive test coverage for success and failure scenarios.",
+    "path": "skills/21-unit-testing/SKILL.md"
+  },
+  {
+    "name": "integration-testing",
+    "description": "Configures integration tests with WebApplicationFactory and Testcontainers. Provides test database setup, authentication helpers, and utilities for testing API endpoints with real dependencies.",
+    "path": "skills/22-integration-testing/SKILL.md"
+  },
+  {
+    "name": "postgresql-best-practices",
+    "description": "PostgreSQL database design best practices, naming conventions, indexing strategies, and performance optimization for .NET applications using Npgsql and EF Core.",
+    "path": "skills/23-postgresql-best-practices/SKILL.md"
+  },
+  {
+    "name": "logging-configuration",
+    "description": "Configures structured logging with ILogger<T> and ILoggerFactory following Microsoft best practices. Includes Serilog setup, log enrichment, and logging source generators for high-performance logging.",
+    "path": "skills/24-logging-configuration/SKILL.md"
+  },
+  {
+    "name": "options-pattern",
+    "description": "Implements the Options pattern for strongly-typed configuration in .NET. Covers IOptions<T>, IOptionsSnapshot<T>, and IOptionsMonitor<T> with validation and reload support.",
+    "path": "skills/25-options-pattern/SKILL.md"
+  },
+  {
+    "name": "rate-limiting",
+    "description": "Implements ASP.NET Core rate limiting middleware for API protection. Covers fixed window, sliding window, token bucket, and concurrency limiters with custom policies.",
+    "path": "skills/26-rate-limiting/SKILL.md"
+  },
+  {
+    "name": "server-sent-events",
+    "description": "Implements Server-Sent Events (SSE) for real-time server-to-client streaming in ASP.NET Core and .NET 10+. A lightweight, standards-based alternative to SignalR for unidirectional updates.",
+    "path": "skills/27-server-sent-events/SKILL.md"
+  },
+  {
+    "name": "28-mcp-server-setup",
+    "description": "",
+    "path": "skills/28-mcp-server-setup/SKILL.md"
+  },
+  {
+    "name": "orchestrate-ca-agents",
+    "description": "",
+    "path": "skills/orchestrate-ca-agents/SKILL.md"
+  }
+]

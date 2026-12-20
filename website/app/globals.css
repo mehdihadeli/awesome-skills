@@ -1,0 +1,330 @@
+@import "tailwindcss";
+
+/* Theme is chosen by a class on <html>, set before first paint by the script in layout.tsx. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Components use role tokens only. A theme repoints them below without touching markup. */
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-subtle: var(--subtle);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-soft-fg: var(--accent-soft-fg);
+  --color-band: var(--band);
+  --color-on-band: var(--on-band);
+  --color-on-band-muted: var(--on-band-muted);
+
+  --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-spline-mono), ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --shadow-lift: 0 1px 2px oklch(0.3 0.1 293 / 0.08), 0 10px 24px -12px oklch(0.4 0.2 293 / 0.35);
+}
+
+:root {
+  color-scheme: light;
+
+  --canvas: oklch(1 0 0);
+  --subtle: oklch(0.975 0.012 300);
+  --surface: oklch(1 0 0);
+  --line: oklch(0.9 0.02 300);
+  --line-strong: oklch(0.6 0.03 295);
+  --ink: oklch(0.2 0.01 290);
+  --muted: oklch(0.45 0.02 290);
+
+  --accent: oklch(0.49 0.23 293);
+  --on-accent: oklch(1 0 0);
+  --accent-fg: oklch(0.49 0.23 293);
+  --accent-soft: oklch(0.955 0.03 300);
+  --accent-soft-fg: oklch(0.4 0.2 293);
+
+  --band: oklch(0.42 0.21 293);
+  --on-band: oklch(1 0 0);
+  --on-band-muted: oklch(0.9 0.05 293);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --canvas: oklch(0.12 0 0);
+  --subtle: oklch(0.16 0 0);
+  --surface: oklch(0.18 0.005 300);
+  --line: oklch(0.3 0.01 300);
+  --line-strong: oklch(0.56 0.01 300);
+  --ink: oklch(0.96 0 0);
+  --muted: oklch(0.72 0.01 300);
+
+  --accent: oklch(0.55 0.23 293);
+  --on-accent: oklch(1 0 0);
+  --accent-fg: oklch(0.76 0.15 295);
+  --accent-soft: oklch(0.27 0.09 293);
+  --accent-soft-fg: oklch(0.86 0.09 295);
+
+  --band: oklch(0.35 0.16 293);
+  --on-band: oklch(1 0 0);
+  --on-band-muted: oklch(0.85 0.06 293);
+}
+
+@layer base {
+  html {
+    scroll-padding-block-start: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+  main {
+    flex: 1;
+  }
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  main:focus {
+    outline: none;
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent-fg);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in oklch, var(--accent) 30%, transparent);
+  }
+  p {
+    text-wrap: pretty;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+  img {
+    display: block;
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  @variant sm {
+    padding-inline: 1.5rem;
+  }
+  @variant lg {
+    padding-inline: 2rem;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility display {
+  font-family: var(--font-geist), var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 600;
+  font-stretch: normal;
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+
+/* Category pigment: only the hue varies, set per element as --hue. */
+@utility cat-dot {
+  background: oklch(0.66 0.17 var(--hue, 293));
+}
+
+/* Category icon badge: tinted pigment background, pigment glyph; lighter glyph in dark theme. */
+@utility cat-tile {
+  background: color-mix(in oklab, oklch(0.66 0.17 var(--hue, 293)) 16%, transparent);
+  color: oklch(0.5 0.17 var(--hue, 293));
+
+  .dark & {
+    color: oklch(0.8 0.13 var(--hue, 293));
+  }
+}
+
+/* Small uppercase mono label above section titles. */
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+/* One size for every page H1. Pair with display. */
+@utility title-page {
+  font-size: 2.5rem;
+  overflow-wrap: anywhere;
+  @variant sm {
+    font-size: 3.5rem;
+  }
+  @variant lg {
+    font-size: 4.5rem;
+  }
+}
+
+/* One size for every section H2. Pair with display. */
+@utility title-section {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  @variant sm {
+    font-size: 1.875rem;
+  }
+}
+
+@utility title-accent {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent-fg);
+}
+
+.detail-page .title-accent {
+  color: inherit;
+  font-family: inherit;
+  font-style: normal;
+  font-weight: inherit;
+}
+
+.nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Rendered Markdown (skill overview and READMEs) */
+.prose {
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 72ch;
+  overflow-wrap: anywhere;
+}
+.detail-document .prose {
+  max-width: none;
+}
+.detail-document .prose > :not(.code-block, table) {
+  max-width: 72ch;
+}
+.prose > * + * {
+  margin-block-start: 1.1em;
+}
+.prose :is(h1, h2, h3, h4, h5, h6) {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-block-start: 1.8em;
+}
+.prose h1 {
+  font-size: 1.75rem;
+}
+.prose h2 {
+  font-size: 1.4rem;
+  padding-block-end: 0.35em;
+  border-block-end: 1px solid var(--line);
+}
+.prose h3 {
+  font-size: 1.15rem;
+}
+.prose :is(h4, h5, h6) {
+  font-size: 1rem;
+}
+.prose :is(ul, ol) {
+  padding-inline-start: 1.4em;
+}
+.prose ul {
+  list-style: disc;
+}
+.prose ol {
+  list-style: decimal;
+}
+.prose li + li {
+  margin-block-start: 0.35em;
+}
+.prose li::marker {
+  color: var(--muted);
+}
+.prose a {
+  color: var(--accent-fg);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  padding: 0.15em 0.4em;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent-soft-fg);
+}
+.prose pre code {
+  padding: 0;
+  background: none;
+  color: inherit;
+  font-size: 0.85rem;
+}
+.code-block { border: 1px solid #44475a; background: #282a36; color: #f8f8f2; }
+.code-block-label { border-bottom: 1px solid #44475a; background: #21222c; color: #f8f8f2; }
+.code-block-content pre {
+  padding: 0.875rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.prose blockquote {
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid var(--accent-fg);
+  color: var(--muted);
+}
+.prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.prose :is(th, td) {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+.prose th {
+  background: var(--subtle);
+}
+.prose hr {
+  border: 0;
+  border-block-start: 1px solid var(--line);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

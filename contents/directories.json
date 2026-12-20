@@ -1,0 +1,29 @@
+{
+  "mcp": [
+    { "id": "developer-tools", "name": "Developer tools", "blurb": "Source hosting, browser automation and the plumbing a coding agent uses every day.", "hue": 260 },
+    { "id": "docs-knowledge", "name": "Docs and knowledge", "blurb": "Current documentation and reference material pulled into the agent's context.", "hue": 150 },
+    { "id": "web-data", "name": "Web data", "blurb": "Search, extract and crawl the live web instead of guessing from training data.", "hue": 205 },
+    { "id": "utilities", "name": "Utilities", "blurb": "Small general-purpose servers: file conversion, structured reasoning and similar helpers.", "hue": 35 },
+    { "id": "context", "name": "Context", "blurb": "Servers that index or compress a codebase so an agent reads only the parts it needs.", "hue": 90 }
+  ],
+  "tools": [
+    { "id": "agent-frameworks", "name": "Agent frameworks", "blurb": "Libraries that wrap a model in a loop with state, tools and multi-agent coordination.", "hue": 285 },
+    { "id": "coding-agents", "name": "Coding agents and CLIs", "blurb": "Terminal and editor agents that read a codebase and change it.", "hue": 20 },
+    { "id": "observability", "name": "Observability and evals", "blurb": "Tracing, cost tracking and evaluation for the decisions inside an agent run.", "hue": 175 },
+    { "id": "sandboxes", "name": "Sandboxes", "blurb": "Isolated compute where code written by an agent can run without risking the host.", "hue": 55 },
+    { "id": "memory", "name": "Memory and state", "blurb": "Persistence that lets an agent recall facts across sessions.", "hue": 330 },
+    { "id": "orchestration", "name": "Orchestration and workflows", "blurb": "Durable runs, queues and graphs that coordinate agent steps over time.", "hue": 240 },
+    { "id": "hosting-deployment", "name": "Hosting and deployment", "blurb": "Where agents and their services run: serverless, containers and managed hosts.", "hue": 110 },
+    { "id": "mcp-infrastructure", "name": "MCP infrastructure", "blurb": "Gateways, registries and hosting for Model Context Protocol servers.", "hue": 15 },
+    { "id": "data-backend", "name": "Data and backend", "blurb": "Databases and backend platforms an agent reads from and writes to.", "hue": 145 },
+    { "id": "vector-retrieval", "name": "Vector and retrieval", "blurb": "Vector stores and search indexes that ground an agent in your own documents.", "hue": 190 },
+    { "id": "web-data", "name": "Web data and browsing", "blurb": "Browser automation, crawling and search for live web data.", "hue": 205 },
+    { "id": "auth-governance", "name": "Auth and governance", "blurb": "Identity, permissions and policy checks for agent actions.", "hue": 70 }
+  ],
+  "agents": [
+    { "id": "programming", "name": "Programming", "blurb": "Reviewers, architects and pair programmers for everyday engineering work.", "hue": 235 },
+    { "id": "writing", "name": "Writing", "blurb": "Editors and writers for interface copy, documentation and long-form text.", "hue": 125 },
+    { "id": "design", "name": "Design", "blurb": "Layout, storytelling and visual guidance for slides and interfaces.", "hue": 320 },
+    { "id": "productivity", "name": "Productivity", "blurb": "Helpers that sharpen your own prompts, plans and notes.", "hue": 45 }
+  ]
+}

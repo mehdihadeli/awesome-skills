@@ -1,0 +1,249 @@
+"use client";
+
+import { useSearchParams } from "next/navigation";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { applyView, searchSkills, SORTS, sortSkills, VIEWS, type Sort } from "@/lib/browse";
+import { plural } from "@/lib/format";
+import type { Category, SkillLite, ViewId } from "@/lib/types";
+import { btnQuiet, chip, hueStyle, tagToggle } from "@/lib/ui";
+import { FilterIcon, SearchIcon } from "./Icons";
+import { SkillCard } from "./SkillCard";
+
+type Props = { skills: SkillLite[]; categories: Category[] };
+
+const PAGE = 24;
+const isView = (value: string | null): value is ViewId => VIEWS.some((view) => view.id === value);
+const isSort = (value: string | null): value is Sort => SORTS.some((sort) => sort.id === value);
+
+const selectable = `${chip} aria-pressed:border-accent-fg aria-pressed:bg-accent-soft aria-pressed:text-accent-soft-fg`;
+
+export function Browser({ skills, categories }: Props) {
+  const params = useSearchParams();
+  const [query, setQuery] = useState(params.get("q") ?? "");
+  const [category, setCategory] = useState(params.get("category") ?? "");
+  const [tag, setTag] = useState(params.get("tag") ?? "");
+  const [view, setView] = useState<ViewId>(isView(params.get("view")) ? (params.get("view") as ViewId) : "all");
+  const [sort, setSort] = useState<Sort | "auto">(isSort(params.get("sort")) ? (params.get("sort") as Sort) : "auto");
+  const [limit, setLimit] = useState(PAGE);
+  const written = useRef(params.toString());
+
+  // A link elsewhere on the page (header, footer) can change the address while this view stays mounted.
+  useEffect(() => {
+    if (params.toString() === written.current) return;
+    written.current = params.toString();
+    setQuery(params.get("q") ?? "");
+    setCategory(params.get("category") ?? "");
+    setTag(params.get("tag") ?? "");
+    setView(isView(params.get("view")) ? (params.get("view") as ViewId) : "all");
+    setSort(isSort(params.get("sort")) ? (params.get("sort") as Sort) : "auto");
+    setLimit(PAGE);
+  }, [params]);
+
+  // Keep the address bar shareable without adding history entries on every keystroke.
+  useEffect(() => {
+    const next = new URLSearchParams();
+    if (query.trim()) next.set("q", query.trim());
+    if (category) next.set("category", category);
+    if (tag) next.set("tag", tag);
+    if (view !== "all") next.set("view", view);
+    if (sort !== "auto") next.set("sort", sort);
+    const search = next.toString();
+    written.current = search;
+    window.history.replaceState(null, "", `${window.location.pathname}${search ? `?${search}` : ""}`);
+  }, [query, category, tag, view, sort]);
+
+  const names = useMemo(() => Object.fromEntries(categories.map((item) => [item.id, item.name])), [categories]);
+  const hues = useMemo(() => Object.fromEntries(categories.map((item) => [item.id, item.hue])), [categories]);
+
+  const topTags = useMemo(() => {
+    const counts = new Map<string, number>();
+    const tagHues = new Map<string, number>();
+    for (const skill of skills)
+      skill.tags.forEach((item, index) => {
+        counts.set(item, (counts.get(item) ?? 0) + 1);
+        tagHues.set(item, skill.tagHues[index]);
+      });
+    return [...counts]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, 14)
+      .map(([name]) => ({ name, hue: tagHues.get(name) }));
+  }, [skills]);
+
+  const { list, effective } = useMemo(() => {
+    const base = applyView(skills, view);
+    let result = base.list;
+    if (category) result = result.filter((skill) => skill.category === category);
+    if (tag) result = result.filter((skill) => skill.tags.includes(tag));
+    if (query.trim()) result = searchSkills(result, query, names);
+    // Without a chosen order, a search keeps its relevance order and a view keeps its own.
+    const order = sort === "auto" ? (query.trim() ? null : (base.sort ?? "stars")) : sort;
+    return { list: order ? sortSkills(result, order) : result, effective: order };
+  }, [skills, view, category, tag, query, sort, names]);
+
+  const filtered = Boolean(query.trim() || category || tag || view !== "all");
+  const reset = () => {
+    setQuery("");
+    setCategory("");
+    setTag("");
+    setView("all");
+    setSort("auto");
+    setLimit(PAGE);
+  };
+  const change =
+    <T,>(set: (value: T) => void) =>
+    (value: T) => {
+      set(value);
+      setLimit(PAGE);
+    };
+  const ranked = effective === "stars" || effective === "trending";
+  const activeFilters = (category ? 1 : 0) + (tag ? 1 : 0);
+
+  const filters = (
+    <div className="grid gap-7">
+      <div>
+        <h2 className="mb-3 text-sm font-bold">Category</h2>
+        <div className="grid gap-1">
+          <CategoryButton label="All categories" count={skills.length} pressed={category === ""} onClick={() => change(setCategory)("")} />
+          {categories.map((item) => (
+            <CategoryButton
+              key={item.id}
+              hue={item.hue}
+              label={item.name}
+              count={item.count}
+              pressed={category === item.id}
+              onClick={() => change(setCategory)(category === item.id ? "" : item.id)}
+            />
+          ))}
+        </div>
+      </div>
+      <div>
+        <h2 className="mb-3 text-sm font-bold">Tags</h2>
+        <div className="flex flex-wrap gap-2">
+          {topTags.map(({ name, hue }) => (
+            <button key={name} type="button" style={hueStyle(hue)} className={tagToggle} aria-pressed={tag === name} onClick={() => change(setTag)(tag === name ? "" : name)}>
+              {name}
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+
+  return (
+    <div className="grid gap-8 lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10">
+      <aside aria-label="Filters" className="lg:sticky lg:top-24 lg:self-start">
+        <details className="group rounded-2xl border border-line bg-surface lg:hidden">
+          <summary className="flex min-h-12 cursor-pointer list-none items-center gap-2 px-4 font-semibold [&::-webkit-details-marker]:hidden">
+            <FilterIcon className="size-4" />
+            Filters
+            {activeFilters > 0 && <span className="nums rounded-full bg-accent-soft px-2 text-xs text-accent-soft-fg">{activeFilters}</span>}
+          </summary>
+          <div className="border-t border-line p-4">{filters}</div>
+        </details>
+        <div className="hidden lg:block">{filters}</div>
+      </aside>
+
+      <div className="min-w-0">
+        <form role="search" onSubmit={(event) => event.preventDefault()}>
+          <label className="flex min-h-13 items-center gap-3 rounded-xl border border-line-strong bg-surface px-4 focus-within:border-accent-fg focus-within:outline-3 focus-within:outline-offset-2 focus-within:outline-accent-fg">
+            <SearchIcon className="size-5 shrink-0 text-muted" />
+            <span className="sr-only">Search skills</span>
+            <input
+              className="min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-muted"
+              type="search"
+              value={query}
+              autoComplete="off"
+              placeholder="Search by name, tag or category"
+              onChange={(event) => change(setQuery)(event.target.value)}
+            />
+          </label>
+        </form>
+
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+          <div className="flex flex-wrap gap-2" role="group" aria-label="View">
+            {VIEWS.map((item) => (
+              <button key={item.id} type="button" className={selectable} aria-pressed={view === item.id} onClick={() => change(setView)(item.id)}>
+                {item.label}
+              </button>
+            ))}
+          </div>
+          <label className="flex items-center gap-2 text-sm text-muted">
+            Sort
+            <select
+              className="min-h-10 rounded-xl border border-line-strong bg-surface px-3 text-sm font-medium text-ink"
+              value={sort}
+              onChange={(event) => change(setSort)(event.target.value as Sort | "auto")}
+            >
+              <option value="auto">Best fit</option>
+              {SORTS.map((item) => (
+                <option key={item.id} value={item.id}>
+                  {item.label}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+
+        <p className="mt-6 flex flex-wrap items-center gap-x-3 text-sm text-muted" role="status">
+          <span className="nums font-semibold text-ink">{plural(list.length, "skill")}</span>
+          {filtered && (
+            <button type="button" className="font-semibold text-accent-fg underline underline-offset-4" onClick={reset}>
+              Clear filters
+            </button>
+          )}
+        </p>
+
+        {list.length === 0 ? (
+          <div className="mt-4 rounded-2xl border border-dashed border-line-strong p-8 text-center">
+            <p className="text-lg font-bold">No skills match these filters.</p>
+            <p className="mt-1 text-muted">Try fewer words, another category, or clear the filters.</p>
+            <button type="button" className={`${btnQuiet} mt-5`} onClick={reset}>
+              Clear filters
+            </button>
+          </div>
+        ) : (
+          <>
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {list.slice(0, limit).map((skill, index) => (
+                <li key={skill.slug}>
+                  <SkillCard
+                    skill={skill}
+                    hue={hues[skill.category]}
+                    categoryName={names[skill.category]}
+                    rank={ranked ? index + 1 : undefined}
+                    showDelta={effective === "trending"}
+                    showDate={effective === "newest"}
+                    badge={skill.isNew && effective !== "newest" ? "New" : undefined}
+                  />
+                </li>
+              ))}
+            </ul>
+            {list.length > limit && (
+              <div className="mt-8 text-center">
+                <button type="button" className={btnQuiet} onClick={() => setLimit(limit + PAGE)}>
+                  Show more skills ({list.length - limit} left)
+                </button>
+              </div>
+            )}
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function CategoryButton({ label, count, pressed, onClick, hue }: { label: string; count: number; pressed: boolean; onClick: () => void; hue?: number }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={pressed}
+      onClick={onClick}
+      style={hueStyle(hue)}
+      className="group flex min-h-10 items-center gap-2.5 rounded-xl px-3 text-start text-sm font-medium transition-colors hover:bg-subtle aria-pressed:bg-accent-soft aria-pressed:text-accent-soft-fg"
+    >
+      {hue !== undefined ? <span className="cat-dot size-2.5 shrink-0 rounded-full" aria-hidden="true" /> : <span className="size-2.5 shrink-0" aria-hidden="true" />}
+      <span className="min-w-0 flex-1 truncate">{label}</span>
+      <span className="nums text-xs text-muted group-aria-pressed:text-accent-soft-fg">{count}</span>
+    </button>
+  );
+}

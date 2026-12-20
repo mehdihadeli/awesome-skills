@@ -1,0 +1,52 @@
+[
+  {
+    "name": "dotnet-advisor",
+    "description": "Routes .NET/C# requests to the correct domain skill and loads coding standards as baseline for all code paths. Determines whether the task needs API, UI, testing, devops, tooling, or debugging guidance based on prompt analysis and project signals, then invokes skills in the right order. Always invoked after `using-dotnet` detects .NET intent. Do not use for deep API, UI, testing, devops, tooling, ",
+    "path": "plugins/dotnet-artisan/skills/dotnet-advisor/SKILL.md"
+  },
+  {
+    "name": "dotnet-api",
+    "description": "Builds ASP.NET Core APIs, EF Core data access, gRPC, SignalR, and backend services with middleware, security (OAuth, JWT, OWASP), resilience, messaging, OpenAPI, .NET Aspire, Semantic Kernel, HybridCache, YARP reverse proxy, output caching, Office documents (Excel, Word, PowerPoint), PDF, and architecture patterns. Spans 32 topic areas. Do not use for UI rendering patterns or CI/CD pipeline author",
+    "path": "plugins/dotnet-artisan/skills/dotnet-api/SKILL.md"
+  },
+  {
+    "name": "dotnet-csharp",
+    "description": "Baseline C# skill loaded for every .NET code path. Guides language patterns (records, pattern matching, primary constructors, C# 8-15), coding standards, async/await, DI, LINQ, serialization, domain modeling, concurrency, Roslyn analyzers, globalization, native interop (P/Invoke, LibraryImport, ComWrappers), WASM interop (JSImport/JSExport), and type design. Spans 25 topics. Do not use for ASP.NET",
+    "path": "plugins/dotnet-artisan/skills/dotnet-csharp/SKILL.md"
+  },
+  {
+    "name": "dotnet-debugging",
+    "description": "Debugs Windows and Linux/macOS applications (native, .NET/CLR, mixed-mode) with WinDbg MCP (crash dumps, !analyze, !syncblk, !dlk, !runaway, !dumpheap, !gcroot, BSOD), dotnet-dump, lldb with SOS, createdump, and container diagnostics (Docker, Kubernetes). Hang/deadlock diagnosis, high CPU triage, memory leak investigation, kernel debugging, and dotnet-monitor for production. Spans 17 topic areas. ",
+    "path": "plugins/dotnet-artisan/skills/dotnet-debugging/SKILL.md"
+  },
+  {
+    "name": "dotnet-devops",
+    "description": "Configures .NET CI/CD pipelines (GitHub Actions with setup-dotnet, NuGet cache, reusable workflows; Azure DevOps with DotNetCoreCLI, templates, multi-stage), containerization (multi-stage Dockerfiles, Compose, rootless), packaging (NuGet authoring, source generators, MSIX signing), release management (NBGV, SemVer, changelogs, GitHub Releases), and observability (OpenTelemetry, health checks, stru",
+    "path": "plugins/dotnet-artisan/skills/dotnet-devops/SKILL.md"
+  },
+  {
+    "name": "dotnet-library-docs",
+    "description": "Fetches current, version-accurate documentation and code examples for NuGet packages and third-party libraries (Polly, MediatR, Serilog, Npgsql, MassTransit, etc.) through the Context7 HTTP API with curl - one library search, then one topic fetch - replacing the Context7 MCP server. Do not use for official .NET/ASP.NET/Azure reference (Microsoft Learn MCP) or for writing project documentation.",
+    "path": "plugins/dotnet-artisan/skills/dotnet-library-docs/SKILL.md"
+  },
+  {
+    "name": "dotnet-testing",
+    "description": "Defines .NET test strategy and implementation patterns across xUnit v3 (Facts, Theories, fixtures, IAsyncLifetime), integration testing (WebApplicationFactory, Testcontainers), Aspire testing (DistributedApplicationTestingBuilder), snapshot testing (Verify, scrubbing), Playwright E2E browser automation, BenchmarkDotNet microbenchmarks, code coverage (Coverlet), mutation testing (Stryker.NET), UI t",
+    "path": "plugins/dotnet-artisan/skills/dotnet-testing/SKILL.md"
+  },
+  {
+    "name": "dotnet-tooling",
+    "description": "Manages .NET SDK installation (dotnet-install, workloads), project setup (.slnx, Directory.Build.props, CPM), MSBuild authoring, build optimization, performance (Span, ArrayPool, stackalloc), profiling (dotnet-counters, dotnet-trace), Native AOT/trimming, GC tuning, CLI apps (System.CommandLine, Spectre.Console, Terminal.Gui), ILSpy decompilation, VS Code debug config (launch.json, coreclr, remote",
+    "path": "plugins/dotnet-artisan/skills/dotnet-tooling/SKILL.md"
+  },
+  {
+    "name": "dotnet-ui",
+    "description": "Builds .NET UI apps across Blazor (Server, WASM, Hybrid, Auto), MAUI (XAML, MVVM, Shell, Native AOT), Uno Platform (MVUX, Extensions, Toolkit), WPF (.NET 8+, Fluent theme), WinUI 3 (Windows App SDK, MSIX, Mica/Acrylic, adaptive layout), and WinForms (high-DPI, dark mode) with JS interop, accessibility (SemanticProperties, ARIA), localization (.resx, RTL), platform bindings (Java.Interop, ObjCRunti",
+    "path": "plugins/dotnet-artisan/skills/dotnet-ui/SKILL.md"
+  },
+  {
+    "name": "using-dotnet",
+    "description": "Detects .NET intent for any C#, ASP.NET Core, EF Core, Blazor, MAUI, Uno Platform, WPF, WinUI, SignalR, gRPC, xUnit, NuGet, or MSBuild request from prompt keywords and repository signals (.sln, .csproj, global.json, .cs files). First skill to invoke for all .NET work — loads version-specific coding standards and routes to domain skills via `dotnet-advisor` before any planning or implementation. Do",
+    "path": "plugins/dotnet-artisan/skills/using-dotnet/SKILL.md"
+  }
+]

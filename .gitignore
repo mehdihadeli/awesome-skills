@@ -1,3 +1,13 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+
+# README text fetched from GitHub at sync time; rebuilt on every deploy
+data/readmes/
+
 # Logs
 logs
 *.log

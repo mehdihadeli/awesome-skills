@@ -1,0 +1,62 @@
+[
+  {
+    "name": "content-experimentation-best-practices",
+    "description": "Content experimentation and A/B testing guidance covering experiment design, hypotheses, metrics, sample size, statistical foundations, CMS-managed variants, and common analysis pitfalls. Use this skill when planning experiments, setting up variants, choosing success metrics, interpreting statistical results, or building experimentation workflows in a CMS or frontend stack.",
+    "path": "skills/content-experimentation-best-practices/SKILL.md"
+  },
+  {
+    "name": "content-modeling-best-practices",
+    "description": "Structured content modeling guidance for schema design, content architecture, content reuse, references versus embedded objects, separation of concerns, and taxonomies across Sanity and other headless CMSes. Use this skill when designing or refactoring content types, deciding field shapes, debating reusable versus nested content, planning omnichannel content models, or reviewing whether a schema i",
+    "path": "skills/content-modeling-best-practices/SKILL.md"
+  },
+  {
+    "name": "portable-text-conversion",
+    "description": "Convert HTML and Markdown content into Portable Text blocks for Sanity. Use when migrating content from legacy CMSs, importing HTML or Markdown into Sanity, building content pipelines that ingest external content, converting rich text between formats, or programmatically creating Portable Text documents. Covers @portabletext/markdown (markdownToPortableText), @portabletext/block-tools (htmlToBlock",
+    "path": "skills/portable-text-conversion/SKILL.md"
+  },
+  {
+    "name": "portable-text-serialization",
+    "description": "Render and serialize Portable Text to React, Svelte, Vue, Astro, HTML, Markdown, and plain text. Use when implementing Portable Text rendering in any frontend framework, building custom serializers for non-standard block types, converting Portable Text to HTML strings server-side, converting Portable Text to Markdown, extracting plain text from Portable Text, or troubleshooting rendering issues wi",
+    "path": "skills/portable-text-serialization/SKILL.md"
+  },
+  {
+    "name": "sanity-best-practices",
+    "description": "Sanity development best practices for schema design, GROQ queries, TypeGen, Visual Editing, images, Portable Text, Studio structure, localization, migrations, Sanity Functions, webhooks, Blueprints, and framework integrations such as Next.js, TanStack Start, Nuxt, Astro, Remix, SvelteKit, Angular, Hydrogen, the App SDK, and Studios or apps running in the Sanity Dashboard (defineApplication). Use t",
+    "path": "skills/sanity-best-practices/SKILL.md"
+  },
+  {
+    "name": "sanity-form-component-suspense",
+    "description": "Fix a Sanity Studio custom form component (components.input, components.field, components.item, or a plugin's form.components) that suspends without its own Suspense boundary, so it loads without layout shift and never blocks new documents. Use when the console warns \"The custom input/field/item component ... suspended without a <Suspense> boundary of its own\" or \"A form component ... suspended wi",
+    "path": "skills/sanity-form-component-suspense/SKILL.md"
+  },
+  {
+    "name": "sanity-migration",
+    "description": "Plans, implements, and reviews migrations from other CMSes and content systems into Sanity. Use when migrating or replatforming to Sanity from AEM, Adobe Experience Manager, Contentful, Strapi, Webflow, WordPress, Payload, Drupal, Markdown/MDX/frontmatter files, WXR/XML exports, CMS APIs, database dumps, static HTML, or when designing extraction, transformation, Portable Text conversion, asset mig",
+    "path": "skills/sanity-migration/SKILL.md"
+  },
+  {
+    "name": "sanity-singletons",
+    "description": "Configure singleton documents in a Sanity Studio using the document.singletons registry. Use when a developer wants a fixed-id document (settings, navigation, footer) edited in place, hidden from the default content list, with no \"create new\" or \"duplicate\" affordances — or when migrating a userland singleton implementation or a third-party singleton plugin (e.g. sanity-plugin-singleton-management",
+    "path": "skills/sanity-singletons/SKILL.md"
+  },
+  {
+    "name": "sanity-studio-listeners",
+    "description": "Keep Sanity Studio customizations (custom tools, inputs, document views, structure and plugins) from opening a real-time listener per document, which fills the browser's shared connection to the Sanity API and makes Studio hang when editors have several tabs open. Use when writing or reviewing Studio code that shows live data, validation or permissions for many documents (lists, boards, tables, re",
+    "path": "skills/sanity-studio-listeners/SKILL.md"
+  },
+  {
+    "name": "sanity-studio-upgrade",
+    "description": "Produces a tailored Sanity Studio upgrade plan by inspecting the repository's installed versions, config, and source, then reporting only the breaking changes that actually apply. Covers Studio v3 and later; v2 projects are identified and redirected, not planned. Use this skill whenever someone wants to upgrade, migrate, or modernize a Sanity Studio across one or more major versions from v3 onward",
+    "path": "skills/sanity-studio-upgrade/SKILL.md"
+  },
+  {
+    "name": "sanity-studio-v7-migration",
+    "description": "Migrates a Sanity Studio from v6 to v7 by running the official `studio-v7` codemod, then working through every step it leaves for a person (removed exports still in use, config changes it couldn't make safely, catalog and peer dependency conflicts, behaviour changes it can't detect) and ending with a plain-language report of what changed. Use when someone wants to upgrade, migrate or move a Studio",
+    "path": "skills/sanity-studio-v7-migration/SKILL.md"
+  },
+  {
+    "name": "seo-aeo-best-practices",
+    "description": "SEO and AEO best practices for metadata, Open Graph, sitemaps, robots.txt, hreflang, JSON-LD structured data, EEAT, and content optimized for search engines and AI answer surfaces. Use this skill when implementing page SEO, technical SEO, schema markup, international SEO, AI-overview readiness, or improving content for Google, ChatGPT, Perplexity, and similar assistants.",
+    "path": "skills/seo-aeo-best-practices/SKILL.md"
+  }
+]

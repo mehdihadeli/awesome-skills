@@ -1,0 +1,110 @@
+[
+  {
+    "id": "collections",
+    "name": "Collections",
+    "blurb": "Repositories that bundle many skills, from official teams and the community.",
+    "hue": 50
+  },
+  {
+    "id": "workflows",
+    "name": "Workflows",
+    "blurb": "Planning, test-first and review habits your agent follows from start to finish.",
+    "hue": 125
+  },
+  {
+    "id": "design",
+    "name": "Design and UI",
+    "blurb": "Layout, type, color and component guidance for interfaces that don't look generated.",
+    "hue": 320
+  },
+  {
+    "id": "quality",
+    "name": "Review and quality",
+    "blurb": "Pull request review, testing and checks that catch problems before merge.",
+    "hue": 20
+  },
+  {
+    "id": "languages",
+    "name": "Languages and frameworks",
+    "blurb": "Skills tuned to one ecosystem, such as .NET, Python or React.",
+    "hue": 235
+  },
+  {
+    "id": "tooling",
+    "name": "Agent tooling",
+    "blurb": "Install, manage and watch skills and agent sessions.",
+    "hue": 165
+  },
+  {
+    "id": "efficiency",
+    "name": "Context and tokens",
+    "blurb": "Shorter answers, smaller tool output and leaner context windows.",
+    "hue": 355
+  },
+  {
+    "id": "research",
+    "name": "Docs and research",
+    "blurb": "Look things up in official documentation or take a system apart to see how it works.",
+    "hue": 200
+  },
+  {
+    "id": "dotnet",
+    "name": ".NET",
+    "blurb": "Agent skills for .NET architecture, clean architecture, DDD and C# project setup.",
+    "hue": 250
+  },
+  {
+    "id": "agent-building",
+    "name": "Agent building",
+    "blurb": "Build your own agents: SDKs, state, scheduling and multi-step orchestration.",
+    "hue": 275
+  },
+  {
+    "id": "web-apps",
+    "name": "Web and backend",
+    "blurb": "Frontend frameworks, APIs and server code for shipping web applications.",
+    "hue": 215
+  },
+  {
+    "id": "data-ai",
+    "name": "Data and AI",
+    "blurb": "Databases, data science and machine learning work an agent can run safely.",
+    "hue": 140
+  },
+  {
+    "id": "cloud-ops",
+    "name": "Cloud and DevOps",
+    "blurb": "Deploy, monitor and operate services on cloud platforms and CI pipelines.",
+    "hue": 95
+  },
+  {
+    "id": "security",
+    "name": "Security",
+    "blurb": "Audits, threat models and secure defaults for code, dependencies and infrastructure.",
+    "hue": 5
+  },
+  {
+    "id": "growth",
+    "name": "Marketing and growth",
+    "blurb": "Copy, SEO, content and launch work for products, sites and newsletters.",
+    "hue": 60
+  },
+  {
+    "id": "documents",
+    "name": "Documents and files",
+    "blurb": "Create and edit DOCX, PDF, PPTX and spreadsheet files from an agent session.",
+    "hue": 180
+  },
+  {
+    "id": "mobile",
+    "name": "Mobile apps",
+    "blurb": "iOS, Android and React Native work, from UI to release and store builds.",
+    "hue": 300
+  },
+  {
+    "id": "productivity",
+    "name": "Productivity",
+    "blurb": "Planning, notes and everyday task helpers for solo work and small teams.",
+    "hue": 40
+  }
+]

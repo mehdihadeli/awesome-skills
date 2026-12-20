@@ -1,0 +1,187 @@
+[
+  {
+    "name": "api-hardening",
+    "description": "Production hardening for ASP.NET Core 10 APIs: HSTS, forwarded headers behind a proxy (KnownIPNetworks), strict CORS, body and upload limits, security headers, no detailed errors. Use for \"HSTS\", \"forwarded headers\", \"behind nginx\", \"CORS\", \"request size limit\", \"security headers\", \"harden for production\". Do NOT use for auth (use authentication) or throttling (use rate-limiting).",
+    "path": "skills/api-hardening/SKILL.md"
+  },
+  {
+    "name": "architecture-advisor",
+    "description": "Architecture selection for new or restructured .NET solutions: asks about domain, team and compliance, then recommends modular slices (default), vertical slice, Clean Architecture or DDD. Use for \"which architecture\", \"new solution\", \"restructure\", \"DDD\", \"project structure\", \"tech stack\". Do NOT use for adding features to a modular-slices codebase (modular-slices), scaffolding (scaffold), or CLAU",
+    "path": "skills/architecture-advisor/SKILL.md"
+  },
+  {
+    "name": "aspire",
+    "description": "Aspire (17.x, requires .NET 10) orchestration: AppHost, service defaults, resource configuration, service discovery, dashboard. Use for \"Aspire\", \"AppHost\", \"service defaults\", \"service discovery\", \"AddDotnetProject\", \"AddProject\", \"WithReference\", \"aspire run\". Do NOT use for Dockerfiles or container images (use docker), CI/CD pipelines (use ci-cd), or OpenTelemetry SDK setup (use opentelemetry).",
+    "path": "skills/aspire/SKILL.md"
+  },
+  {
+    "name": "authentication",
+    "description": "Authentication and authorization for ASP.NET Core: JWT bearer, OpenID Connect, ASP.NET Identity, policies, role and claim-based authorization, API keys, cookie auth. Use for \"JWT\", \"OIDC\", \"Identity\", \"claims\", \"roles\", \"RequireAuthorization\", \"API key\". Do NOT use for endpoint design (use minimal-api), security schemes in API docs (use openapi), secrets and options binding (use configuration), or",
+    "path": "skills/authentication/SKILL.md"
+  },
+  {
+    "name": "build-fix",
+    "description": "Autonomous loop that drives a broken .NET build or failing tests to green, with bounded iterations and retry guards (build, parse, fix, rebuild; test-fix variant). Use for \"fix the build\", \"make it compile\", \"fix failing tests\", \"keep going until it works\", \"auto-fix\". Do NOT use for cleanup of code that already builds (use de-sloppify), writing new tests (use testing or tdd), or a pre-PR check (u",
+    "path": "skills/build-fix/SKILL.md"
+  },
+  {
+    "name": "caching",
+    "description": "Caching for .NET 10: HybridCache (the default), output caching, response caching, distributed cache. Use for \"cache\", \"HybridCache\", \"Redis\", \"output cache\", \"IMemoryCache\", \"cache invalidation\", \"stampede protection\". Do NOT use for EF Core query tuning or N+1 (use ef-core), retry and timeout policies (use resilience), or Redis as a message broker (use messaging).",
+    "path": "skills/caching/SKILL.md"
+  },
+  {
+    "name": "ci-cd",
+    "description": "CI/CD pipelines for .NET: GitHub Actions and Azure DevOps YAML with build, test, publish and deploy stages. Use for \"CI/CD\", \"pipeline\", \"GitHub Actions\", \"Azure DevOps\", \"deploy\", \"NuGet push\", \"release\". Do NOT use for Dockerfiles (use docker), local pre-PR checks (use verify), a broken local build (use build-fix), or test design (use testing).",
+    "path": "skills/ci-cd/SKILL.md"
+  },
+  {
+    "name": "code-review",
+    "description": "Multi-dimensional .NET code review using Roslyn MCP tools, prioritized by blast radius (data access, security, concurrency before style), with severity-ranked findings. Use for \"review\", \"code review\", \"PR review\", \"review this\", \"review my code\", \"review my branch before I merge\", \"find bugs in my changes\", \"check code quality\", \"blast radius\". Do NOT use for build, test and format gates (use ver",
+    "path": "skills/code-review/SKILL.md"
+  },
+  {
+    "name": "configuration",
+    "description": "Configuration for .NET 10: Options pattern, IOptions vs IOptionsSnapshot, secrets, environment-based settings. Use for \"appsettings\", \"Options pattern\", \"IOptions\", \"user secrets\", \"environment variables\", \"connection string\", \"config binding\". Do NOT use for service lifetimes (use dependency-injection), JWT or login setup (use authentication), or AOT-safe config binding (use native-aot).",
+    "path": "skills/configuration/SKILL.md"
+  },
+  {
+    "name": "console-cli",
+    "description": "Console apps and CLI tools on .NET 10: System.CommandLine 2.x, Generic Host and DI, exit codes, stdout/stderr, Ctrl+C cancellation, dotnet tool packaging, file-based apps. Use for \"console app\", \"CLI\", \"System.CommandLine\", \"dotnet tool\", \"exit code\", \"args parsing\". Do NOT use for web APIs (use minimal-api), desktop UI (use desktop-mvvm), or Native AOT publishing (use native-aot).",
+    "path": "skills/console-cli/SKILL.md"
+  },
+  {
+    "name": "de-sloppify",
+    "description": "Cleanup pipeline for working .NET code in 7 steps (format, unused usings, analyzer warnings, dead code, TODOs, sealed classes, CancellationToken) with tests between steps. Use for \"clean up\", \"de-sloppify\", \"remove dead code\", \"tech debt\", \"fix warnings\", \"seal classes\". Do NOT use for a broken build or failing tests (use build-fix), reviewing without editing (use code-review), or C# syntax (use m",
+    "path": "skills/de-sloppify/SKILL.md"
+  },
+  {
+    "name": "dependency-injection",
+    "description": "Dependency injection for .NET 10: service lifetimes, keyed services, decorators, factories, common pitfalls. Use for \"dependency injection\", \"AddScoped\", \"AddSingleton\", \"keyed services\", \"decorator\", \"Scrutor\", \"captive dependency\". Do NOT use for binding settings to options (use configuration), HttpClient and retry setup (use resilience), or module auto-registration (use modular-slices).",
+    "path": "skills/dependency-injection/SKILL.md"
+  },
+  {
+    "name": "desktop-mvvm",
+    "description": "MVVM for .NET desktop apps (WPF, Avalonia, WinForms, MAUI) with CommunityToolkit.Mvvm 8.4+: [ObservableProperty], [RelayCommand], UI-thread dispatching; Avalonia 12 in references/avalonia.md. Use for \"MVVM\", \"ViewModel\", \"WPF\", \"Avalonia\", \"AXAML\", \"RelayCommand\". Do NOT use for command-line tools (use console-cli) or web APIs (use minimal-api).",
+    "path": "skills/desktop-mvvm/SKILL.md"
+  },
+  {
+    "name": "docker",
+    "description": "Containerizing .NET 10 apps: multi-stage Dockerfile or Dockerfile-less SDK publish (`dotnet publish /t:PublishContainer`), non-root and chiseled images, layer caching, Compose, multi-arch. Use for \"Docker\", \"Dockerfile\", \"docker-compose\", \"multi-stage\", \"PublishContainer\", \"chiseled\", \"container image\". Do NOT use for CI pipeline YAML (use ci-cd) or Aspire AppHost orchestration (use aspire).",
+    "path": "skills/docker/SKILL.md"
+  },
+  {
+    "name": "doctor",
+    "description": "Check that the kit works on this machine and project: .NET 10 SDK, dotnet dnx, bash for the hooks, the Roslyn navigator, CLAUDE.md and rules, old installs.",
+    "path": "skills/doctor/SKILL.md"
+  },
+  {
+    "name": "dotnet-init",
+    "description": "Set up a .NET project for the kit: detects the stack, asks architecture questions, generates CLAUDE.md and copies the kit rules into .claude/rules/.",
+    "path": "skills/dotnet-init/SKILL.md"
+  },
+  {
+    "name": "ef-core",
+    "description": "Entity Framework Core 10: DbContext configuration, named query filters, complex types, LeftJoin/RightJoin, compiled queries, ExecuteUpdateAsync, keyset pagination, and adding EF Core or a provider package. Use for \"EF Core\", \"add EF Core\", \"Npgsql\", \"DbContext\", \"N+1\", \"AsNoTracking\", \"named query filter\", \"LeftJoin\", \"split query\". Do NOT use for adding or applying migrations or upgrading existin",
+    "path": "skills/ef-core/SKILL.md"
+  },
+  {
+    "name": "error-handling",
+    "description": "Error handling for .NET 10: TypedResults unions, ProblemDetails (RFC 9457) with stable codes, FluentValidation filter, IExceptionHandler, Result<T> for non-HTTP code. Use for \"TypedResults\", \"ProblemDetails\", \"error code\", \"Result<T>\", \"global exception handler\", \"FluentValidation\". Do NOT use for routing (use minimal-api), retries (use resilience), or log output (use logging).",
+    "path": "skills/error-handling/SKILL.md"
+  },
+  {
+    "name": "instinct-system",
+    "description": "Learning and memory: confidence-scored instincts, corrections saved as rules in MEMORY.md, learning log, convention detection; status, export, import modes. Use for \"show instincts\", \"what have you learned\", \"remember this\", \"don't do that again\", \"learn conventions\", \"gotcha\". Do NOT use for session done/pending state (use wrap-up) or fixing code to match rules (use code-review or de-sloppify).",
+    "path": "skills/instinct-system/SKILL.md"
+  },
+  {
+    "name": "logging",
+    "description": "Logging for .NET 10: ILogger message templates, [LoggerMessage] source generation, Serilog (references/serilog.md), health check endpoints, correlation IDs, log levels. Use for \"ILogger\", \"Serilog\", \"structured logging\", \"LoggerMessage\", \"Seq\", \"correlation ID\", \"health checks\". Do NOT use for traces, metrics or OTLP SDK setup (use opentelemetry) or retry and circuit-breaker policies (use resilien",
+    "path": "skills/logging/SKILL.md"
+  },
+  {
+    "name": "messaging",
+    "description": "Async messaging for .NET: per-module outbox/inbox for integration events, Hangfire or BackgroundService jobs, forwarding to Azure Service Bus, RabbitMQ Rebus or MassTransit. Use for \"outbox\", \"inbox\", \"integration event\", \"idempotent consumer\", \"Hangfire\", \"scheduled job\", \"Rebus\", \"MassTransit\", \"RabbitMQ\". Do NOT use for in-process handlers (use modular-slices) or HTTP client retries (use resili",
+    "path": "skills/messaging/SKILL.md"
+  },
+  {
+    "name": "migrate",
+    "description": "Safe migration workflow with rollback for EF Core schema migrations, .NET version upgrades and NuGet packages (`/migrate packages`: outdated, CVEs, licence traps like MediatR v13+). Use for \"add migration\", \"update database\", \"schema change\", \".NET upgrade\", \"outdated packages\", \"nuget audit\". Do NOT use for entity or query design (use ef-core) or a full security scan (use /verify security).",
+    "path": "skills/migrate/SKILL.md"
+  },
+  {
+    "name": "minimal-api",
+    "description": "Minimal APIs on .NET 10, the default for HTTP endpoints: one IEndpoint per feature with MapModules/MapEndpoints discovery, TypedResults, endpoint filters, parameter binding, API versioning (Asp.Versioning). Use for \"endpoint\", \"MapGet\", \"MapGroup\", \"IEndpoint\", \"API versioning\". Do NOT use for OpenAPI documents or Scalar (use openapi), module and project layout (use modular-slices) or throttling (",
+    "path": "skills/minimal-api/SKILL.md"
+  },
+  {
+    "name": "modern-csharp",
+    "description": "Modern C# for .NET 10 and C# 14: primary constructors, collection expressions, field keyword, extension members, records, pattern matching, spans, raw string literals. Use for any new C# code, \"modern C#\", \"C# 14\", \"primary constructor\", \"collection expression\", or modernizing old code. Do NOT use for DI registration (use dependency-injection), error handling (use error-handling), or bulk cleanup ",
+    "path": "skills/modern-csharp/SKILL.md"
+  },
+  {
+    "name": "modular-slices",
+    "description": "Default architecture for .NET business apps: modular monolith of vertical slices with Contracts projects, Features/<VerbPhrase>/ folders (IEndpoint + IHandler), IModule discovery, a DbContext per module. Use for \"modular monolith\", \"IModule\", \"IHandler\", \"contracts project\", \"module boundaries\", or adding a feature under src/Modules/. Do NOT use for small single-area APIs, Clean Architecture or DD",
+    "path": "skills/modular-slices/SKILL.md"
+  },
+  {
+    "name": "native-aot",
+    "description": "Native AOT, trimming and single-file publishing for .NET 10: PublishAot, IsAotCompatible, source-generated JSON/regex/logging, fixing IL2xxx/IL3xxx warnings. Use for \"Native AOT\", \"PublishAot\", \"trimming\", \"single-file\", \"IL2026\", \"IL3050\", \"JsonSerializerContext\". Do NOT use for container images (use docker), CLI app structure (use console-cli), or general configuration binding (use configuration",
+    "path": "skills/native-aot/SKILL.md"
+  },
+  {
+    "name": "openapi",
+    "description": "Built-in OpenAPI and Scalar UI for .NET 10: document generation, transformers, TypedResults metadata, security schemes, XML comments, Kiota clients. No Swashbuckle. Use for \"OpenAPI\", \"AddOpenApi\", \"MapOpenApi\", \"document transformer\", \"Scalar\", \"Kiota\", \"Swagger UI replacement\". Do NOT use for endpoint design, routing or versioning (use minimal-api) or authentication setup (use authentication).",
+    "path": "skills/openapi/SKILL.md"
+  },
+  {
+    "name": "opentelemetry",
+    "description": "OpenTelemetry for .NET 10: traces, metrics and logs via the OTel SDK and OTLP export, ActivitySource, IMeterFactory, Aspire Dashboard. Use for \"OpenTelemetry\", \"OTLP\", \"traces\", \"ActivitySource\", \"IMeterFactory\", \"distributed tracing\", \"OTEL\". Do NOT use for log messages, levels and Serilog sinks (use logging), AppHost wiring (use aspire), or retries and health checks (use resilience).",
+    "path": "skills/opentelemetry/SKILL.md"
+  },
+  {
+    "name": "rate-limiting",
+    "description": "Built-in ASP.NET Core 10 rate limiting: fixed/sliding window, token bucket, concurrency, per-user and per-IP partitions, strict login limits, 429 with Retry-After, multi-instance behaviour. Use for \"rate limiting\", \"throttling\", \"429\", \"Retry-After\", \"AddRateLimiter\", \"brute force on login\". Do NOT use for outbound retries (use resilience).",
+    "path": "skills/rate-limiting/SKILL.md"
+  },
+  {
+    "name": "resilience",
+    "description": "Resilience and HTTP clients for .NET 10: Polly v8, Microsoft.Extensions.Http.Resilience, retry, circuit breaker, timeout, hedging, IHttpClientFactory, typed/named/keyed clients, DelegatingHandlers. Use for \"Polly\", \"retry\", \"circuit breaker\", \"HttpClient\", \"IHttpClientFactory\", \"AddStandardResilienceHandler\", \"Refit\". Do NOT use for caching (use caching) or inbound rate limiting (use rate-limiting",
+    "path": "skills/resilience/SKILL.md"
+  },
+  {
+    "name": "resource-authorization",
+    "description": "Resource-based authorization in ASP.NET Core 10 so users only reach their own data (IDOR): owner-scoped by-id queries, 404 not 403, resource authorization handlers, EF Core 10 named owner/tenant filters and the cross-user test. Use for \"IDOR\", \"owner check\", \"users see other users' data\", \"tenant isolation\". Do NOT use for login, JWT or roles (use authentication).",
+    "path": "skills/resource-authorization/SKILL.md"
+  },
+  {
+    "name": "scaffold",
+    "description": "Architecture-aware scaffolding (/scaffold) for .NET 10: generates a Features/<VerbPhrase>/ slice (IEndpoint, IHandler, validator, integration tests) or a new module (implementation + Contracts, ModuleDbContext), matching existing conventions. Use for \"scaffold\", \"add feature\", \"new endpoint\", \"add entity\", \"new module\". Do NOT use for deciding architecture (use modular-slices or architecture-advis",
+    "path": "skills/scaffold/SKILL.md"
+  },
+  {
+    "name": "spec",
+    "description": "Spec-then-plan workflow (/spec): turns a vague idea into an agreed spec via structured questioning, writes docs/specs/<NNN>-<slug>.md for /scaffold and /tdd, then a plan. Use for \"spec\", \"requirements\", \"PRD\", \"user stories\", \"acceptance criteria\", \"let's plan\". Do NOT use for bug fixes, tweaks, obvious single-endpoint CRUD (just build it), or choosing an architecture (use architecture-advisor).",
+    "path": "skills/spec/SKILL.md"
+  },
+  {
+    "name": "tdd",
+    "description": "Guided test-driven development (/tdd) for .NET 10 with xUnit v3, WebApplicationFactory, Testcontainers and Verify, strict red-green-refactor. Use for \"TDD\", \"test-driven\", \"red green refactor\", \"write the test first\", or a feature with clear acceptance criteria. Do NOT use for adding tests to existing code or test infrastructure (use testing), or a build that does not compile (use build-fix).",
+    "path": "skills/tdd/SKILL.md"
+  },
+  {
+    "name": "testing",
+    "description": "Testing for .NET 10: xUnit v3, WebApplicationFactory, Testcontainers, Verify snapshots, bUnit, FakeTimeProvider, property-based (CsCheck), Aspire test (DistributedApplicationTestingBuilder), BenchmarkDotNet. Use for \"xUnit\", \"integration test\", \"Testcontainers\", \"snapshot test\", \"bUnit\". Do NOT use for test-first red-green-refactor (use tdd), looping until tests pass (use build-fix), or the pre-PR",
+    "path": "skills/testing/SKILL.md"
+  },
+  {
+    "name": "verify",
+    "description": "Verification workflow (/verify): 7-phase pipeline (build to diff review). Modes: `/verify security` (OWASP, secrets, CVEs, IDOR, CORS, rate limits), `/verify health` (A-F report card), `/verify architecture` (layer and module violations). Use for \"verify\", \"pre-PR check\", \"quality gate\", \"security scan\", \"health check\". Do NOT use for line-by-line review (use code-review), a broken build (use buil",
+    "path": "skills/verify/SKILL.md"
+  },
+  {
+    "name": "wrap-up",
+    "description": "End-of-session handoff to .claude/handoff.md and MEMORY.md, and loading it next session. `/wrap-up checkpoint` commits and saves a note mid-session.",
+    "path": "skills/wrap-up/SKILL.md"
+  }
+]

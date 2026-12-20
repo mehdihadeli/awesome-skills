@@ -1,0 +1,82 @@
+[
+  {
+    "name": "azure-verified-modules",
+    "description": "Azure Verified Modules (AVM) requirements and best practices for developing certified Azure Terraform modules. Use when creating or reviewing Azure modules that need AVM certification.",
+    "path": "plugins/terraform/skills/azure-verified-modules/SKILL.md"
+  },
+  {
+    "name": "new-terraform-provider",
+    "description": "Use this when scaffolding a new Terraform provider with the Plugin Framework: workspace layout, go module setup, provider server main.go, and a provider.go with schema and Configure. Also use when a user wants to start building a provider for a new API or asks how to begin a terraform-provider-* project.",
+    "path": "plugins/terraform/skills/new-terraform-provider/SKILL.md"
+  },
+  {
+    "name": "provider-actions",
+    "description": "Implement Terraform Provider actions using the Plugin Framework. Use when developing imperative operations that execute at lifecycle events (before/after create, update, destroy).",
+    "path": "plugins/terraform/skills/provider-actions/SKILL.md"
+  },
+  {
+    "name": "provider-configuration",
+    "description": "Implement Terraform provider configuration and authentication with the Plugin Framework: provider schema for credentials (Optional + Sensitive attributes), environment variable fallbacks, credential provider chains (static config, then environment variables, shared credentials file, and platform identity), unknown-value guards in Configure(), secret redaction, configure-time credential validation,",
+    "path": "plugins/terraform/skills/provider-configuration/SKILL.md"
+  },
+  {
+    "name": "provider-docs",
+    "description": "Create, update, and review Terraform provider documentation for Terraform Registry using HashiCorp-recommended patterns, tfplugindocs templates, and schema descriptions. Use when adding or changing provider configuration, resources, data sources, ephemeral resources, list resources, functions, actions, or guides; when validating generated docs; and when troubleshooting missing or incorrect Registr",
+    "path": "plugins/terraform/skills/provider-docs/SKILL.md"
+  },
+  {
+    "name": "provider-ephemeral-resources",
+    "description": "Implement Terraform provider ephemeral resources with the Plugin Framework: the Open/Renew/Close lifecycle, ephemeral schema design, registration via EphemeralResources, renewal for expiring credentials, and how ephemeral values flow into write-only attributes and provider configuration. Use when adding an ephemeral resource, exposing secrets/tokens/certificates that must never persist in state or",
+    "path": "plugins/terraform/skills/provider-ephemeral-resources/SKILL.md"
+  },
+  {
+    "name": "provider-framework-migration",
+    "description": "Migrate Terraform provider resources and data sources from Plugin SDKv2 to the Plugin Framework: muxing both plugins in one provider (terraform-plugin-mux, tf5to6server), per-resource migration workflow, SDKv2-to-Framework schema mapping (ForceNew, ValidateFunc, DiffSuppressFunc, Default, Timeouts, blocks), null-vs-zero-value behavioral traps, and state-compatibility verification. Use when convert",
+    "path": "plugins/terraform/skills/provider-framework-migration/SKILL.md"
+  },
+  {
+    "name": "provider-resources",
+    "description": "Implement Terraform Provider resources and data sources using the Plugin Framework: CRUD operations, schema design, plan modifiers and validators, not-found handling, waiters for eventually consistent APIs, import support, resource design principles, and required acceptance test coverage. Use when adding or changing a resource or data source, deciding whether an API concept should be a resource, w",
+    "path": "plugins/terraform/skills/provider-resources/SKILL.md"
+  },
+  {
+    "name": "provider-test-patterns",
+    "description": "Terraform provider acceptance test patterns using terraform-plugin-testing with the Plugin Framework. Covers test structure, TestCase/TestStep fields, ConfigStateChecks with custom statecheck.StateCheck implementations, plan checks, CompareValue for cross-step assertions, config helpers, import testing with ImportStateKind, sweepers, and scenario patterns (basic, update, disappears, validation, re",
+    "path": "plugins/terraform/skills/provider-test-patterns/SKILL.md"
+  },
+  {
+    "name": "refactor-module",
+    "description": "Transform monolithic Terraform configurations into reusable, maintainable modules following HashiCorp's module design principles and community best practices.",
+    "path": "plugins/terraform/skills/refactor-module/SKILL.md"
+  },
+  {
+    "name": "run-acceptance-tests",
+    "description": "Guide for running acceptance tests for a Terraform provider. Use this when asked to run an acceptance test or to run a test with the prefix `TestAcc`, when a test fails with missing environment variables, or when diagnosing a failing or suspiciously passing acceptance test.",
+    "path": "plugins/terraform/skills/run-acceptance-tests/SKILL.md"
+  },
+  {
+    "name": "terraform-policy",
+    "description": "Write, test, or convert Terraform Policy files (.policy.hcl, .policytest.hcl, Sentinel→tfpolicy). Triggers: policy.hcl, policytest, convert sentinel, tfpolicy, write a policy.",
+    "path": "plugins/terraform/skills/terraform-policy/SKILL.md"
+  },
+  {
+    "name": "terraform-search-import",
+    "description": "Discover existing cloud resources using Terraform Search queries and bulk import them into Terraform management. Use when bringing unmanaged infrastructure under Terraform control, auditing cloud resources, or migrating to IaC.",
+    "path": "plugins/terraform/skills/terraform-search-import/SKILL.md"
+  },
+  {
+    "name": "terraform-stacks",
+    "description": "Comprehensive guide for working with HashiCorp Terraform Stacks. Use when creating, modifying, or validating Terraform Stack configurations (.tfcomponent.hcl, .tfdeploy.hcl files), working with stack components and deployments from local modules, public registry, or private registry sources, managing multi-region or multi-environment infrastructure, or troubleshooting Terraform Stacks syntax and s",
+    "path": "plugins/terraform/skills/terraform-stacks/SKILL.md"
+  },
+  {
+    "name": "terraform-style-guide",
+    "description": "Generate Terraform HCL code following HashiCorp's official style conventions and best practices. Use when writing, reviewing, or generating Terraform configurations.",
+    "path": "plugins/terraform/skills/terraform-style-guide/SKILL.md"
+  },
+  {
+    "name": "terraform-test",
+    "description": "Comprehensive guide for writing and running Terraform tests. Use when creating test files (.tftest.hcl), writing test scenarios with run blocks, validating infrastructure behavior with assertions, mocking providers and data sources, testing module outputs and resource configurations, or troubleshooting Terraform test syntax and execution.",
+    "path": "plugins/terraform/skills/terraform-test/SKILL.md"
+  }
+]

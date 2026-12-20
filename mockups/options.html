@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills, MCP servers and agents. Three options. awesome-skills mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<script src="shared.js"></script>
+<style>
+  .intro { padding-block: 3rem 2rem; }
+  .intro h1 { font-size: clamp(2.25rem, 1.2rem + 4vw, 3.75rem); }
+  .intro p { margin-block-start: 0.9rem; max-width: 44rem; color: var(--muted); font-size: 1.05rem; }
+  .options { display: grid; gap: 1.5rem; padding-block-end: 2rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 1100px) { .options { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .opt { display: flex; flex-direction: column; min-width: 0; border-radius: 1.25rem; border: 1px solid var(--line); background: var(--surface); overflow: hidden; }
+  .shot { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-block-end: 1px solid var(--line); background: var(--subtle); }
+  .shot iframe { position: absolute; top: 0; left: 0; width: 1280px; height: 800px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .opt-body { display: flex; flex-direction: column; gap: 0.75rem; flex: 1; padding: 1.25rem 1.25rem 1.4rem; }
+  .opt h2 { font-size: 1.4rem; font-weight: 800; font-stretch: 88%; letter-spacing: -0.01em; display: flex; align-items: center; gap: 0.6rem; }
+  .letter { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 0.6rem; background: var(--accent); color: var(--on-accent); font-size: 1rem; }
+  .opt p { color: var(--muted); }
+  .opt dl { display: grid; gap: 0.35rem; margin: 0; font-size: 0.9rem; }
+  .opt dt { font-weight: 700; }
+  .opt dd { margin: 0 0 0.35rem; color: var(--muted); }
+  .grid-links { display: grid; grid-template-columns: auto 1fr 1fr; gap: 0.4rem 0.5rem; align-items: center; margin-block-start: auto; padding-block-start: 0.5rem; font-size: 0.9rem; }
+  .grid-links b { font-weight: 600; }
+  .grid-links a { display: inline-flex; justify-content: center; align-items: center; min-height: 2.25rem; padding-inline: 0.75rem; border-radius: 0.6rem; border: 1px solid var(--line-strong); font-weight: 600; }
+  .grid-links a:hover { border-color: var(--accent-fg); background: var(--accent-soft); color: var(--accent-soft-fg); }
+  .compare { margin-block: 1rem 0; border: 1px solid var(--line); border-radius: 1rem; overflow-x: auto; background: var(--surface); }
+  .compare table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 44rem; }
+  .compare th, .compare td { padding: 0.75rem 1rem; text-align: start; border-block-end: 1px solid var(--line); vertical-align: top; }
+  .compare tr:last-child th, .compare tr:last-child td { border-block-end: 0; }
+  .compare thead th { background: var(--subtle); font-weight: 700; }
+  .compare tbody th { font-weight: 600; color: var(--muted); white-space: nowrap; }
+</style>
+</head>
+<body>
+<header data-mount="header"></header>
+
+<main>
+  <section class="wrap intro">
+    <h1 class="display">Pick a design for skills, MCP servers and agents</h1>
+    <p>Three directions. Each one covers the list page and the detail page for all three kinds of entry, with the same sample data, so you can compare like with like. Open any link, then use the switcher at the bottom to flip between options and types.</p>
+  </section>
+
+  <div class="wrap">
+    <ul class="options">
+      <li class="opt">
+        <div class="shot"><iframe scrolling="no" src="opt1-list.html?type=mcp" tabindex="-1" title="Preview of option 1" loading="lazy"></iframe></div>
+        <div class="opt-body">
+          <h2><span class="letter">1</span>Cards and tabs</h2>
+          <p>A filter sidebar next to a card grid. The detail page has a header with the install box, then tabs for overview, setup, tools and the rest, and a side rail of facts.</p>
+          <dl><dt>Best for</dt><dd>Familiar browsing, with many filters visible at once.</dd><dt>Trade-off</dt><dd>One panel shows at a time on a detail page.</dd></dl>
+          <div class="grid-links"><b></b><b>List</b><b>Page</b><b>Skills</b><a href="opt1-list.html?type=skills">List</a><a href="opt1-detail.html?type=skills">Page</a><b>MCP</b><a href="opt1-list.html?type=mcp">List</a><a href="opt1-detail.html?type=mcp">Page</a><b>Agents</b><a href="opt1-list.html?type=agents">List</a><a href="opt1-detail.html?type=agents">Page</a></div>
+        </div>
+      </li>
+      <li class="opt">
+        <div class="shot"><iframe scrolling="no" src="opt3-list.html?type=mcp" tabindex="-1" title="Preview of option 3" loading="lazy"></iframe></div>
+        <div class="opt-body">
+          <h2><span class="letter">3</span>Shelves and poster page</h2>
+          <p>Category tiles and horizontal shelves for most starred, trending, featured and recent. Searching or picking a category turns the shelves into a grid. The detail page has a tinted header, stat tiles and tabs down the side.</p>
+          <dl><dt>Best for</dt><dd>Discovery and a strong first impression.</dd><dt>Trade-off</dt><dd>Horizontal scrolling hides some cards. Fewer entries visible at once.</dd></dl>
+          <div class="grid-links"><b></b><b>List</b><b>Page</b><b>Skills</b><a href="opt3-list.html?type=skills">List</a><a href="opt3-detail.html?type=skills">Page</a><b>MCP</b><a href="opt3-list.html?type=mcp">List</a><a href="opt3-detail.html?type=mcp">Page</a><b>Agents</b><a href="opt3-list.html?type=agents">List</a><a href="opt3-detail.html?type=agents">Page</a></div>
+        </div>
+      </li>
+    </ul>
+
+    <div class="compare">
+      <table>
+        <thead><tr><th></th><th>1 Cards and tabs</th><th>3 Shelves and poster page</th></tr></thead>
+        <tbody>
+          <tr><th>List page</th><td>Sidebar filters, card grid, view tabs</td><td>Category tiles, shelves, grid when filtered</td></tr>
+          <tr><th>Entries per screen</th><td>6 to 9</td><td>About 4 per shelf</td></tr>
+          <tr><th>Detail page</th><td>Header, tabs, side rail</td><td>Tinted header, stat tiles, vertical tabs</td></tr>
+          <tr><th>Install box</th><td>Under the header</td><td>Full-width in the header</td></tr>
+          <tr><th>Mobile</th><td>Filters collapse</td><td>Shelves swipe, tabs go horizontal</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+
+<footer data-mount="footer"></footer>
+<div data-mount="switcher" data-current="options.html"></div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var shots = document.querySelectorAll(".shot");
+  function fit() {
+    shots.forEach(function (s) { s.firstElementChild.style.transform = "scale(" + s.clientWidth / 1280 + ")"; });
+  }
+  fit();
+  addEventListener("resize", fit);
+});
+</script>
+</body>
+</html>

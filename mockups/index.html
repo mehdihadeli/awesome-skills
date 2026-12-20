@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home page mockups. awesome-skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<script src="shared.js"></script>
+<style>
+  .intro { padding-block: 3rem 2rem; }
+  .intro h1 { font-size: clamp(2.25rem, 1.2rem + 4vw, 3.75rem); }
+  .intro p { margin-block-start: 0.9rem; max-width: 42rem; color: var(--muted); font-size: 1.05rem; }
+  .options { display: grid; gap: 1.5rem; padding-block-end: 2rem; }
+  @media (min-width: 900px) { .options { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .opt { position: relative; display: flex; flex-direction: column; border-radius: 1.25rem; border: 1px solid var(--line); background: var(--surface); overflow: hidden; transition: border-color .2s, box-shadow .2s; }
+  .opt:hover { border-color: var(--accent-fg); box-shadow: var(--shadow-lift); }
+  .shot { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-block-end: 1px solid var(--line); background: var(--subtle); }
+  .shot iframe { position: absolute; top: 0; left: 0; width: 1280px; height: 800px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .opt-body { display: flex; flex-direction: column; gap: 0.75rem; flex: 1; padding: 1.25rem 1.25rem 1.4rem; }
+  .opt h2 { font-size: 1.4rem; font-weight: 800; font-stretch: 88%; letter-spacing: -0.01em; display: flex; align-items: center; gap: 0.6rem; }
+  .letter { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 0.6rem; background: var(--accent); color: var(--on-accent); font-size: 1rem; }
+  .opt h2 a::after { content: ""; position: absolute; inset: 0; }
+  .opt p { color: var(--muted); }
+  .opt dl { display: grid; gap: 0.35rem; margin: 0; font-size: 0.9rem; }
+  .opt dt { font-weight: 700; }
+  .opt dd { margin: 0 0 0.35rem; color: var(--muted); }
+  .opt .go { margin-block-start: auto; color: var(--accent-fg); font-weight: 600; }
+  .compare { margin-block: 1rem 0; border: 1px solid var(--line); border-radius: 1rem; overflow-x: auto; background: var(--surface); }
+  .compare table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 40rem; }
+  .compare th, .compare td { padding: 0.75rem 1rem; text-align: start; border-block-end: 1px solid var(--line); vertical-align: top; }
+  .compare tr:last-child th, .compare tr:last-child td { border-block-end: 0; }
+  .compare thead th { background: var(--subtle); font-weight: 700; }
+  .compare tbody th { font-weight: 600; color: var(--muted); white-space: nowrap; }
+</style>
+</head>
+<body>
+<header data-mount="header"></header>
+
+<main>
+  <section class="wrap intro">
+    <h1 class="display">Pick a home page</h1>
+    <p>Four directions for the home page, built with the live palette, fonts, category icons and real skill data. Each works in light and dark and is interactive. Use the switcher at the bottom to compare, then tell me which one to build.</p>
+  </section>
+
+  <div class="wrap">
+    <ul class="options">
+      <li class="opt">
+        <div class="shot"><iframe scrolling="no" src="home-a-explorer.html" tabindex="-1" title="Preview of option A" loading="lazy"></iframe></div>
+        <div class="opt-body">
+          <h2><span class="letter">A</span><a href="home-a-explorer.html">Explorer</a></h2>
+          <p>A command-palette search with live results, a row of category icons, and one tabbed section instead of five stacked ones.</p>
+          <dl><dt>Best for</dt><dd>Getting people to a skill fast, with a much shorter page.</dd><dt>Trade-off</dt><dd>Only one view is visible at a time.</dd></dl>
+          <span class="go">Open mockup</span>
+        </div>
+      </li>
+      </ul>
+
+    <div class="compare">
+      <table>
+        <thead><tr><th></th><th>A Explorer</th></tr></thead>
+        <tbody>
+          <tr><th>Page length</th><td>Short</td></tr>
+          <tr><th>Skills visible at first</th><td>5 in search, 6 in tab</td></tr>
+          <tr><th>Card based</th><td>Yes</td></tr>
+          <tr><th>Search emphasis</th><td>Highest</td></tr>
+          <tr><th>Uses stars as ranking</th><td>Rank badges</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="display" style="margin-block:3rem 0.5rem;font-size:2rem">Skills, MCP servers and agents</h2>
+    <p style="max-width:42rem;color:var(--muted);margin-block-end:1.25rem">Three design directions for the list and detail pages of all three kinds of entry. Sample data.</p>
+    <ul class="options">
+      <li class="opt"><div class="shot"><iframe scrolling="no" src="opt1-list.html?type=mcp" tabindex="-1" title="Preview of option 1" loading="lazy"></iframe></div><div class="opt-body"><h2><a href="options.html">Compare the three options</a></h2><p>Cards with a filter sidebar, a ranked table, or shelves. Each has a list page and a detail page for skills, MCP servers and agents.</p><span class="go">Open comparison</span></div></li>
+    </ul>
+  </div>
+</main>
+
+<footer data-mount="footer"></footer>
+<div data-mount="switcher" data-current="index.html"></div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var shots = document.querySelectorAll(".shot");
+  function fit() {
+    shots.forEach(function (s) { s.firstElementChild.style.transform = "scale(" + s.clientWidth / 1280 + ")"; });
+  }
+  fit();
+  addEventListener("resize", fit);
+});
+</script>
+</body>
+</html>

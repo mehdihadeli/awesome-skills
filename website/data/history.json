@@ -1,0 +1,523 @@
+{
+  "addyosmani/agent-skills": {
+    "2026-12-18": 125622
+  },
+  "affaan-m/everything-claude-code": {
+    "2026-12-14": 322632,
+    "2026-12-15": 323446,
+    "2026-12-16": 323820,
+    "2026-12-18": 324679
+  },
+  "AgriciDaniel/claude-seo": {
+    "2026-12-18": 36228
+  },
+  "Aider-AI/aider": {
+    "2026-12-16": 50486,
+    "2026-12-18": 50520
+  },
+  "aliyun/alibabacloud-aiops-skills": {
+    "2026-12-18": 313
+  },
+  "anthropics/knowledge-work-plugins": {
+    "2026-12-18": 38429
+  },
+  "anthropics/skills": {
+    "2026-12-14": 207902,
+    "2026-12-15": 208406,
+    "2026-12-16": 208650,
+    "2026-12-18": 209381
+  },
+  "antonbabenko/terraform-skill": {
+    "2026-12-18": 2542
+  },
+  "Arize-ai/phoenix": {
+    "2026-12-18": 12725
+  },
+  "asklokesh/claudeskill-loki-mode": {
+    "2026-12-18": 1138
+  },
+  "atherio-danp/cde-dotnetcc": {
+    "2026-12-15": 110,
+    "2026-12-16": 110,
+    "2026-12-18": 110
+  },
+  "Auriti-Labs/geo-optimizer-skill": {
+    "2026-12-18": 1518
+  },
+  "Automattic/agent-skills": {
+    "2026-12-18": 211
+  },
+  "AvdLee/SwiftUI-Agent-Skill": {
+    "2026-12-18": 3983
+  },
+  "better-auth/skills": {
+    "2026-12-18": 235
+  },
+  "blader/humanizer": {
+    "2026-12-18": 82146
+  },
+  "callstackincubator/agent-skills": {
+    "2026-12-18": 1745
+  },
+  "charlie947/social-media-skills": {
+    "2026-12-18": 4977
+  },
+  "chrisvoncsefalvay/claude-d3js-skill": {
+    "2026-12-18": 264
+  },
+  "chroma-core/chroma": {
+    "2026-12-18": 29910
+  },
+  "ClickHouse/agent-skills": {
+    "2026-12-18": 586
+  },
+  "ClickHouse/ClickHouse": {
+    "2026-12-18": 51596
+  },
+  "cline/cline": {
+    "2026-12-18": 72266
+  },
+  "CloudAI-X/threejs-skills": {
+    "2026-12-18": 5396
+  },
+  "cloudflare/security-audit-skill": {
+    "2026-12-18": 88773
+  },
+  "cloudflare/skills": {
+    "2026-12-18": 3735
+  },
+  "codewithmukesh/dotnet-agent-kit": {
+    "2026-12-15": 869,
+    "2026-12-16": 870,
+    "2026-12-18": 875
+  },
+  "ComposioHQ/awesome-claude-skills": {
+    "2026-12-18": 81863
+  },
+  "ConardLi/garden-skills": {
+    "2026-12-18": 16923
+  },
+  "conorluddy/ios-simulator-skill": {
+    "2026-12-18": 1367
+  },
+  "coreyhaines31/marketingskills": {
+    "2026-12-18": 67054
+  },
+  "CosmoBlk/email-marketing-bible": {
+    "2026-12-18": 398
+  },
+  "crewAIInc/crewAI": {
+    "2026-12-16": 61948,
+    "2026-12-18": 62022
+  },
+  "daytonaio/daytona": {
+    "2026-12-18": 71099
+  },
+  "DietrichGebert/ponytail": {
+    "2026-12-14": 212762,
+    "2026-12-15": 213899,
+    "2026-12-16": 214483,
+    "2026-12-18": 215957
+  },
+  "dotnet/skills": {
+    "2026-12-14": 6560,
+    "2026-12-15": 6566,
+    "2026-12-16": 6570,
+    "2026-12-18": 6591
+  },
+  "e2b-dev/E2B": {
+    "2026-12-16": 15268,
+    "2026-12-18": 15290
+  },
+  "ehmo/platform-design-skills": {
+    "2026-12-18": 704
+  },
+  "elayadesign/ai-design-skills": {
+    "2026-12-18": 17767
+  },
+  "emilkowalski/skills": {
+    "2026-12-18": 66600
+  },
+  "expo/skills": {
+    "2026-12-18": 4424
+  },
+  "firecrawl/cli": {
+    "2026-12-18": 709
+  },
+  "get-convex/convex-backend": {
+    "2026-12-18": 12866
+  },
+  "getsentry/skills": {
+    "2026-12-18": 1258
+  },
+  "getzep/graphiti": {
+    "2026-12-18": 33668
+  },
+  "GhostPawJS/affinity": {
+    "2026-12-18": 1
+  },
+  "github/github-mcp-server": {
+    "2026-12-16": 35318,
+    "2026-12-18": 35367
+  },
+  "gnawbit/tabretake": {
+    "2026-12-18": 166
+  },
+  "google-gemini/gemini-cli": {
+    "2026-12-16": 110035,
+    "2026-12-18": 110057
+  },
+  "google-labs-code/stitch-skills": {
+    "2026-12-14": 18038,
+    "2026-12-15": 18198,
+    "2026-12-16": 18260,
+    "2026-12-18": 18423
+  },
+  "Graphify-Labs/graphify": {
+    "2026-12-18": 162425
+  },
+  "hashicorp/agent-skills": {
+    "2026-12-18": 956
+  },
+  "Helicone/helicone": {
+    "2026-12-18": 6320
+  },
+  "heydamir/unslop": {
+    "2026-12-18": 31577
+  },
+  "hlibsuslov/telegram-bot-ui": {
+    "2026-12-18": 30
+  },
+  "huggingface/skills": {
+    "2026-12-18": 11529
+  },
+  "huggingface/smolagents": {
+    "2026-12-18": 30891
+  },
+  "ibelick/skills": {
+    "2026-12-18": 3497
+  },
+  "jakubkrehel/skills": {
+    "2026-12-18": 14304
+  },
+  "johnpuksta/clean-architecture-agents": {
+    "2026-12-15": 6,
+    "2026-12-16": 6,
+    "2026-12-18": 6
+  },
+  "JuliusBrussee/caveman": {
+    "2026-12-14": 126659,
+    "2026-12-15": 126914,
+    "2026-12-16": 127047,
+    "2026-12-18": 127483
+  },
+  "K-Dense-AI/claude-scientific-skills": {
+    "2026-12-18": 60925
+  },
+  "kaiyihe699-max/codex-skills": {
+    "2026-12-18": 3
+  },
+  "kreuzberg-dev/kreuzberg": {
+    "2026-12-18": 9722
+  },
+  "lackeyjb/playwright-skill": {
+    "2026-12-18": 3375
+  },
+  "langchain-ai/langgraph": {
+    "2026-12-16": 46393,
+    "2026-12-18": 46491
+  },
+  "langfuse/langfuse": {
+    "2026-12-16": 38704,
+    "2026-12-18": 38804
+  },
+  "Leonxlnx/taste-skill": {
+    "2026-12-15": 129658,
+    "2026-12-16": 129905,
+    "2026-12-18": 130966
+  },
+  "letta-ai/letta": {
+    "2026-12-18": 25768
+  },
+  "massimodeluisa/recursive-decomposition-skill": {
+    "2026-12-18": 56
+  },
+  "mastra-ai/mastra": {
+    "2026-12-18": 30274
+  },
+  "mattpocock/skills": {
+    "2026-12-14": 346730,
+    "2026-12-15": 348217,
+    "2026-12-16": 349282,
+    "2026-12-18": 351909
+  },
+  "mem0ai/mem0": {
+    "2026-12-16": 70580,
+    "2026-12-18": 70689
+  },
+  "MengTo/Skills": {
+    "2026-12-18": 10878
+  },
+  "microsoft/agent-framework": {
+    "2026-12-16": 380,
+    "2026-12-18": 419
+  },
+  "microsoft/markitdown": {
+    "2026-12-16": 202281,
+    "2026-12-18": 202624
+  },
+  "microsoft/playwright-mcp": {
+    "2026-12-16": 41123,
+    "2026-12-18": 41215
+  },
+  "microsoft/skills": {
+    "2026-12-18": 3353
+  },
+  "MicrosoftDocs/Agent-Skills": {
+    "2026-12-18": 843
+  },
+  "MicrosoftDocs/mcp": {
+    "2026-12-14": 2045,
+    "2026-12-15": 2048,
+    "2026-12-16": 2049,
+    "2026-12-18": 2054
+  },
+  "milvus-io/milvus": {
+    "2026-12-18": 46910
+  },
+  "modelcontextprotocol/registry": {
+    "2026-12-18": 7585
+  },
+  "modelcontextprotocol/servers": {
+    "2026-12-16": 92935,
+    "2026-12-18": 92997
+  },
+  "mongodb/mongo": {
+    "2026-12-18": 28751
+  },
+  "morluto/rea": {
+    "2026-12-14": 498915,
+    "2026-12-15": 500522,
+    "2026-12-16": 501539,
+    "2026-12-18": 503859
+  },
+  "mvanhorn/last30days-skill": {
+    "2026-12-18": 85622
+  },
+  "neondatabase/agent-skills": {
+    "2026-12-18": 128
+  },
+  "neondatabase/neon": {
+    "2026-12-18": 23530
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "2026-12-14": 163532,
+    "2026-12-15": 164124,
+    "2026-12-16": 164448,
+    "2026-12-18": 165330
+  },
+  "novotnyllc/dotnet-artisan": {
+    "2026-12-15": 240,
+    "2026-12-16": 240,
+    "2026-12-18": 240
+  },
+  "obra/superpowers": {
+    "2026-12-14": 337562,
+    "2026-12-15": 338474,
+    "2026-12-16": 339060,
+    "2026-12-18": 340355
+  },
+  "omkamal/pypict-claude-skill": {
+    "2026-12-18": 107
+  },
+  "op7418/NanoBanana-PPT-Skills": {
+    "2026-12-18": 3452
+  },
+  "openai/codex": {
+    "2026-12-18": 139061
+  },
+  "openai/openai-agents-python": {
+    "2026-12-16": 31303,
+    "2026-12-18": 31359
+  },
+  "openai/skills": {
+    "2026-12-18": 30465
+  },
+  "OthmanAdi/planning-with-files": {
+    "2026-12-18": 28666
+  },
+  "Owl-Listener/designer-skills": {
+    "2026-12-18": 3745
+  },
+  "pbakaus/impeccable": {
+    "2026-12-18": 128106
+  },
+  "prompt-security/clawsec": {
+    "2026-12-18": 1145
+  },
+  "PSPDFKit-labs/nutrient-agent-skill": {
+    "2026-12-18": 20
+  },
+  "pydantic/pydantic-ai": {
+    "2026-12-16": 21731,
+    "2026-12-18": 21782
+  },
+  "qdrant/qdrant": {
+    "2026-12-18": 36088
+  },
+  "remotion-dev/skills": {
+    "2026-12-18": 9712
+  },
+  "resend/resend-skills": {
+    "2026-12-18": 224
+  },
+  "ronnythedev/dotnet-clean-architecture-skills": {
+    "2026-12-15": 82,
+    "2026-12-16": 83,
+    "2026-12-18": 83
+  },
+  "run-llama/llama_index": {
+    "2026-12-18": 53294
+  },
+  "sanity-io/agent-toolkit": {
+    "2026-12-18": 205
+  },
+  "sanjay3290/ai-skills": {
+    "2026-12-18": 468
+  },
+  "sanjay3290/postgres-skill": {
+    "2026-12-18": 468
+  },
+  "seo-skills/seo-audit-skill": {
+    "2026-12-18": 1265
+  },
+  "shadcn-ui/ui": {
+    "2026-12-18": 130966
+  },
+  "SHADOWPR0/beautiful_prose": {
+    "2026-12-18": 62
+  },
+  "sigmastudioz/agent-skills": {
+    "2026-12-18": 2
+  },
+  "sirmalloc/ccstatusline": {
+    "2026-12-14": 13785,
+    "2026-12-15": 13792,
+    "2026-12-16": 13799,
+    "2026-12-18": 13815
+  },
+  "siteboon/claudecodeui": {
+    "2026-12-14": 15009,
+    "2026-12-15": 15021,
+    "2026-12-16": 15032,
+    "2026-12-18": 15057
+  },
+  "squirrelscan/skills": {
+    "2026-12-18": 113
+  },
+  "stablyai/orca": {
+    "2026-12-14": 181517,
+    "2026-12-15": 185891,
+    "2026-12-16": 188261,
+    "2026-12-18": 194265
+  },
+  "supabase/agent-skills": {
+    "2026-12-18": 3251
+  },
+  "supabase/supabase": {
+    "2026-12-18": 116148
+  },
+  "tavily-ai/tavily-mcp": {
+    "2026-12-16": 2530,
+    "2026-12-18": 2532
+  },
+  "temporalio/temporal": {
+    "2026-12-18": 25157
+  },
+  "The-PR-Agent/pr-agent": {
+    "2026-12-14": 17053,
+    "2026-12-15": 17079,
+    "2026-12-16": 17090,
+    "2026-12-18": 17139
+  },
+  "thesysdev/openui": {
+    "2026-12-14": 23545,
+    "2026-12-15": 23927,
+    "2026-12-16": 24165,
+    "2026-12-18": 24426
+  },
+  "tinybirdco/tinybird-agent-skills": {
+    "2026-12-18": 21
+  },
+  "trailofbits/skills": {
+    "2026-12-18": 9035
+  },
+  "triggerdotdev/trigger.dev": {
+    "2026-12-18": 16978
+  },
+  "tursodatabase/libsql": {
+    "2026-12-18": 17485
+  },
+  "ugurozpinar/agent-ready": {
+    "2026-12-18": 0
+  },
+  "upstash/context7": {
+    "2026-12-16": 66502,
+    "2026-12-18": 66621
+  },
+  "vercel-labs/agent-skills": {
+    "2026-12-14": 35917,
+    "2026-12-15": 35978,
+    "2026-12-16": 36000,
+    "2026-12-18": 36085
+  },
+  "vercel-labs/skills": {
+    "2026-12-14": 43619,
+    "2026-12-15": 43819,
+    "2026-12-16": 43906,
+    "2026-12-18": 44172
+  },
+  "VladislavFurdak/dotnet-architecture-skills": {
+    "2026-12-15": 25,
+    "2026-12-16": 25,
+    "2026-12-18": 25
+  },
+  "VoltAgent/claude-code-skills": {
+    "2026-12-14": 38076,
+    "2026-12-15": 38129,
+    "2026-12-16": 38144,
+    "2026-12-18": 38216
+  },
+  "weaviate/weaviate": {
+    "2026-12-18": 17003
+  },
+  "wrsmith108/varlock-claude-skill": {
+    "2026-12-18": 34
+  },
+  "wshaddix/dotnet-skills": {
+    "2026-12-15": 95,
+    "2026-12-16": 95,
+    "2026-12-18": 95
+  },
+  "wshobson/agents": {
+    "2026-12-18": 43922
+  },
+  "wshuyi/x-article-publisher-skill": {
+    "2026-12-18": 882
+  },
+  "yusufkaraaslan/Skill_Seekers": {
+    "2026-12-18": 15527
+  },
+  "zarazhangrui/frontend-slides": {
+    "2026-12-18": 34735
+  },
+  "zechenzhangAGI/AI-research-SKILLs": {
+    "2026-12-18": 15309
+  },
+  "zubair-trabzada/geo-seo-claude": {
+    "2026-12-18": 12383
+  },
+  "zxkane/aws-skills": {
+    "2026-12-18": 381
+  }
+}

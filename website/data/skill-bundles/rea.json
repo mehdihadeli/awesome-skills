@@ -1,0 +1,37 @@
+[
+  {
+    "name": "rea-analysis-optimization",
+    "description": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and Evidence. Use for analysis bottlenecks and cache or query design; CI/test-suite optimization belongs to rea-ci-tests-audit.",
+    "path": ".agents/skills/rea-analysis-optimization/SKILL.md"
+  },
+  {
+    "name": "rea-artifact-format",
+    "description": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
+    "path": ".agents/skills/rea-artifact-format/SKILL.md"
+  },
+  {
+    "name": "rea-bug-fix",
+    "description": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits.",
+    "path": ".agents/skills/rea-bug-fix/SKILL.md"
+  },
+  {
+    "name": "rea-changelog-update",
+    "description": "Prepare or rewrite REA release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Please synchronization.",
+    "path": ".agents/skills/rea-changelog-update/SKILL.md"
+  },
+  {
+    "name": "rea-ci-tests-audit",
+    "description": "Audit REA CI and test suites for correctness, fixture drift, false passes, and measured performance; use for suite or workflow investigations and efficiency changes, rather than ordinary feature testing or a single test failure.",
+    "path": ".agents/skills/rea-ci-tests-audit/SKILL.md"
+  },
+  {
+    "name": "rea-tool-design",
+    "description": "Audit, investigate, design, or change REA investigation tools, CLI/MCP contracts, provider capabilities, and Evidence semantics.",
+    "path": ".agents/skills/rea-tool-design/SKILL.md"
+  },
+  {
+    "name": "reverse-engineer-anything",
+    "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip ",
+    "path": ".agents/skills/reverse-engineer-anything/SKILL.md"
+  }
+]
