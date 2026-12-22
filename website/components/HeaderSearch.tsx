@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { byTrend, searchDirectories, searchSkills } from "@/lib/browse";
@@ -41,13 +40,13 @@ export function HeaderSearch({ variant = "header", initialSkills = [], initialHu
   const [filter, setFilter] = useState<Kind | "all">("all");
   const trimmed = query.trim();
   const results: Result[] = [
-    ...(trimmed ? (index ? searchSkills(index.skills, trimmed, index.categoryNames).slice(0, variant === "home" && filter === "skills" ? 5 : 3) : []) : (index ? [...index.skills].sort(byTrend) : initialSkills).slice(0, variant === "home" && filter === "all" ? 2 : 5))
+    ...(trimmed ? (index ? searchSkills(index.skills, trimmed, index.categoryNames).slice(0, filter === "skills" ? 5 : 3) : []) : (index ? [...index.skills].sort(byTrend) : initialSkills).slice(0, filter === "all" ? 2 : 5))
       .map((skill) => ({ ...skill, kind: "skills" as const })),
-    ...((trimmed && index) || (!trimmed && variant === "home") ? (["mcp", "tools", "agents"] as DirectoryKind[]).flatMap((kind) => {
+    ...((trimmed && index) || !trimmed ? (["mcp", "tools", "agents"] as DirectoryKind[]).flatMap((kind) => {
       const items = index?.directories[kind].items ?? initialDirectories.filter((item) => item.kind === kind);
-      return (trimmed && index ? searchDirectories(items, trimmed, index.directories[kind].categoryNames) : items).slice(0, variant === "home" ? filter === "all" && !trimmed ? 1 : filter === kind ? 5 : 3 : 3);
+      return (trimmed && index ? searchDirectories(items, trimmed, index.directories[kind].categoryNames) : items).slice(0, filter === "all" && !trimmed ? 1 : filter === kind ? 5 : 3);
     }) : []),
-  ].filter((item) => variant !== "home" || filter === "all" || item.kind === filter);
+  ].filter((item) => filter === "all" || item.kind === filter);
   const expanded = variant === "home" || open;
 
   useEffect(() => {
@@ -124,6 +123,7 @@ export function HeaderSearch({ variant = "header", initialSkills = [], initialHu
           placeholder="Search all catalogs..."
           value={query}
           onFocus={() => { load(); setOpen(true); }}
+          onClick={() => { load(); setOpen(true); }}
           onChange={(event) => { setQuery(event.target.value); setActive(-1); setOpen(true); load(); }}
           onKeyDown={onKeyDown}
           className={`min-w-0 flex-1 bg-transparent outline-none placeholder:text-muted ${variant === "home" ? "text-base" : "text-sm"}`}
@@ -131,15 +131,15 @@ export function HeaderSearch({ variant = "header", initialSkills = [], initialHu
         {variant === "home" && <span aria-hidden="true" className="inline-flex min-w-6 items-center justify-center rounded-md border border-line-strong/40 bg-surface px-1.5 text-xs font-medium">/</span>}
       </label>
       {expanded && (
-        <div className={variant === "home" ? "bg-surface" : "absolute inset-x-0 top-full z-50 mt-2 overflow-hidden rounded-lg border border-line bg-surface shadow-lift lg:inset-x-auto lg:inset-e-0 lg:w-96"}>
-          <p className={variant === "home" ? "px-5 pt-3 pb-1 text-sm font-semibold text-muted" : "px-4 pt-3 text-xs font-semibold text-muted"}>{trimmed ? "Search results" : variant === "home" && filter !== "skills" ? "Explore resources" : "Trending now"}</p>
-          <div ref={list} id={`${id}-results`} role="listbox" aria-label="Search results" className={variant === "home" ? "max-h-80 overflow-y-auto p-2" : "max-h-80 overflow-y-auto p-1"}>
+        <div className={variant === "home" ? "bg-surface" : "absolute inset-x-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-line-strong bg-surface shadow-lift lg:inset-x-auto lg:inset-e-0 lg:w-[min(37.5rem,calc(100vw-2rem))]"}>
+          <p className="px-5 pt-3 pb-1 text-sm font-semibold text-muted">{trimmed ? "Search results" : filter !== "skills" ? "Explore resources" : "Trending now"}</p>
+          <div ref={list} id={`${id}-results`} role="listbox" aria-label="Search results" className="max-h-80 overflow-y-auto p-2">
             {kinds.map(({ kind, label, icon: Icon }) => {
               const matches = results.filter((result) => result.kind === kind);
               if (!matches.length) return null;
               return (
                 <div key={kind} role="group" aria-label={label}>
-                  {(variant !== "home" || trimmed || filter !== "all") && <p aria-hidden="true" className="px-3 pt-2 pb-1 text-xs font-semibold text-muted">{label}</p>}
+                  {(trimmed || filter !== "all") && <p aria-hidden="true" className="px-3 pt-2 pb-1 text-xs font-semibold text-muted">{label}</p>}
                   {matches.map((item) => {
                     const position = results.indexOf(item);
                     return (
@@ -148,13 +148,13 @@ export function HeaderSearch({ variant = "header", initialSkills = [], initialHu
                         id={`${id}-option-${position}`}
                         role="option"
                         aria-selected={position === active}
-                        className={variant === "home" ? "flex cursor-pointer items-center gap-3.5 rounded-xl px-3 py-2.5 aria-selected:bg-accent-soft hover:bg-subtle" : "flex cursor-pointer items-center gap-3 rounded-md px-3 py-2 aria-selected:bg-accent-soft hover:bg-subtle"}
+                        className="flex cursor-pointer items-center gap-3.5 rounded-xl px-3 py-2.5 aria-selected:bg-accent-soft hover:bg-subtle"
                         onMouseDown={(event) => event.preventDefault()}
                         onMouseMove={() => setActive(position)}
                         onClick={() => navigate(`/${item.kind}/${item.slug}/`)}
                       >
-                        <span style={hueStyle(item.kind === "skills" ? (index?.categoryHues[item.category] ?? initialHues[item.category]) : (index?.directories[item.kind].categoryHues[item.category] ?? initialDirectoryHues[item.kind]?.[item.category]))} className={variant === "home" ? "cat-tile grid size-10 shrink-0 place-items-center rounded-xl" : "cat-tile grid size-9 shrink-0 place-items-center rounded-lg"}>
-                          {item.emoji ? <span aria-hidden="true">{item.emoji}</span> : <CategoryIcon id={item.category} className={variant === "home" ? "size-5" : "size-4"} />}
+                        <span style={hueStyle(item.kind === "skills" ? (index?.categoryHues[item.category] ?? initialHues[item.category]) : (index?.directories[item.kind].categoryHues[item.category] ?? initialDirectoryHues[item.kind]?.[item.category]))} className="cat-tile grid size-10 shrink-0 place-items-center rounded-xl">
+                          {item.emoji ? <span aria-hidden="true">{item.emoji}</span> : <CategoryIcon id={item.category} className="size-5" />}
                         </span>
                         <span className="min-w-0 flex-1">
                           <span className="block truncate text-sm font-semibold">{item.name}</span>
@@ -174,24 +174,13 @@ export function HeaderSearch({ variant = "header", initialSkills = [], initialHu
           {(variant !== "home" || trimmed || filter !== "all" && filter !== "skills") && <p className="px-4 pb-2 text-sm text-muted" aria-live="polite">
             {failed ? "Search unavailable. Try again." : !index ? "Searching..." : results.length ? `${results.length} ${results.length === 1 ? "suggestion" : "suggestions"}` : "No matches found"}
           </p>}
-          {variant === "home" ? (
-            <div className="flex flex-wrap gap-1 border-t border-line bg-subtle px-3 py-2" role="group" aria-label="Filter search results by type">
-              {([{ kind: "all" as const, label: "All" }, ...kinds]).map(({ kind, label }) => (
-                <button key={kind} type="button" aria-pressed={filter === kind} onClick={() => { setFilter(kind); setActive(-1); load(); }} className="min-h-9 rounded-lg px-3 text-sm font-semibold text-muted hover:text-ink aria-pressed:bg-surface aria-pressed:text-ink">
-                  {label}
-                </button>
-              ))}
-            </div>
-          ) : trimmed ? (
-            <div className="flex flex-wrap gap-x-4 gap-y-2 border-t border-line px-4 py-3 text-xs font-semibold">
-              <span className="text-muted">View all:</span>
-              {kinds.map(({ kind, label }) => <Link key={kind} className="text-accent-fg hover:underline" href={`/${kind}/?q=${encodeURIComponent(trimmed)}`} onClick={() => { setOpen(false); setQuery(""); }}>{label}</Link>)}
-            </div>
-          ) : (
-            <Link className="block border-t border-line px-4 py-3 text-sm font-semibold text-accent-fg hover:bg-subtle" href="/skills/" onClick={() => setOpen(false)}>
-              Browse all skills
-            </Link>
-          )}
+          <div className="flex flex-wrap gap-1 border-t border-line bg-subtle px-3 py-2" role="group" aria-label="Filter search results by type">
+            {([{ kind: "all" as const, label: "All" }, ...kinds]).map(({ kind, label }) => (
+              <button key={kind} type="button" aria-pressed={filter === kind} onClick={() => { setFilter(kind); setActive(-1); load(); }} className="min-h-9 rounded-lg px-3 text-sm font-semibold text-muted hover:text-ink aria-pressed:bg-surface aria-pressed:text-ink">
+                {label}
+              </button>
+            ))}
+          </div>
         </div>
       )}
     </div>
