@@ -56,6 +56,28 @@ const directories = [
     review: "Review method not confirmed.",
     reviewUrl: null,
   },
+  {
+    name: "Awesome Claude Skills",
+    icon: CodeIcon,
+    url: "https://awesome-skills.com/",
+    hue: 30,
+    description: "A curated list of Claude Code skills, each security-reviewed from its source, with stars and recent-update ranking.",
+    discover: "Search, categories, stacks and recently updated views",
+    signals: ["GitHub stars", "Recent updates", "Source security review"],
+    review: "Each skill is security-reviewed from its source. The site publishes its method on a how-we-review page.",
+    reviewUrl: "https://awesome-skills.com/how-we-review",
+  },
+  {
+    name: "SkillsLLM",
+    icon: CommunityIcon,
+    url: "https://skillsllm.com/",
+    hue: 120,
+    description: "A marketplace of about 8,850 open-source AI skills, MCP servers and agent tools, with GitHub star rankings.",
+    discover: "Search, categories, trending and new-this-week views",
+    signals: ["GitHub stars", "Recent updates", "Security scan coverage"],
+    review: "The site describes its skills as security-vetted and offers a security checker. Scan method is not confirmed here.",
+    reviewUrl: "https://skillsllm.com/security-check",
+  },
 ];
 
 const checks = [
