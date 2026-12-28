@@ -24,6 +24,7 @@ const kinds: { kind: Kind; label: string; icon: typeof CodeIcon }[] = [
   { kind: "mcp", label: "MCP servers", icon: PlugIcon },
   { kind: "tools", label: "Tools", icon: FolderIcon },
   { kind: "agents", label: "Agents", icon: CommunityIcon },
+  { kind: "learning", label: "Learning", icon: FolderIcon },
 ];
 
 export function HeaderSearch({ variant = "header", initialSkills = [], initialHues = {}, initialDirectories = [], initialDirectoryHues = {} }: { variant?: "header" | "home"; initialSkills?: SkillLite[]; initialHues?: Record<string, number>; initialDirectories?: DirectoryLite[]; initialDirectoryHues?: Partial<Record<DirectoryKind, Record<string, number>>> }) {
@@ -42,7 +43,7 @@ export function HeaderSearch({ variant = "header", initialSkills = [], initialHu
   const results: Result[] = [
     ...(trimmed ? (index ? searchSkills(index.skills, trimmed, index.categoryNames).slice(0, filter === "skills" ? 5 : 3) : []) : (index ? [...index.skills].sort(byTrend) : initialSkills).slice(0, filter === "all" ? 2 : 5))
       .map((skill) => ({ ...skill, kind: "skills" as const })),
-    ...((trimmed && index) || !trimmed ? (["mcp", "tools", "agents"] as DirectoryKind[]).flatMap((kind) => {
+    ...((trimmed && index) || !trimmed ? (["mcp", "tools", "agents", "learning"] as DirectoryKind[]).flatMap((kind) => {
       const items = index?.directories[kind].items ?? initialDirectories.filter((item) => item.kind === kind);
       return (trimmed && index ? searchDirectories(items, trimmed, index.directories[kind].categoryNames) : items).slice(0, filter === "all" && !trimmed ? 1 : filter === kind ? 5 : 3);
     }) : []),
@@ -110,7 +111,7 @@ export function HeaderSearch({ variant = "header", initialSkills = [], initialHu
     }}>
       <label className={variant === "home" ? "flex min-h-15 items-center gap-3 border-b border-line px-5 focus-within:bg-subtle" : "flex h-10 items-center gap-2 rounded-lg border border-line bg-subtle px-3 focus-within:border-accent-fg focus-within:bg-surface"}>
         <SearchIcon className={`${variant === "home" ? "size-5" : "size-4"} shrink-0 text-muted`} />
-        <span className="sr-only">Search skills, MCP servers, tools, and agents</span>
+        <span className="sr-only">Search skills, MCP servers, tools, agents and learning resources</span>
         <input
           ref={input}
           type="search"

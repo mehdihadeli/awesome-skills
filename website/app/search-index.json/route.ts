@@ -11,7 +11,7 @@ export function GET() {
     skills: getSkills().map(toLite),
     categoryNames: nameMap(getCategories()),
     categoryHues: hueMap(getCategories()),
-    directories: Object.fromEntries((["mcp", "tools", "agents"] as DirectoryKind[]).map((kind) => [kind, {
+    directories: Object.fromEntries((["mcp", "tools", "agents", "learning"] as DirectoryKind[]).map((kind) => [kind, {
       items: getDirectoryItems(kind).map(toDirectoryLite),
       categoryNames: nameMap(getDirectoryCategories(kind)),
       categoryHues: hueMap(getDirectoryCategories(kind)),

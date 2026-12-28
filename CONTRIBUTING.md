@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping. This catalog lists four kinds of resources, and you can add any of them:
+Thanks for helping. This catalog lists five kinds of resources, and you can add any of them:
 
 | Kind | Folder | Example |
 | --- | --- | --- |
@@ -8,6 +8,7 @@ Thanks for helping. This catalog lists four kinds of resources, and you can add 
 | Agent | `contents/agents/<category>/` | A ready-to-use agent prompt |
 | MCP server | `contents/mcp/<category>/` | A Model Context Protocol server |
 | Tool | `contents/tools/<category>/` | A CLI, SDK or app that helps build or run agents |
+| Learning resource | `contents/learning/<category>/` | A course or guide about AI |
 
 Each entry is one Markdown file. The front matter holds the facts the site shows, and the body explains the entry.
 
@@ -37,6 +38,7 @@ Kind-specific fields are checked by the validator. Copy an existing file to see 
 - Agents: `emoji`, `author`, `opening`, `questions`.
 - MCP servers: `vendor`, `trust` (`official`, `verified` or `community`), `transports` (`stdio`, `http` or `sse`), `auth`, `setup`, `server` (with `command` or `url`) and `tools`.
 - Tools: `vendor`, `deployment` (`self-hosted`, `hosted` or `hybrid`), `languages`, `pricing` and `why`.
+- Learning resources: `vendor` (the provider) and `docs` (the resource URL).
 
 Copy a real file that matches your kind, such as `contents/skills/workflows/superpowers.md`, rather than writing the structure from memory.
 

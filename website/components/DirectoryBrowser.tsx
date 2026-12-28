@@ -19,7 +19,7 @@ const SORT_LABEL: Record<Sort, string> = { best: "Best fit", stars: "Most starre
 export function DirectoryBrowser({ kind, items, categories }: Props) {
   const info = DIRECTORY_INFO[kind];
   const params = useSearchParams();
-  const sorts: Sort[] = kind === "agents" ? ["best", "newest", "name"] : ["best", "stars", "newest", "name"];
+  const sorts: Sort[] = kind === "agents" || kind === "learning" ? ["best", "newest", "name"] : ["best", "stars", "newest", "name"];
   const readSort = () => (sorts.includes(params.get("sort") as Sort) ? (params.get("sort") as Sort) : "best");
 
   const [query, setQuery] = useState(params.get("q") ?? "");

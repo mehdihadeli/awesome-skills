@@ -13,7 +13,7 @@ export function SiteFooter() {
           <div>
             <Wordmark />
             <p className="mt-5 max-w-xs text-sm leading-6 text-muted">
-              A curated catalog of skills, MCP servers, tools, and agents for building with AI.
+              A curated catalog of skills, MCP servers, tools, agents and learning resources for building with AI.
             </p>
             <a href={REPO_URL} className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-accent-fg">
               <GitHubIcon className="size-4" />
@@ -26,6 +26,7 @@ export function SiteFooter() {
             <Link href="/mcp/" className="hover:text-accent-fg">MCP servers</Link>
             <Link href="/tools/" className="hover:text-accent-fg">Tools</Link>
             <Link href="/agents/" className="hover:text-accent-fg">Agents</Link>
+            <Link href="/learning/" className="hover:text-accent-fg">Learning</Link>
           </nav>
           <nav aria-label="Discover" className="grid content-start gap-3 text-sm text-muted">
             <h2 className="mb-1 font-semibold text-ink">Discover</h2>

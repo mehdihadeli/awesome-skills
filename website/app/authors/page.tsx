@@ -79,7 +79,7 @@ export default function AuthorsPage() {
   for (const skill of getSkills()) {
     add(skill.owner, skill.repo.split("/")[0], { name: skill.name, href: `/skills/${skill.slug}/`, kind: "Skill", status: skillSource(skill.repo) });
   }
-  for (const kind of ["mcp", "tools", "agents"] as const) {
+  for (const kind of ["mcp", "tools", "agents", "learning"] as const) {
     for (const item of getDirectoryItems(kind)) {
       add(item.byline, item.repo?.split("/")[0] ?? null, { name: item.name, href: `${DIRECTORY_INFO[kind].href}${item.slug}/`, kind: DIRECTORY_INFO[kind].singular, status: item.sourceStatus });
     }
@@ -98,7 +98,7 @@ export default function AuthorsPage() {
         <div className="max-w-3xl">
           <p className="eyebrow text-accent-fg">The people behind the catalog</p>
           <h1 className="display title-page mt-4">Sources and <em className="title-accent">authors</em></h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">Explore the publishers and creators behind the skills, MCP servers, tools and agents in the catalog.</p>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">Explore the publishers and creators behind the skills, MCP servers, tools, agents and learning resources in the catalog.</p>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted">Listings are grouped by GitHub repository owner or named author. A repository owner is not necessarily the author of every entry. <Link href="/curation/#sources" className="font-semibold text-accent-fg underline underline-offset-4">How source labels work</Link></p>
         </div>
         <nav aria-label="Source categories" className="mt-8 flex flex-wrap gap-3">

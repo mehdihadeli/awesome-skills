@@ -4,7 +4,7 @@ import matter from "gray-matter";
 import { CONTENTS_DIR, TIERS, validateSetup } from "./skills.mjs";
 
 // MCP servers, tools and agents each live in contents/<kind>/<category>/<slug>.md; their categories are in contents/directories.json.
-export const KINDS = ["mcp", "tools", "agents"];
+export const KINDS = ["mcp", "tools", "agents", "learning"];
 
 export const TRUST = ["official", "verified", "community"];
 export const TRANSPORTS = ["stdio", "http", "sse"];

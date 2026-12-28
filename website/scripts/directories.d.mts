@@ -1,6 +1,6 @@
 import type { CategoryRecord, SetupGuide, Tier } from "./skills.mjs";
 
-export type DirectoryKind = "mcp" | "tools" | "agents";
+export type DirectoryKind = "mcp" | "tools" | "agents" | "learning";
 export const KINDS: readonly DirectoryKind[];
 
 export type Trust = "official" | "verified" | "community";

@@ -14,7 +14,7 @@ import type { Category, DirectoryKind } from "@/lib/types";
 import { btnQuiet, hueMap, hueStyle, nameMap } from "@/lib/ui";
 
 const grid = "grid gap-4 sm:grid-cols-2 lg:grid-cols-3";
-const directoryKinds: DirectoryKind[] = ["agents", "mcp", "tools"];
+const directoryKinds: DirectoryKind[] = ["agents", "mcp", "tools", "learning"];
 const kindLabel = (kind: DirectoryKind) => (kind === "tools" ? "Tools" : DIRECTORY_INFO[kind].title);
 const installCommand = "npx skills add owner/repo@skill-name";
 const bandButton =

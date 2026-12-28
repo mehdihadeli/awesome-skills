@@ -9,6 +9,7 @@ const LINKS = [
   { href: "/mcp/", label: "MCP" },
   { href: "/tools/", label: "Tools" },
   { href: "/agents/", label: "Agents" },
+  { href: "/learning/", label: "Learning" },
 ];
 
 const isWithin = (pathname: string, href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));

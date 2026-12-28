@@ -2,15 +2,15 @@
 name: "gstack"
 repo: "garrytan/gstack"
 category: workflows
-summary: "Slash-command roles for Claude Code and Codex: /review finds production bugs in a diff, /qa tests in a real browser and /gstack-ship opens the pull request."
-tags: ["review", "qa", "ship", "slash-commands", "workflow"]
+summary: "Coding agent skills for planning, reviewing changes and preparing pull requests with Claude Code, Codex and other agents."
+tags: ["planning", "review", "ship", "slash-commands", "workflow"]
 added: 2026-12-20
 tier: reliable
 license: MIT
 docs: "https://github.com/garrytan/gstack"
 ---
 
-Start on any local diff with `/review`, then run `/gstack-ship` when the change is ready for a pull request. The PR receipt footer is opt-in.
+Use `/office-hours` to explore an idea, `/review` to inspect changes, and `/gstack-ship` to prepare a pull request. Optional skill packs cover additional workflows.
 
 ## Source
 

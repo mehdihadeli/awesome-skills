@@ -7,7 +7,7 @@ import { SITE_URL } from "@/lib/site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["/", "/skills/", "/mcp/", "/tools/", "/agents/", "/categories/", "/curation/", "/authors/", "/skill-directories/"].map((path) => ({ url: `${SITE_URL}${path}` }));
+  const pages = ["/", "/skills/", "/mcp/", "/tools/", "/agents/", "/learning/", "/categories/", "/curation/", "/authors/", "/skill-directories/"].map((path) => ({ url: `${SITE_URL}${path}` }));
   const categories = getCategories().map((category) => ({ url: `${SITE_URL}/categories/${category.id}/` }));
   const skills = getSkills().map((skill) => ({ url: `${SITE_URL}/skills/${skill.slug}/`, lastModified: skill.added }));
   const directories = (Object.keys(DIRECTORY_INFO) as (keyof typeof DIRECTORY_INFO)[]).flatMap((kind) =>

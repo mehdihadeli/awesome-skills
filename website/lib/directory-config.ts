@@ -48,6 +48,17 @@ export const DIRECTORY_INFO: Record<DirectoryKind, DirectoryInfo> = {
     placeholder: "Search by role, topic or tag",
     actionLabel: "Use it",
   },
+  learning: {
+    kind: "learning",
+    href: "/learning/",
+    nav: "Learning",
+    singular: "resource",
+    plural: "resources",
+    title: "AI learning",
+    intro: "Explore courses and guides for learning AI, language models, agents and responsible development.",
+    placeholder: "Search by topic, provider or tag",
+    actionLabel: "Start learning",
+  },
 };
 
 export const TRUST_LABEL = { official: "Official", verified: "Verified", community: "Community" } as const;

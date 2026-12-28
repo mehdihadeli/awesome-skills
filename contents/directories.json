@@ -20,6 +20,13 @@
     { "id": "web-data", "name": "Web data and browsing", "blurb": "Browser automation, crawling and search for live web data.", "hue": 205 },
     { "id": "auth-governance", "name": "Auth and governance", "blurb": "Identity, permissions and policy checks for agent actions.", "hue": 70 }
   ],
+  "learning": [
+    { "id": "fundamentals", "name": "AI fundamentals", "blurb": "Start with the concepts behind artificial intelligence and machine learning.", "hue": 205 },
+    { "id": "machine-learning", "name": "Machine learning", "blurb": "Explore machine learning concepts, models and evaluation.", "hue": 190 },
+    { "id": "generative-ai", "name": "Generative AI and LLMs", "blurb": "Learn how language models and generative AI applications work.", "hue": 285 },
+    { "id": "agents", "name": "AI agents", "blurb": "Explore agent design, tools and practical workflows.", "hue": 155 },
+    { "id": "responsible-ai", "name": "Responsible AI", "blurb": "Study AI safety, evaluation and responsible development.", "hue": 35 }
+  ],
   "agents": [
     { "id": "programming", "name": "Programming", "blurb": "Reviewers, architects and pair programmers for everyday engineering work.", "hue": 235 },
     { "id": "writing", "name": "Writing", "blurb": "Editors and writers for interface copy, documentation and long-form text.", "hue": 125 },

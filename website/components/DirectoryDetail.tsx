@@ -43,7 +43,7 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
   if (kind === "tools" && item.pricing) stats.push({ label: "Pricing", value: item.pricing });
 
   const facts: Fact[] = [
-    { term: kind === "agents" ? "Author" : "Vendor", value: item.byline },
+    { term: kind === "agents" ? "Author" : kind === "learning" ? "Provider" : "Vendor", value: item.byline },
     { term: "Category", value: category?.name ?? item.category, href: `${info.href}?category=${item.category}` },
     ...(kind === "mcp" && item.trust ? [{ term: "Publisher", value: TRUST_LABEL[item.trust] }] : []),
     ...(kind === "mcp" && item.auth ? [{ term: "Sign-in", value: AUTH_LABEL[item.auth] }] : []),
@@ -205,7 +205,7 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
               )}
               {item.docs && (
                 <a className={item.url ? btnQuiet : btnPrimary} href={item.docs}>
-                  Documentation
+                  {kind === "learning" ? "Start learning" : "Documentation"}
                 </a>
               )}
               {item.homepage && (
