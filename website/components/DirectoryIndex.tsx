@@ -28,6 +28,16 @@ export function DirectoryIndex({ kind }: { kind: DirectoryKind }) {
           <DirectoryBrowser kind={kind} items={items} categories={categories} />
         </Suspense>
       </div>
+      <section aria-labelledby={`about-${kind}`} className="mt-16 border-t border-line pt-10">
+        <h2 id={`about-${kind}`} className="display title-section">
+          {info.about.before} <em className="title-accent">{info.about.accent}</em>
+        </h2>
+        <div className="mt-5 max-w-3xl space-y-4 leading-relaxed text-muted">
+          {info.about.paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

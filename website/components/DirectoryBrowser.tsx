@@ -5,15 +5,18 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { searchDirectories } from "@/lib/browse";
 import { DIRECTORY_INFO } from "@/lib/directory-config";
 import { plural } from "@/lib/format";
+import { TIER_ORDER } from "@/lib/tiers";
 import type { Category, DirectoryKind, DirectoryLite } from "@/lib/types";
-import { btnQuiet, hueStyle, tagToggle } from "@/lib/ui";
+import { btnQuiet, hueStyle, tagToggle, topCategoryTags } from "@/lib/ui";
+import { BrowseByCategory } from "./BrowseByCategory";
 import { DirectoryCard } from "./DirectoryCard";
+import { FeaturedDirectory } from "./FeaturedDirectory";
 import { FilterIcon, SearchIcon } from "./Icons";
 
 type Props = { kind: DirectoryKind; items: DirectoryLite[]; categories: Category[] };
 type Sort = "best" | "stars" | "newest" | "name";
 
-const PAGE = 24;
+const PAGE = 12;
 const SORT_LABEL: Record<Sort, string> = { best: "Best fit", stars: "Most starred", newest: "Newest", name: "Name" };
 
 export function DirectoryBrowser({ kind, items, categories }: Props) {
@@ -28,6 +31,8 @@ export function DirectoryBrowser({ kind, items, categories }: Props) {
   const [sort, setSort] = useState<Sort>(readSort);
   const [limit, setLimit] = useState(PAGE);
   const written = useRef(params.toString());
+  const top = useRef<HTMLDivElement>(null);
+  const pendingJump = useRef(false);
 
   // A link elsewhere on the page can change the address while this view stays mounted.
   useEffect(() => {
@@ -69,6 +74,17 @@ export function DirectoryBrowser({ kind, items, categories }: Props) {
       .map(([name]) => ({ name, hue: tagHues.get(name) }));
   }, [items]);
 
+  // Editor's picks use the highest editorial tier available for this directory.
+  const featured = useMemo(() => {
+    const tier = TIER_ORDER.find((candidate) => items.some((item) => item.tier === candidate));
+    if (!tier) return [];
+    return items
+      .filter((item) => item.tier === tier)
+      .sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1) || b.added.localeCompare(a.added) || a.name.localeCompare(b.name));
+  }, [items]);
+
+  const categoryTags = useMemo(() => topCategoryTags(categories, items), [categories, items]);
+
   const list = useMemo(() => {
     let result = items;
     if (category) result = result.filter((item) => item.category === category);
@@ -83,6 +99,21 @@ export function DirectoryBrowser({ kind, items, categories }: Props) {
 
   const filtered = Boolean(query.trim() || category || tag);
   const activeFilters = (category ? 1 : 0) + (tag ? 1 : 0);
+
+  // Jump back to the search controls when a category tile applies a filter.
+  useEffect(() => {
+    if (!pendingJump.current) return;
+    pendingJump.current = false;
+    if (!top.current) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const header = document.querySelector("header")?.getBoundingClientRect().height ?? 0;
+    const y = top.current.getBoundingClientRect().top + window.scrollY - header - 16;
+    window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
+  }, [category]);
+  const fromSection = (action: () => void) => {
+    pendingJump.current = true;
+    action();
+  };
   const reset = () => {
     setQuery("");
     setCategory("");
@@ -144,7 +175,7 @@ export function DirectoryBrowser({ kind, items, categories }: Props) {
         <div className="hidden lg:block">{filters}</div>
       </aside>
 
-      <div className="min-w-0">
+      <div ref={top} className="min-w-0">
         <form role="search" onSubmit={(event) => event.preventDefault()}>
           <label className="flex min-h-13 items-center gap-3 rounded-xl border border-line-strong bg-surface px-4 focus-within:border-accent-fg focus-within:outline-3 focus-within:outline-offset-2 focus-within:outline-accent-fg">
             <SearchIcon className="size-5 shrink-0 text-muted" />
@@ -160,57 +191,72 @@ export function DirectoryBrowser({ kind, items, categories }: Props) {
           </label>
         </form>
 
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-          <p className="flex flex-wrap items-center gap-x-3 text-sm text-muted" role="status">
-            <span className="nums font-semibold text-ink">{plural(list.length, info.singular)}</span>
-            {filtered && (
-              <button type="button" className="font-semibold text-accent-fg underline underline-offset-4" onClick={reset}>
+        <section aria-labelledby="directory-results-title" className="mt-6">
+          <h2 id="directory-results-title" className="display title-section">
+            {filtered ? "Matching" : "All"} <em className="title-accent">{info.plural}</em>
+          </h2>
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+            <p className="flex flex-wrap items-center gap-x-3 text-sm text-muted" role="status">
+              <span className="nums font-semibold text-ink">{plural(list.length, info.singular)}</span>
+              {filtered && (
+                <button type="button" className="font-semibold text-accent-fg underline underline-offset-4" onClick={reset}>
+                  Clear filters
+                </button>
+              )}
+            </p>
+            <label className="flex items-center gap-2 text-sm text-muted">
+              Sort
+              <select
+                className="min-h-10 rounded-xl border border-line-strong bg-surface px-3 text-sm font-medium text-ink"
+                value={sort}
+                onChange={(event) => change(setSort)(event.target.value as Sort)}
+              >
+                {sorts.map((id) => (
+                  <option key={id} value={id}>
+                    {SORT_LABEL[id]}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+
+          {list.length === 0 ? (
+            <div className="mt-4 rounded-2xl border border-dashed border-line-strong p-8 text-center">
+              <p className="text-lg font-bold">No {info.plural} match these filters.</p>
+              <p className="mt-1 text-muted">Try fewer words, another category, or clear the filters.</p>
+              <button type="button" className={`${btnQuiet} mt-5`} onClick={reset}>
                 Clear filters
               </button>
-            )}
-          </p>
-          <label className="flex items-center gap-2 text-sm text-muted">
-            Sort
-            <select
-              className="min-h-10 rounded-xl border border-line-strong bg-surface px-3 text-sm font-medium text-ink"
-              value={sort}
-              onChange={(event) => change(setSort)(event.target.value as Sort)}
-            >
-              {sorts.map((id) => (
-                <option key={id} value={id}>
-                  {SORT_LABEL[id]}
-                </option>
-              ))}
-            </select>
-          </label>
-        </div>
+            </div>
+          ) : (
+            <>
+              <ul className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                {list.slice(0, limit).map((item) => (
+                  <li key={item.slug}>
+                    <DirectoryCard item={item} hue={hues[item.category]} categoryName={names[item.category]} />
+                  </li>
+                ))}
+              </ul>
+              {list.length > limit && (
+                <div className="mt-8 text-center">
+                  <button type="button" className={btnQuiet} onClick={() => setLimit(limit + PAGE)}>
+                    Show more {info.plural} ({list.length - limit} left)
+                  </button>
+                </div>
+              )}
+            </>
+          )}
+        </section>
 
-        {list.length === 0 ? (
-          <div className="mt-6 rounded-2xl border border-dashed border-line-strong p-8 text-center">
-            <p className="text-lg font-bold">No {info.plural} match these filters.</p>
-            <p className="mt-1 text-muted">Try fewer words, another category, or clear the filters.</p>
-            <button type="button" className={`${btnQuiet} mt-5`} onClick={reset}>
-              Clear filters
-            </button>
-          </div>
-        ) : (
-          <>
-            <ul className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-              {list.slice(0, limit).map((item) => (
-                <li key={item.slug}>
-                  <DirectoryCard item={item} hue={hues[item.category]} categoryName={names[item.category]} />
-                </li>
-              ))}
-            </ul>
-            {list.length > limit && (
-              <div className="mt-8 text-center">
-                <button type="button" className={btnQuiet} onClick={() => setLimit(limit + PAGE)}>
-                  Show more ({list.length - limit} left)
-                </button>
-              </div>
-            )}
-          </>
-        )}
+        <FeaturedDirectory plural={info.plural} items={featured} hues={hues} names={names} />
+
+        <BrowseByCategory
+          categories={categories}
+          tags={categoryTags}
+          singular={info.singular}
+          description={`${categories.length} categories covering every kind of ${info.singular}.`}
+          onPick={(id) => fromSection(() => change(setCategory)(id))}
+        />
       </div>
     </div>
   );

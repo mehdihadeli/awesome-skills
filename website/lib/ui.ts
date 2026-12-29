@@ -10,6 +10,37 @@ export const hueMap = (categories: Pick<Category, "id" | "hue">[]) =>
 export const nameMap = (categories: Pick<Category, "id" | "name">[]) =>
   Object.fromEntries(categories.map((category) => [category.id, category.name])) as Record<string, string>;
 
+export type CategoryTag = { name: string; hue: number };
+
+// Three most-used tags per category, shown on the category browse tiles. Tag hues come from the items themselves.
+export function topCategoryTags<T extends { category: string; tags: string[]; tagHues: number[] }>(
+  categories: Pick<Category, "id" | "hue">[],
+  items: T[],
+): Record<string, CategoryTag[]> {
+  const huesByTag = new Map<string, number>();
+  const countsByCategory = new Map<string, Map<string, number>>();
+  for (const item of items) {
+    item.tags.forEach((tag, index) => {
+      huesByTag.set(tag, item.tagHues[index]);
+      let counts = countsByCategory.get(item.category);
+      if (!counts) {
+        counts = new Map<string, number>();
+        countsByCategory.set(item.category, counts);
+      }
+      counts.set(tag, (counts.get(tag) ?? 0) + 1);
+    });
+  }
+  return Object.fromEntries(
+    categories.map((category) => [
+      category.id,
+      [...(countsByCategory.get(category.id) ?? [])]
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+        .slice(0, 3)
+        .map(([name]): CategoryTag => ({ name, hue: huesByTag.get(name) ?? category.hue })),
+    ]),
+  ) as Record<string, CategoryTag[]>;
+}
+
 const button =
   "inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-[0.8rem] border px-[1.15rem] font-semibold transition-colors";
 export const btnPrimary = `${button} border-transparent bg-accent text-on-accent hover:brightness-110`;

@@ -7,9 +7,9 @@ import { StarIcon, TagGlyph } from "./Icons";
 import { Rating } from "./Rating";
 import { SourceBadge } from "./SourceBadge";
 
-type Props = { item: DirectoryLite; hue: number; categoryName: string };
+type Props = { item: DirectoryLite; hue: number; categoryName: string; badge?: string };
 
-export function DirectoryCard({ item, hue, categoryName }: Props) {
+export function DirectoryCard({ item, hue, categoryName, badge }: Props) {
   return (
     <article
       style={hueStyle(hue)}
@@ -36,7 +36,9 @@ export function DirectoryCard({ item, hue, categoryName }: Props) {
           <SourceBadge status={item.sourceStatus} iconOnly />
         </div>
         <Rating tier={item.tier} className="size-3.5" />
-        {item.isNew && <span className="inline-flex h-7 items-center rounded-full bg-accent-soft px-2.5 text-xs font-semibold text-accent-soft-fg">New</span>}
+        {(badge || item.isNew) && (
+          <span className="inline-flex h-7 items-center rounded-full bg-accent-soft px-2.5 text-xs font-semibold text-accent-soft-fg">{badge ?? "New"}</span>
+        )}
       </div>
 
       <div className="flex-1 pb-5">

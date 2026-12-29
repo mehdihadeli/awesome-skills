@@ -5,13 +5,15 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { applyView, searchSkills, SORTS, sortSkills, VIEWS, type Sort } from "@/lib/browse";
 import { plural } from "@/lib/format";
 import type { Category, SkillLite, ViewId } from "@/lib/types";
-import { btnQuiet, chip, hueStyle, tagToggle } from "@/lib/ui";
+import { btnQuiet, chip, hueStyle, tagToggle, topCategoryTags } from "@/lib/ui";
+import { BrowseByCategory } from "./BrowseByCategory";
+import { FeaturedSkills } from "./FeaturedSkills";
 import { FilterIcon, SearchIcon } from "./Icons";
 import { SkillCard } from "./SkillCard";
 
 type Props = { skills: SkillLite[]; categories: Category[] };
 
-const PAGE = 24;
+const PAGE = 12;
 const isView = (value: string | null): value is ViewId => VIEWS.some((view) => view.id === value);
 const isSort = (value: string | null): value is Sort => SORTS.some((sort) => sort.id === value);
 
@@ -26,6 +28,7 @@ export function Browser({ skills, categories }: Props) {
   const [sort, setSort] = useState<Sort | "auto">(isSort(params.get("sort")) ? (params.get("sort") as Sort) : "auto");
   const [limit, setLimit] = useState(PAGE);
   const written = useRef(params.toString());
+  const top = useRef<HTMLDivElement>(null);
 
   // A link elsewhere on the page (header, footer) can change the address while this view stays mounted.
   useEffect(() => {
@@ -69,6 +72,10 @@ export function Browser({ skills, categories }: Props) {
       .map(([name]) => ({ name, hue: tagHues.get(name) }));
   }, [skills]);
 
+  const featured = useMemo(() => sortSkills(skills.filter((skill) => skill.featured), "stars"), [skills]);
+
+  const categoryTags = useMemo(() => topCategoryTags(categories, skills), [skills, categories]);
+
   const { list, effective } = useMemo(() => {
     const base = applyView(skills, view);
     let result = base.list;
@@ -81,6 +88,22 @@ export function Browser({ skills, categories }: Props) {
   }, [skills, view, category, tag, query, sort, names]);
 
   const filtered = Boolean(query.trim() || category || tag || view !== "all");
+  const pendingJump = useRef(false);
+
+  // Jump back to the search controls when a section below applies a filter.
+  useEffect(() => {
+    if (!pendingJump.current) return;
+    pendingJump.current = false;
+    if (!top.current) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const header = document.querySelector("header")?.getBoundingClientRect().height ?? 0;
+    const y = top.current.getBoundingClientRect().top + window.scrollY - header - 16;
+    window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
+  }, [category, view]);
+  const fromSection = (action: () => void) => {
+    pendingJump.current = true;
+    action();
+  };
   const reset = () => {
     setQuery("");
     setCategory("");
@@ -143,7 +166,7 @@ export function Browser({ skills, categories }: Props) {
         <div className="hidden lg:block">{filters}</div>
       </aside>
 
-      <div className="min-w-0">
+      <div ref={top} className="min-w-0">
         <form role="search" onSubmit={(event) => event.preventDefault()}>
           <label className="flex min-h-13 items-center gap-3 rounded-xl border border-line-strong bg-surface px-4 focus-within:border-accent-fg focus-within:outline-3 focus-within:outline-offset-2 focus-within:outline-accent-fg">
             <SearchIcon className="size-5 shrink-0 text-muted" />
@@ -184,49 +207,72 @@ export function Browser({ skills, categories }: Props) {
           </label>
         </div>
 
-        <p className="mt-6 flex flex-wrap items-center gap-x-3 text-sm text-muted" role="status">
-          <span className="nums font-semibold text-ink">{plural(list.length, "skill")}</span>
-          {filtered && (
-            <button type="button" className="font-semibold text-accent-fg underline underline-offset-4" onClick={reset}>
-              Clear filters
-            </button>
-          )}
-        </p>
-
-        {list.length === 0 ? (
-          <div className="mt-4 rounded-2xl border border-dashed border-line-strong p-8 text-center">
-            <p className="text-lg font-bold">No skills match these filters.</p>
-            <p className="mt-1 text-muted">Try fewer words, another category, or clear the filters.</p>
-            <button type="button" className={`${btnQuiet} mt-5`} onClick={reset}>
-              Clear filters
-            </button>
-          </div>
-        ) : (
-          <>
-            <ul className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-              {list.slice(0, limit).map((skill, index) => (
-                <li key={skill.slug}>
-                  <SkillCard
-                    skill={skill}
-                    hue={hues[skill.category]}
-                    categoryName={names[skill.category]}
-                    rank={ranked ? index + 1 : undefined}
-                    showDelta={effective === "trending"}
-                    showDate={effective === "newest"}
-                    badge={skill.isNew && effective !== "newest" ? "New" : undefined}
-                  />
-                </li>
-              ))}
-            </ul>
-            {list.length > limit && (
-              <div className="mt-8 text-center">
-                <button type="button" className={btnQuiet} onClick={() => setLimit(limit + PAGE)}>
-                  Show more skills ({list.length - limit} left)
-                </button>
-              </div>
+        <section aria-labelledby="skills-results-title" className="mt-6">
+          <h2 id="skills-results-title" className="display title-section">
+            {filtered ? (
+              <>
+                Matching <em className="title-accent">skills</em>
+              </>
+            ) : (
+              <>
+                All <em className="title-accent">skills</em>
+              </>
             )}
-          </>
-        )}
+          </h2>
+          <p className="mt-4 flex flex-wrap items-center gap-x-3 text-sm text-muted" role="status">
+            <span className="nums font-semibold text-ink">{plural(list.length, "skill")}</span>
+            {filtered && (
+              <button type="button" className="font-semibold text-accent-fg underline underline-offset-4" onClick={reset}>
+                Clear filters
+              </button>
+            )}
+          </p>
+
+          {list.length === 0 ? (
+            <div className="mt-4 rounded-2xl border border-dashed border-line-strong p-8 text-center">
+              <p className="text-lg font-bold">No skills match these filters.</p>
+              <p className="mt-1 text-muted">Try fewer words, another category, or clear the filters.</p>
+              <button type="button" className={`${btnQuiet} mt-5`} onClick={reset}>
+                Clear filters
+              </button>
+            </div>
+          ) : (
+            <>
+              <ul className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                {list.slice(0, limit).map((skill, index) => (
+                  <li key={skill.slug}>
+                    <SkillCard
+                      skill={skill}
+                      hue={hues[skill.category]}
+                      categoryName={names[skill.category]}
+                      rank={ranked ? index + 1 : undefined}
+                      showDelta={effective === "trending"}
+                      showDate={effective === "newest"}
+                      badge={skill.isNew && effective !== "newest" ? "New" : undefined}
+                    />
+                  </li>
+                ))}
+              </ul>
+              {list.length > limit && (
+                <div className="mt-8 text-center">
+                  <button type="button" className={btnQuiet} onClick={() => setLimit(limit + PAGE)}>
+                    Show more skills ({list.length - limit} left)
+                  </button>
+                </div>
+              )}
+            </>
+          )}
+        </section>
+
+        <FeaturedSkills skills={featured} hues={hues} names={names} />
+
+        <BrowseByCategory
+          categories={categories}
+          tags={categoryTags}
+          singular="skill"
+          description={`${categories.length} categories covering every part of agent work.`}
+          onPick={(id) => fromSection(() => change(setCategory)(id))}
+        />
       </div>
     </div>
   );
