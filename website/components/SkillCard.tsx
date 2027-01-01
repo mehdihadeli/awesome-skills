@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { compact, shortDate } from "@/lib/format";
+import { githubProfileUrl } from "@/lib/owner-links.mjs";
 import type { SkillLite } from "@/lib/types";
 import { skillSource } from "@/lib/sources";
 import { hueStyle, tagChip } from "@/lib/ui";
+import { CategoryIcon } from "./CategoryIcon";
 import { StarIcon, TagGlyph } from "./Icons";
 import { Rating } from "./Rating";
 import { SourceBadge } from "./SourceBadge";
@@ -37,7 +39,16 @@ export function SkillCard({ skill, hue, categoryName, rank, showDelta, badge, sh
           className="size-7 rounded-full bg-subtle outline -outline-offset-1 outline-black/10 dark:outline-white/10"
         />
         <div className="flex min-w-0 flex-1 items-center gap-1.5">
-          <p className="truncate text-sm text-muted">{skill.owner}</p>
+          <p className="truncate text-sm text-muted">
+            <a
+              href={githubProfileUrl(skill.owner)}
+              rel="noreferrer"
+              title={`${skill.owner} on GitHub`}
+              className="relative z-10 block truncate rounded-sm transition hover:text-accent-fg focus-visible:ring-2 focus-visible:ring-accent-fg/40 focus-visible:outline-none"
+            >
+              {skill.owner}
+            </a>
+          </p>
           <SourceBadge status={skillSource(skill.repo)} iconOnly />
         </div>
         <Rating tier={skill.tier} className="size-3.5" />
@@ -58,6 +69,19 @@ export function SkillCard({ skill, hue, categoryName, rank, showDelta, badge, sh
             {skill.name}
           </Link>
         </h3>
+        {skill.collection && (
+          <p className="mt-2.5">
+            <span
+              style={hueStyle(45)}
+              title={`Part of the collection: ${skill.collection.name}`}
+              className="cat-tile inline-flex max-w-full items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold"
+            >
+              <CategoryIcon id="collections" className="size-3.5 shrink-0" />
+              <span className="shrink-0">Collection</span>
+              <span className="truncate font-medium opacity-80">· {skill.collection.name}</span>
+            </span>
+          </p>
+        )}
         <p className="mt-2 line-clamp-3 text-[0.9375rem] leading-relaxed text-muted">{skill.summary}</p>
 
         {skill.tags.length > 0 && (

@@ -4,6 +4,7 @@ import type { InstallMethod } from "@/components/InstallPanel";
 import { Markdown } from "@/components/Markdown";
 import { AUTH_LABEL, TRANSPORT_LABEL, TRUST_LABEL, TRUST_NOTE } from "@/lib/directory-config";
 import { ago, full, plural } from "@/lib/format";
+import { githubProfileUrl, ownerOf } from "@/lib/owner-links.mjs";
 import type { DirectoryItem } from "@/lib/types";
 import { hueStyle, tagChip } from "@/lib/ui";
 import { CheckIcon, CodeIcon, CrossIcon, ExternalIcon, FolderIcon, GitHubIcon, KeyIcon, LicenseIcon, PlugIcon, ShieldIcon, StarIcon, TagGlyph } from "./Icons";
@@ -84,6 +85,8 @@ type Props = {
 export function McpDetail({ item, methods, category, listHref }: Props) {
   const checks = listingChecks(item, methods.length > 0);
   const passed = checks.filter((check) => check.passed).length;
+  const owner = ownerOf(item.repo);
+  const bylineHref = item.homepage ?? (owner ? githubProfileUrl(owner) : null);
 
   const stats: { icon: ReactNode; label: string; value: ReactNode }[] = [
     ...(item.trust ? [{ icon: <ShieldIcon className="size-4" />, label: "Trust level", value: <span className="rounded bg-ink px-2 py-0.5 text-xs font-bold text-canvas">{TRUST_LABEL[item.trust]}</span> }] : []),
@@ -179,8 +182,8 @@ export function McpDetail({ item, methods, category, listHref }: Props) {
             <div className="min-w-0">
               <p className="flex min-w-0 items-center gap-1.5 font-semibold">
                 <span className="truncate">
-                  {item.homepage ? (
-                    <a href={item.homepage} className="hover:text-accent-fg hover:underline">
+                  {bylineHref ? (
+                    <a href={bylineHref} className="hover:text-accent-fg hover:underline">
                       {item.byline}
                     </a>
                   ) : (

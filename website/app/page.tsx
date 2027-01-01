@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { DirectoryCard } from "@/components/DirectoryCard";
 import { HeaderSearch } from "@/components/HeaderSearch";
+import { ArrowIcon } from "@/components/Icons";
 import { SkillCard } from "@/components/SkillCard";
 import { SkillTabs } from "@/components/SkillTabs";
 import { getCategories, getCollections, getMeta, toLite } from "@/lib/catalog";
@@ -248,6 +249,13 @@ export default async function HomePage() {
             </h2>
             <p className="mt-1 text-muted">Find a useful starting point for your next task.</p>
           </div>
+          <Link
+            href="/trending/"
+            className="inline-flex min-h-10 items-center gap-1.5 font-semibold text-accent-fg underline decoration-accent-fg/30 decoration-2 underline-offset-4 hover:decoration-accent-fg"
+          >
+            Trending repositories
+            <ArrowIcon className="size-4" />
+          </Link>
         </div>
         <div className="mt-5">
           <SkillTabs tabs={catalogueTabs} label="Catalogue resource type" panelClass="pt-6" variant="underline" />

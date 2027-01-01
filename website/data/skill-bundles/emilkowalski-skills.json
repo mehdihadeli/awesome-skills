@@ -1,0 +1,92 @@
+[
+  {
+    "name": "animate-expo",
+    "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets",
+    "path": "skills/animate-expo/SKILL.md"
+  },
+  {
+    "name": "animation-vocabulary",
+    "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not de",
+    "path": "skills/animation-vocabulary/SKILL.md"
+  },
+  {
+    "name": "apple-design",
+    "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behin",
+    "path": "skills/apple-design/SKILL.md"
+  },
+  {
+    "name": "ask-emil",
+    "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+    "path": "skills/ask-emil/SKILL.md"
+  },
+  {
+    "name": "ask-sonner",
+    "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or ",
+    "path": "skills/ask-sonner/SKILL.md"
+  },
+  {
+    "name": "break-ui",
+    "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or ",
+    "path": "skills/break-ui/SKILL.md"
+  },
+  {
+    "name": "choreograph",
+    "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between ",
+    "path": "skills/choreograph/SKILL.md"
+  },
+  {
+    "name": "emil-design-eng",
+    "description": "Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when adding or changing an animation, transition, hover or press state, when polishing a popover, dropdown, tooltip, modal, toast, button, or card, or when asked what would make a component ",
+    "path": "skills/emil-design-eng/SKILL.md"
+  },
+  {
+    "name": "find-me-a-prompt",
+    "description": "Look at a project and find which prompts from aiforui.dev/prompts are worth running on it, then run the one you pick.",
+    "path": "skills/find-me-a-prompt/SKILL.md"
+  },
+  {
+    "name": "fix-layout-shift",
+    "description": "Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that jitters when a number updates, a label change that pushes its neighbors. Use for any layout shift, CLS, or jumpy content, even in a small snippet, and for flicker on load. For a whole app, it loads eve",
+    "path": "skills/fix-layout-shift/SKILL.md"
+  },
+  {
+    "name": "gestures",
+    "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught ",
+    "path": "skills/gestures/SKILL.md"
+  },
+  {
+    "name": "improve-animations",
+    "description": "Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether `will-change` helps, when motion jumps, restarts, or ignores clicks if interrupted, when there's too much animation, or to find what should animate and doesn't. For building one new",
+    "path": "skills/improve-animations/SKILL.md"
+  },
+  {
+    "name": "learn-taste",
+    "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+    "path": "skills/learn-taste/SKILL.md"
+  },
+  {
+    "name": "mobile-native",
+    "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, the keyboard covering a submit button, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that",
+    "path": "skills/mobile-native/SKILL.md"
+  },
+  {
+    "name": "pick-ui-library",
+    "description": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+    "path": "skills/pick-ui-library/SKILL.md"
+  },
+  {
+    "name": "prototype",
+    "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
+    "path": "skills/prototype/SKILL.md"
+  },
+  {
+    "name": "ui-research",
+    "description": "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact values for this project. Can deliver the result as a handoff prompt for another agent. Use when the user asks to research a component, pattern, flow, or interaction, asks \"how do the be",
+    "path": "skills/ui-research/SKILL.md"
+  },
+  {
+    "name": "write-swift",
+    "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency ",
+    "path": "skills/write-swift/SKILL.md"
+  }
+]

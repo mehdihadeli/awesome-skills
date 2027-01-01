@@ -3,12 +3,18 @@ import { Suspense } from "react";
 import { DirectoryBrowser } from "@/components/DirectoryBrowser";
 import { DIRECTORY_INFO } from "@/lib/directory-config";
 import { getDirectoryCategories, getDirectoryItems, toDirectoryLite } from "@/lib/directories";
+import { getDirectoryRepositories } from "@/lib/directory-repositories";
+import { getTrendingRepos } from "@/lib/trending";
+import { matchesDirectoryDiscovery } from "@/lib/trending-filter.mjs";
 import type { DirectoryKind } from "@/lib/types";
 
 export function DirectoryIndex({ kind }: { kind: DirectoryKind }) {
   const info = DIRECTORY_INFO[kind];
   const items = getDirectoryItems(kind).map(toDirectoryLite);
   const categories = getDirectoryCategories(kind);
+  const repositories = getDirectoryRepositories(kind);
+  // Only MCP, tools, agents and learning have a GitHub discovery tab beside Best.
+  const discovery = kind === "mcp" || kind === "tools" || kind === "agents" || kind === "learning" ? getTrendingRepos().filter((repo) => matchesDirectoryDiscovery(repo, kind)) : [];
 
   return (
     <div className="wrap py-10 sm:py-14">
@@ -25,7 +31,7 @@ export function DirectoryIndex({ kind }: { kind: DirectoryKind }) {
       </p>
       <div className="mt-10">
         <Suspense fallback={<p className="text-muted">Loading {info.plural}…</p>}>
-          <DirectoryBrowser kind={kind} items={items} categories={categories} />
+          <DirectoryBrowser kind={kind} items={items} categories={categories} repositories={repositories} discovery={discovery} />
         </Suspense>
       </div>
       <section aria-labelledby={`about-${kind}`} className="mt-16 border-t border-line pt-10">

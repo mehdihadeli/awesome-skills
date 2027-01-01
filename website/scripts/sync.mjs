@@ -1,15 +1,35 @@
 // Refreshes data/github.json (stars and repo facts), data/history.json (daily star counts
-// used for trending) and data/skill-bundles/ (sub-skill lists). READMEs and SKILL.md load live.
+// used for trending), data/candidates.json (repositories outside the catalogue found by topic
+// searches) and data/skill-bundles/ (sub-skill lists). READMEs and SKILL.md load live.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
-import { loadDirectoryFiles } from "./directories.mjs";
+import { directoryRepo, loadDirectoryFiles } from "./directories.mjs";
+import { refreshDiscovery } from "./github-skills.mjs";
 import { DATA_DIR, loadCategories, loadSkillFiles, validateSkills } from "./skills.mjs";
 
 const API = "https://api.github.com";
 const HISTORY_DAYS = 60;
 const CONCURRENCY = 6;
+
+// Topic searches for repositories outside the catalogue that may belong on the trending page.
+// Their star counts are snapshotted daily, like catalogue repositories.
+const DISCOVERY_QUERIES = [
+  "topic:agent-skills stars:>50",
+  "topic:claude-skills stars:>50",
+  "topic:claude-code stars:>50",
+  "topic:ai-agents stars:>50",
+  "topic:mcp stars:>50",
+  "topic:coding-agent stars:>50",
+  "topic:agentic-ai stars:>50",
+  "topic:ai-for-beginners stars:>50",
+  "topic:generative-ai-for-beginners stars:>50",
+  "topic:machine-learning-for-beginners stars:>50",
+];
+const DISCOVERY_PER_QUERY = 50;
+const CANDIDATE_LIMIT = 120;
+const CANDIDATE_MAX_AGE_DAYS = 21;
 
 function resolveToken() {
   const fromEnv = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
@@ -66,6 +86,12 @@ async function countContributors(repo) {
   if (last) return Number(last[1]);
   const list = await response.json();
   return Array.isArray(list) ? list.length : null;
+}
+
+function cleanDescription(text) {
+  if (typeof text !== "string") return null;
+  const cleaned = text.replace(/\s+/g, " ").trim();
+  return cleaned ? cleaned.slice(0, 400) : null;
 }
 
 function repoFacts(repo, contributors) {
@@ -157,10 +183,10 @@ await mapLimit(entries, CONCURRENCY, async ({ slug, data }) => {
   }
 });
 
-// MCP servers and tools only need the repository facts shown on their cards and pages.
+// MCP servers, tools, agents and learning resources only need the repository facts shown on their cards and pages.
 const skillRepos = new Set(entries.map(({ data }) => data.repo));
 const directoryRepos = new Set(
-  ["mcp", "tools"].flatMap((kind) => loadDirectoryFiles(kind).map(({ data }) => data.repo)).filter((repo) => repo && !skillRepos.has(repo)),
+  ["mcp", "tools", "agents", "learning"].flatMap((kind) => loadDirectoryFiles(kind).map(({ data }) => directoryRepo(kind, data))).filter((repo) => repo && !skillRepos.has(repo)),
 );
 
 await mapLimit([...directoryRepos], CONCURRENCY, async (key) => {
@@ -186,6 +212,68 @@ for (const key of Object.keys(history)) {
   }
   history[key] = sortKeys(Object.fromEntries(Object.entries(history[key]).filter(([day]) => day >= cutoff)));
 }
+
+// Repositories outside the catalogue found through topic searches. Kept in candidates.json with their
+// own star history so the trending page can rank them before they are added to the catalogue.
+async function refreshCandidates(catalogueRepos) {
+  const previous = readJson("candidates.json", { repos: {} }).repos ?? {};
+  const found = new Map();
+  for (const query of DISCOVERY_QUERIES) {
+    try {
+      const response = await github(`/search/repositories?q=${encodeURIComponent(query)}&sort=stars&order=desc&per_page=${DISCOVERY_PER_QUERY}`);
+      const body = await response.json();
+      for (const item of body.items ?? []) {
+        if (!catalogueRepos.has(item.full_name)) found.set(item.full_name, item.stargazers_count);
+      }
+    } catch (error) {
+      failures.push(`search ${query}: ${error.message}`);
+    }
+  }
+
+  const keys = [...new Set([...Object.keys(previous), ...found.keys()])]
+    .filter((key) => !catalogueRepos.has(key))
+    .map((key) => ({ key, stars: found.get(key) ?? previous[key]?.stars ?? 0 }))
+    .sort((a, b) => b.stars - a.stars)
+    .slice(0, CANDIDATE_LIMIT)
+    .map(({ key }) => key);
+
+  const next = {};
+  await mapLimit(keys, CONCURRENCY, async (key) => {
+    const old = previous[key];
+    try {
+      const repo = await (await github(`/repos/${key}`)).json();
+      const merged = { ...(old?.history ?? {}), [today]: repo.stargazers_count };
+      next[key] = {
+        stars: repo.stargazers_count,
+        forks: repo.forks_count,
+        language: repo.language ?? null,
+        license: repo.license?.spdx_id && repo.license.spdx_id !== "NOASSERTION" ? repo.license.spdx_id : null,
+        pushedAt: repo.pushed_at,
+        defaultBranch: repo.default_branch,
+        archived: repo.archived,
+        description: cleanDescription(repo.description),
+        topics: repo.topics ?? [],
+        owner: repo.owner.login,
+        avatar: repo.owner.avatar_url,
+        homepage: repo.homepage || null,
+        firstSeen: old?.firstSeen ?? today,
+        lastSeen: found.has(key) ? today : (old?.lastSeen ?? today),
+        history: sortKeys(Object.fromEntries(Object.entries(merged).filter(([day]) => day >= cutoff))),
+      };
+    } catch (error) {
+      if (old) next[key] = old;
+      failures.push(`${key} (candidate): ${error.message}`);
+    }
+  });
+
+  const freshAfter = new Date(Date.now() - CANDIDATE_MAX_AGE_DAYS * 86_400_000).toISOString().slice(0, 10);
+  const kept = Object.fromEntries(Object.entries(next).filter(([, candidate]) => candidate.lastSeen >= freshAfter));
+  writeJson("candidates.json", { generatedAt: new Date().toISOString(), repos: sortKeys(kept) });
+  console.log(`Tracked ${Object.keys(kept).length} discovery candidates outside the catalogue`);
+}
+
+await refreshCandidates(listed);
+await refreshDiscovery({ github, catalogue: listed, today, failures, log: console.log });
 
 writeJson("github.json", { generatedAt: new Date().toISOString(), repos: sortKeys(repos) });
 writeJson("history.json", sortKeys(history));

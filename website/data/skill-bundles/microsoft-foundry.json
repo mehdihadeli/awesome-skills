@@ -16,7 +16,7 @@
   },
   {
     "name": "azure-aks-edge-essentials",
-    "description": "Expert knowledge for Azure Kubernetes Service Edge Essentials development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing AKS Edge/Arc clusters, Azure Local deployments, SDN VNet design, IoT/OPC/ONVIF, or TPM workloads, and other Azure Kubernetes S",
+    "description": "Expert knowledge for Azure Kubernetes Service Edge Essentials development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using AKS Edge/Hybrid with Arc, Entra ID auth, IoT/OPC/ONVIF, TPM, Key Vault secrets, or GPU workloads, and other Azure Kubernetes Serv",
     "path": "skills/azure-aks-edge-essentials/SKILL.md"
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "name": "azure-api-management",
-    "description": "Expert knowledge for Azure API Management development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when integrating APIM with LLMs/Dapr, securing with OAuth/JWT, configuring VNets/domains, or scaling gateways, and other Azure API Management related developmen",
+    "description": "Expert knowledge for Azure API Management development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when integrating APIM with LLMs/Dapr, securing with OAuth/JWT, scaling gateways, or configuring VNet/domains, and other Azure API Management related development",
     "path": "skills/azure-api-management/SKILL.md"
   },
   {
@@ -46,7 +46,7 @@
   },
   {
     "name": "azure-app-service",
-    "description": "Expert knowledge for Azure App Service development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using deployment slots, VNet integration, managed identity auth, custom containers, or ASE-based apps, and other Azure App Service related development tasks. ",
+    "description": "Expert knowledge for Azure App Service development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using deployment slots, VNet integration, custom domains/TLS, managed identities, or ASE-based scaling, and other Azure App Service related development tasks.",
     "path": "skills/azure-app-service/SKILL.md"
   },
   {
@@ -56,7 +56,7 @@
   },
   {
     "name": "azure-application-gateway",
-    "description": "Expert knowledge for Azure Application Gateway development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring App Gateway v2/Containers, AKS ingress, WAF/TLS/mTLS, QUIC/HTTP/3, or Key Vault integration, and other Azure Application Gateway related d",
+    "description": "Expert knowledge for Azure Application Gateway development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring App Gateway listeners/TLS, AKS ingress/AGIC, WAF/JWT auth, Private Link, or autoscaling/capacity, and other Azure Application Gateway rela",
     "path": "skills/azure-application-gateway/SKILL.md"
   },
   {
@@ -66,17 +66,17 @@
   },
   {
     "name": "azure-arc",
-    "description": "Expert knowledge for Azure Arc development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Arc-enabled Kubernetes, data controllers, SQL MI, resource bridge, or Foundry Local agents, and other Azure Arc related development tasks. Not for Azure Kube",
+    "description": "Expert knowledge for Azure Arc development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Arc-enabled Kubernetes, servers/VMs, data controllers, resource bridge, or Arc SQL Managed Instance, and other Azure Arc related development tasks. Not for A",
     "path": "skills/azure-arc/SKILL.md"
   },
   {
     "name": "azure-architecture",
-    "description": "Expert guidance for designing Azure solutions using Azure Architecture. Covers reference architectures, solution ideas, design patterns, technology choices, architecture styles, best practices, anti-patterns, example workloads, and migration guides. Use when designing AKS microservices, SAP/mainframe integrations, RAG/ML workloads, hybrid networks, or AWS/GCP-to-Azure migrations, and other Azure A",
+    "description": "Expert guidance for designing Azure solutions using Azure Architecture. Covers reference architectures, solution ideas, design patterns, technology choices, architecture styles, best practices, anti-patterns, example workloads, and migration guides. Use when designing AKS/microservices, SAP/mainframe migration, GenAI/RAG, hybrid/IoT, or mission-critical Azure workloads, and other Azure Architectur",
     "path": "skills/azure-architecture/SKILL.md"
   },
   {
     "name": "azure-artifact-signing",
-    "description": "Expert knowledge for Azure Artifact Signing development including decision making, security, configuration, and integrations & coding patterns. Use when managing signing certs, RBAC, DGSSv2 migration, diagnostics/logs, or CI/CD signing integrations, and other Azure Artifact Signing related development tasks.",
+    "description": "Expert knowledge for Azure Artifact Signing development including decision making, security, configuration, and integrations & coding patterns. Use when managing signing certs, RBAC, DGSSv2 migration, diagnostics/logs, or CI/CD signing integrations, and other Azure Artifact Signing related development tasks. Not for Azure Key Vault (use azure-key-vault), Azure Artifacts (use azure-artifacts), Azur",
     "path": "skills/azure-artifact-signing/SKILL.md"
   },
   {
@@ -96,12 +96,12 @@
   },
   {
     "name": "azure-backup",
-    "description": "Expert knowledge for Azure Backup development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when backing up/restoring VMs, AKS, SQL/PostgreSQL, SAP HANA, or automating via REST/CLI/PowerShell, and other Azure Backup related development tasks. Not for Azure Sit",
+    "description": "Expert knowledge for Azure Backup development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when backing up/restoring Azure VMs, AKS, SQL/PostgreSQL DBs, files/blobs/disks, or SAP HANA via REST/CLI/PowerShell, and other Azure Backup related development tasks. ",
     "path": "skills/azure-backup/SKILL.md"
   },
   {
     "name": "azure-bastion",
-    "description": "Expert knowledge for Azure Bastion development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when configuring Bastion for AKS/VM access, Entra auth, native RDP/SSH, session recording, or hub-spoke VNets, and other Azure Bastion related development tasks. Not for Azure Virtual Network (use",
+    "description": "Expert knowledge for Azure Bastion development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when configuring Bastion for AKS/VM access, Entra auth, Kerberos/RDP/SSH, session limits, or hub-spoke VNets, and other Azure Bastion related development tasks. Not for Azure Virtual Network (use ",
     "path": "skills/azure-bastion/SKILL.md"
   },
   {
@@ -121,7 +121,7 @@
   },
   {
     "name": "azure-boards",
-    "description": "Expert knowledge for Azure Boards development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when managing work items, WIQL queries, Excel/GitHub integrations, Teams/Slack links, or test/attachment limits, and other Azure Boards related development tasks. Not for Azure DevOps (use azure-devops), Azure Pi",
+    "description": "Expert knowledge for Azure Boards development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when managing work items, queries/WIQL, process templates, GitHub integration, or board/backlog setup, and other Azure Boards related development tasks. Not for Azure DevOps (use azure-devops), Azure Pipelines (u",
     "path": "skills/azure-boards/SKILL.md"
   },
   {
@@ -151,7 +151,7 @@
   },
   {
     "name": "azure-cloud-adoption-framework",
-    "description": "Expert guidance for planning and executing cloud adoption using Azure Cloud Adoption Framework. Covers strategy, planning, readiness & landing zones, adoption patterns, governance, security, operations & management, organization & teams, and adoption scenarios. Use when designing Azure landing zones, Zero Trust security, Arc-enabled Kubernetes, SAP/Oracle estates, or AI/ML platforms, and other Azu",
+    "description": "Expert guidance for planning and executing cloud adoption using Azure Cloud Adoption Framework. Covers strategy, planning, readiness & landing zones, adoption patterns, governance, security, operations & management, organization & teams, and adoption scenarios. Use when designing Azure landing zones, AI/ML data platforms, Arc/Kubernetes estates, SAP/Oracle workloads, or AVD, and other Azure Cloud ",
     "path": "skills/azure-cloud-adoption-framework/SKILL.md"
   },
   {
@@ -161,22 +161,22 @@
   },
   {
     "name": "azure-cloud-services",
-    "description": "Expert knowledge for Azure Cloud Services development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when managing Cloud Services guest OS versions, .csdef/.cscfg configs, autoscale rules, Key Vault certs, or PowerShell automation, and other Azure Cloud Services related development tasks. Not for Azure N",
+    "description": "Expert knowledge for Azure Cloud Services development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Cloud Services guest OS versions, Key Vault certs, .csdef/.cscfg configs, autoscale rules, or PowerShell automation, and other Azure Cloud Services related development tasks. Not",
     "path": "skills/azure-cloud-services/SKILL.md"
   },
   {
     "name": "azure-cloud-shell",
-    "description": "Expert knowledge for Azure Cloud Shell development including troubleshooting, architecture & design patterns, limits & quotas, security, and deployment. Use when configuring Cloud Shell storage, VNet integration, private endpoints, RBAC, or session limits, and other Azure Cloud Shell related development tasks. Not for Azure Portal (use azure-portal), Azure Virtual Machines (use azure-virtual-machi",
+    "description": "Expert knowledge for Azure Cloud Shell development including troubleshooting, architecture & design patterns, limits & quotas, security, and deployment. Use when configuring Cloud Shell storage, private VNet access, RBAC, session persistence, or required endpoints, and other Azure Cloud Shell related development tasks. Not for Azure Portal (use azure-portal), Azure Virtual Machines (use azure-virt",
     "path": "skills/azure-cloud-shell/SKILL.md"
   },
   {
     "name": "azure-cognitive-search",
-    "description": "Expert knowledge for Azure AI Search development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing indexes/skillsets, vector/semantic search, RRF hybrid RAG, secure access, or ARM/Terraform deploys, and other Azure AI Search related development task",
+    "description": "Expert knowledge for Azure AI Search development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing indexes/skillsets, vector & semantic search, indexers, RBAC/CMK security, or ARM/Terraform deploys, and other Azure AI Search related development task",
     "path": "skills/azure-cognitive-search/SKILL.md"
   },
   {
     "name": "azure-communication-services",
-    "description": "Expert knowledge for Azure Communication Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building ACS chat/calling, SMS/email/WhatsApp, Teams interop, Job Router, or telephony/Direct Routing, and other Azure Communication Services relat",
+    "description": "Expert knowledge for Azure Communication Services development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building ACS voice/video calling, SMS/10DLC, email, Teams interop, or Job Router workflows, and other Azure Communication Services related development tasks. Not for Azure AI Bot ",
     "path": "skills/azure-communication-services/SKILL.md"
   },
   {
@@ -236,12 +236,12 @@
   },
   {
     "name": "azure-cost-management",
-    "description": "Expert knowledge for Cost Management development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Azure billing APIs, budgets/alerts, reservations & savings plans, exports, or EA/MCA/CSP accounts, and other Cost Management related development tasks. Not for Azure Advisor (use azur",
+    "description": "Expert knowledge for Cost Management development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Azure billing APIs, budgets/alerts, reservations/savings plans, exports to storage, or EA/MCA/CSP accounts, and other Cost Management related development tasks. Not for Azure Advisor ",
     "path": "skills/azure-cost-management/SKILL.md"
   },
   {
     "name": "azure-custom-vision",
-    "description": "Expert knowledge for Azure AI Custom Vision development including best practices, decision making, limits & quotas, security, integrations & coding patterns, and deployment. Use when exporting Custom Vision models, calling prediction APIs, using ONNX/TensorFlow, managing CMK/RBAC, or Smart Labeler, and other Azure AI Custom Vision related development tasks. Not for Azure AI Vision (use azure-ai-vi",
+    "description": "Expert knowledge for Azure AI Custom Vision development including best practices, decision making, limits & quotas, security, integrations & coding patterns, and deployment. Use when exporting Custom Vision models (ONNX/TensorFlow/mobile), calling prediction APIs, using Smart Labeler, or handling CMK/RBAC, and other Azure AI Custom Vision related development tasks. Not for Azure AI Vision (use azu",
     "path": "skills/azure-custom-vision/SKILL.md"
   },
   {
@@ -251,7 +251,7 @@
   },
   {
     "name": "azure-data-api-builder",
-    "description": "Expert knowledge for Azure Data Api Builder development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when exposing SQL/Cosmos via DAB REST/GraphQL, tuning paging/timeouts, securing with JWT/Entra, or deploying on Azure, and other Azure Data Api Builder related development tasks. Not for Azu",
+    "description": "Expert knowledge for Azure Data Api Builder development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when exposing SQL/Cosmos via DAB REST/GraphQL, tuning paging/timeouts, configuring auth, or deploying to Azure, and other Azure Data Api Builder related development tasks. Not for Azure API ",
     "path": "skills/azure-data-api-builder/SKILL.md"
   },
   {
@@ -266,7 +266,7 @@
   },
   {
     "name": "azure-data-factory",
-    "description": "Expert knowledge for Azure Data Factory development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building ADF pipelines/triggers, SAP CDC, SSIS IR, Key Vault/MI security, or CI/CD deployments, and other Azure Data Factory related development tasks. Not f",
+    "description": "Expert knowledge for Azure Data Factory development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building ADF pipelines, triggers, runtimes, SAP CDC, mapping data flows, or CI/CD deployments, and other Azure Data Factory related development tasks. Not fo",
     "path": "skills/azure-data-factory/SKILL.md"
   },
   {
@@ -296,17 +296,17 @@
   },
   {
     "name": "azure-database-postgresql",
-    "description": "Expert knowledge for Azure Database for PostgreSQL development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Flexible Server, pgvector/AI search, Private Link/VNet, replicas/HA, or migrations from Oracle/RDS, and other Azure Database for PostgreSQL ",
+    "description": "Expert knowledge for Azure Database for PostgreSQL development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Flexible Server, pgvector/AGE, Entra auth & Private Link, replicas, or Oracle migration, and other Azure Database for PostgreSQL related dev",
     "path": "skills/azure-database-postgresql/SKILL.md"
   },
   {
     "name": "azure-databricks",
-    "description": "Expert knowledge for Azure Databricks development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Unity Catalog, Lakeflow/Lakebase, Delta Lake/SQL, AI agents/Genie, or model serving endpoints, and other Azure Databricks related development tasks. Not ",
+    "description": "Expert knowledge for Azure Databricks development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Unity Catalog, Lakeflow/Lakebase, AI Runtime/agents, Delta Lake/Spark, or model serving APIs, and other Azure Databricks related development tasks. Not f",
     "path": "skills/azure-databricks/SKILL.md"
   },
   {
     "name": "azure-ddos-protection",
-    "description": "Expert knowledge for Azure DDoS Protection development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, and deployment. Use when configuring DDoS policies, NAT Gateway StdV2 protection, alerts/logs, Rapid Response, or Log Analytics, and other Azure DDoS Protection related development tasks. Not for Azure Firewall (use azure-firewa",
+    "description": "Expert knowledge for Azure DDoS Protection development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, and deployment. Use when configuring DDoS policies, IP/Network Protection, NAT Gateway StandardV2, alerts/logs, or Rapid Response, and other Azure DDoS Protection related development tasks. Not for Azure Firewall (use azure-fire",
     "path": "skills/azure-ddos-protection/SKILL.md"
   },
   {
@@ -316,7 +316,7 @@
   },
   {
     "name": "azure-defender-for-cloud",
-    "description": "Expert knowledge for Azure Defender For Cloud development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when securing VMs/containers, enabling plans/agents, exporting alerts via API/ARG, or integrating SIEM/XDR, and other Azure Defender For Cloud related devel",
+    "description": "Expert knowledge for Azure Defender For Cloud development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when securing VMs/containers, integrating SIEM via APIs/ARG, enabling multicloud plans, or exporting alerts, and other Azure Defender For Cloud related deve",
     "path": "skills/azure-defender-for-cloud/SKILL.md"
   },
   {
@@ -336,7 +336,7 @@
   },
   {
     "name": "azure-devops",
-    "description": "Expert knowledge for Azure DevOps development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing DevOps pools, Boards/work items, Analytics/OData, Power BI reports, or Azure DevOps Server, and other Azure DevOps related development tasks. Not for Azur",
+    "description": "Expert knowledge for Azure DevOps development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing DevOps pools, org/project setup, permissions, Analytics/OData, or Power BI reporting, and other Azure DevOps related development tasks. Not for Azure Boar",
     "path": "skills/azure-devops/SKILL.md"
   },
   {
@@ -361,7 +361,7 @@
   },
   {
     "name": "azure-documentdb",
-    "description": "Expert knowledge for Azure DocumentDB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using MongoDB APIs, Data API, search/vector indexes, Spark integration, or HA/sharded clusters, and other Azure DocumentDB related development tasks. Not for A",
+    "description": "Expert knowledge for Azure DocumentDB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using MongoDB APIs, search/vector indexes, Data API, change streams, or Spark with Azure DocumentDB, and other Azure DocumentDB related development tasks. Not ",
     "path": "skills/azure-documentdb/SKILL.md"
   },
   {
@@ -381,7 +381,7 @@
   },
   {
     "name": "azure-enclave",
-    "description": "Expert knowledge for Azure Enclave development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when deploying enclave workloads, configuring communities/endpoints, securing AKS/SQL/Storage, or fixing attestation issues, and other Azure Enclave related development tasks. Not for Azure Confident",
+    "description": "Expert knowledge for Azure Enclave development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when deploying AVD/App Service, configuring enclave communities/endpoints, or securing AKS/SQL/Storage workloads, and other Azure Enclave related development tasks. Not for Azure Confidential Computi",
     "path": "skills/azure-enclave/SKILL.md"
   },
   {
@@ -421,7 +421,7 @@
   },
   {
     "name": "azure-files",
-    "description": "Expert knowledge for Azure Files development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Azure Files/File Sync, NFS/SMB shares, AVD FSLogix profiles, Storage Mover, or Data Box, and other Azure Files related development tasks. Not for Azure Blob Storage (use azure",
+    "description": "Expert knowledge for Azure Files development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Azure Files/File Sync, NFS/SMB mounts, DR tiering, VDI/FSLogix storage, or RAG over file shares, and other Azure Files related development tasks. Not for Azure Blob Stor",
     "path": "skills/azure-files/SKILL.md"
   },
   {
@@ -431,7 +431,7 @@
   },
   {
     "name": "azure-firewall",
-    "description": "Expert knowledge for Azure Firewall development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Azure Firewall rules, DNS proxy, hub-spoke routing, DNAT/SNAT, or AKS and SFTP traffic, and other Azure Firewall related development tasks. Not for A",
+    "description": "Expert knowledge for Azure Firewall development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Azure Firewall SKUs, DNAT/SNAT rules, DNS proxy, hub-spoke routing, or AKS protection, and other Azure Firewall related development tasks. Not for Az",
     "path": "skills/azure-firewall/SKILL.md"
   },
   {
@@ -441,17 +441,17 @@
   },
   {
     "name": "azure-fluid-relay",
-    "description": "Expert knowledge for Azure Fluid Relay development including troubleshooting, best practices, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using AzureClient, audience APIs, JWT auth tokens, container recovery, or Static Web Apps hosting, and other Azure Fluid Relay related development tasks. Not for Azure Web PubSub (use azure-web-pubsub), Azur",
+    "description": "Expert knowledge for Azure Fluid Relay development including troubleshooting, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using AzureClient, JWT token providers, audience-based auth, SWA-hosted Fluid apps, or CLI container deletion, and other Azure Fluid Relay related development tasks. Not for Azure Relay (use azure-relay), Azure Web PubSub (",
     "path": "skills/azure-fluid-relay/SKILL.md"
   },
   {
     "name": "azure-front-door",
-    "description": "Expert knowledge for Azure Front Door development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring domains/routing, TLS/WAF, caching rules, DevOps/Bicep deployments, or video/live streaming delivery, and other Azure Front Door related development tasks. Not for A",
+    "description": "Expert knowledge for Azure Front Door development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring domains/HTTPS, rules engine, Private Link origins, streaming workloads, or CLI/PowerShell automation, and other Azure Front Door related development tasks. Not for ",
     "path": "skills/azure-front-door/SKILL.md"
   },
   {
     "name": "azure-functions",
-    "description": "Expert knowledge for Azure Functions development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when wiring triggers/bindings, securing with managed identity/VNet, choosing plans, CI/CD deploying, or scaling limits, and other Azure Functions related development",
+    "description": "Expert knowledge for Azure Functions development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when wiring Functions to Cosmos/Kafka/SQL, using triggers/bindings, managed identity, containers, or CI/CD, and other Azure Functions related development tasks. Not ",
     "path": "skills/azure-functions/SKILL.md"
   },
   {
@@ -466,12 +466,12 @@
   },
   {
     "name": "azure-health-data-services",
-    "description": "Expert knowledge for Azure Health Data Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using FHIR/DICOM APIs, bulk import/export, de-identification, Synapse integration, or SMART on FHIR, and other Azure Health Data Services related dev",
+    "description": "Expert knowledge for Azure Health Data Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using FHIR/DICOM APIs, bulk import/export, de-identification, event workflows, or Synapse/Data Lake integrations, and other Azure Health Data Service",
     "path": "skills/azure-health-data-services/SKILL.md"
   },
   {
     "name": "azure-horizondb",
-    "description": "Expert knowledge for Azure Horizondb development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building HorizonDB vector/graph search, pgvector/AGE tuning, AI pipelines, HA failover, or secure auth, and other Azure Horizondb related development tasks. Not",
+    "description": "Expert knowledge for Azure Horizondb development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building vector/hybrid search, pgvector/AGE graphs, AI pipelines, HA clusters, or semantic search apps, and other Azure Horizondb related development tasks. Not",
     "path": "skills/azure-horizondb/SKILL.md"
   },
   {
@@ -531,12 +531,12 @@
   },
   {
     "name": "azure-key-vault",
-    "description": "Expert knowledge for Azure Key Vault development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Key Vault/Managed HSM with BYOK, private endpoints, Event Grid, soft delete, or automated rotation, and other Azure Key Vault related development tasks. Not for Azure Cloud Hsm (use azur",
+    "description": "Expert knowledge for Azure Key Vault development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using secrets/keys APIs, Managed HSM, private endpoints, Event Grid, or BYOK/secure key release, and other Azure Key Vault related development tasks. Not for Azure Dedicated HSM (use azure-ded",
     "path": "skills/azure-key-vault/SKILL.md"
   },
   {
     "name": "azure-kubernetes-service",
-    "description": "Expert knowledge for Azure Kubernetes Service (AKS) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring AKS with Entra/RBAC, Istio/ACR, GPUs, Fleet Manager, or AI/LLM tools like KAITO and Ray, and other Azure Kubernetes Service (AKS) rel",
+    "description": "Expert knowledge for Azure Kubernetes Service (AKS) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring AKS with Entra/RBAC, Fleet, GPUs, KEDA/Kueue autoscaling, or AI/LLM tools like KAITO/Ray, and other Azure Kubernetes Service (AKS) re",
     "path": "skills/azure-kubernetes-service/SKILL.md"
   },
   {
@@ -561,22 +561,22 @@
   },
   {
     "name": "azure-load-balancer",
-    "description": "Expert knowledge for Azure Load Balancer development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring backend pools/rules, SNAT/outbound, dual-stack IPv4/IPv6, health probes, or LB metrics/APIs, and other Azure Load Balancer related development t",
+    "description": "Expert knowledge for Azure Load Balancer development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring backend pools/NAT rules, health probes, SNAT outbound, dual-stack IPv4/IPv6, or DDoS protection, and other Azure Load Balancer related developme",
     "path": "skills/azure-load-balancer/SKILL.md"
   },
   {
     "name": "azure-local",
-    "description": "Expert knowledge for Azure Local development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when planning Azure Local clusters, SDN networking, rack-aware AKS, Arc VMs, or disconnected VM/GPU automation, and other Azure Local related development tasks. Not for ",
+    "description": "Expert knowledge for Azure Local development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when planning Azure Local SDN/rack-aware clusters, GPUs, disconnected updates, Arc VMs, or REST/PowerShell automation, and other Azure Local related development tasks. N",
     "path": "skills/azure-local/SKILL.md"
   },
   {
     "name": "azure-logic-apps",
-    "description": "Expert knowledge for Azure Logic Apps development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Logic Apps with SAP/B2B EDI, Azure/OpenAI, private endpoints, DevOps deployments, or DR designs, and other Azure Logic Apps related development tasks.",
+    "description": "Expert knowledge for Azure Logic Apps development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building B2B/EDI flows, Service Bus/SQL integrations, private endpoint-secured workflows, or BizTalk migrations, and other Azure Logic Apps related development",
     "path": "skills/azure-logic-apps/SKILL.md"
   },
   {
     "name": "azure-machine-learning",
-    "description": "Expert knowledge for Azure Machine Learning development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using AutoML, online endpoints, Prompt Flow, vector stores, or Model Catalog workloads, and other Azure Machine Learning related development tasks. Not f",
+    "description": "Expert knowledge for Azure Machine Learning development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when running AutoML jobs, online endpoints, Prompt Flow/RAG tools, vector stores, or CI/CD MLOps deployments, and other Azure Machine Learning related develop",
     "path": "skills/azure-machine-learning/SKILL.md"
   },
   {
@@ -586,17 +586,17 @@
   },
   {
     "name": "azure-managed-grafana",
-    "description": "Expert knowledge for Azure Managed Grafana development including troubleshooting, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when wiring Azure Monitor/AKS Prometheus, configuring auth/MCP, private endpoints, plugins, or SMTP alerts, and other Azure Managed Grafana related development tasks. Not for Azure Monitor (use azure-monitor), Azure Con",
+    "description": "Expert knowledge for Azure Managed Grafana development including troubleshooting, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when wiring AKS Prometheus, Data Explorer, AI agents, SMTP alerts, or Enterprise/v12 upgrades into Managed Grafana, and other Azure Managed Grafana related development tasks. Not for Azure Monitor (use azure-monitor), A",
     "path": "skills/azure-managed-grafana/SKILL.md"
   },
   {
     "name": "azure-managed-lustre",
-    "description": "Expert knowledge for Azure Managed Lustre development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when mounting AML via CSI, integrating with Blob/AzCopy, tuning HPC I/O, setting quotas, or securing CMK/NSGs, and other Azure Managed Lustre related development tasks. Not",
+    "description": "Expert knowledge for Azure Managed Lustre development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when deploying AML CSI on AKS, tuning Lustre perf, using Blob/AzCopy HSM, setting quotas, or planning failover, and other Azure Managed Lustre related developme",
     "path": "skills/azure-managed-lustre/SKILL.md"
   },
   {
     "name": "azure-managed-redis",
-    "description": "Expert knowledge for Azure Managed Redis development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when using Azure Managed Redis clusters, Entra ID auth, Private Link, geo-replication, or migration from legacy Redis, and other Azure Managed Redis related development tasks. No",
+    "description": "Expert knowledge for Azure Managed Redis development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when using Entra ID auth, clustering/sharding, Private Link networking, geo-replication, or tier selection, and other Azure Managed Redis related development tasks. Not for Azure",
     "path": "skills/azure-managed-redis/SKILL.md"
   },
   {
@@ -611,7 +611,7 @@
   },
   {
     "name": "azure-microsoft-discovery",
-    "description": "Expert knowledge for Azure Microsoft Discovery development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when sharing Discovery sessions, securing supercomputers, planning quotas, deploying Discovery Engine, or using REST/SDK APIs, and other Azure Microsoft Di",
+    "description": "Expert knowledge for Azure Microsoft Discovery development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Discovery workspaces, shared sessions, supercomputers, REST/SDK job runs, or observability logs, and other Azure Microsoft Discovery relat",
     "path": "skills/azure-microsoft-discovery/SKILL.md"
   },
   {
@@ -621,12 +621,12 @@
   },
   {
     "name": "azure-migrate",
-    "description": "Expert knowledge for Azure Migrate development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when planning Azure Catalyst appliance setup, Arc discovery, Private Link, CAST Highlight scans, or agentless VMware migrations, and other Azure Migrate related develo",
+    "description": "Expert knowledge for Azure Migrate development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Catalyst appliances, Arc discovery, Private Link, CAST Highlight scans, or agentless VMware migrations, and other Azure Migrate related development ta",
     "path": "skills/azure-migrate/SKILL.md"
   },
   {
     "name": "azure-monitor",
-    "description": "Expert knowledge for Azure Monitor development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring agents/DCRs, alerts/autoscale, Application Insights, Container Insights, or managed Prometheus, and other Azure Monitor related development tasks. Not",
+    "description": "Expert knowledge for Azure Monitor development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Log Analytics, Application Insights, Container/VM monitoring, alerts/autoscale, or Prometheus, and other Azure Monitor related development tasks. Not ",
     "path": "skills/azure-monitor/SKILL.md"
   },
   {
@@ -636,7 +636,7 @@
   },
   {
     "name": "azure-netapp-files",
-    "description": "Expert knowledge for Azure NetApp Files development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing ANF for SAP HANA/Oracle, AVS datastores, azacsnap backups, REST/PowerShell, or S3/Object API, and other Azure NetApp Files related development task",
+    "description": "Expert knowledge for Azure NetApp Files development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when deploying ANF for SAP HANA/Oracle, AVS datastores, AzAcSnap backups, REST/PowerShell APIs, or S3/Object REST, and other Azure NetApp Files related developmen",
     "path": "skills/azure-netapp-files/SKILL.md"
   },
   {
@@ -671,7 +671,7 @@
   },
   {
     "name": "azure-operator-nexus",
-    "description": "Expert knowledge for Azure Operator Nexus development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when managing Nexus clusters, network fabric (BGP/ACL/QoS), isolation domains, bare metal lifecycle, or upgrades, and other Azure Operator Nexus related development tasks. Not for Azure Operat",
+    "description": "Expert knowledge for Azure Operator Nexus development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when managing Nexus clusters, network fabric (BGP/ACL/QoS), near‑edge storage, bare metal lifecycle, or upgrades, and other Azure Operator Nexus related development tasks. Not for Azure Operat",
     "path": "skills/azure-operator-nexus/SKILL.md"
   },
   {
@@ -711,7 +711,7 @@
   },
   {
     "name": "azure-pipelines",
-    "description": "Expert knowledge for Azure Pipelines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring YAML pipelines, GitHub-hosted agents, service connections, Key Vault secrets, or web app/Kubernetes deployments, and other Azure Pipelines related d",
+    "description": "Expert knowledge for Azure Pipelines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring YAML pipelines, hosted agents, Key Vault secrets, Kubernetes/web app deploys, or GitHub migration, and other Azure Pipelines related development tas",
     "path": "skills/azure-pipelines/SKILL.md"
   },
   {
@@ -741,7 +741,7 @@
   },
   {
     "name": "azure-quantum",
-    "description": "Expert knowledge for Azure Quantum development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when using Azure Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti targets, or hybrid workflows, and other Azure Quantum related development tasks.",
+    "description": "Expert knowledge for Azure Quantum development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when using Azure Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti targets, or hybrid workflows, and other Azure Quantum related development tasks. Not for Az",
     "path": "skills/azure-quantum/SKILL.md"
   },
   {
@@ -771,7 +771,7 @@
   },
   {
     "name": "azure-reliability",
-    "description": "Expert knowledge for Azure Reliability development including best practices, decision making, architecture & design patterns, and limits & quotas. Use when choosing regions/AZs, region pairs, HA network/storage/DNS, ARM deployments, or Queue/Web PubSub limits, and other Azure Reliability related development tasks. Not for Azure Resiliency (use azure-resiliency), Azure Monitor (use azure-monitor), ",
+    "description": "Expert knowledge for Azure Reliability development including best practices, decision making, architecture & design patterns, and limits & quotas. Use when designing region-paired HA, zone-resilient networks/storage, Key Vault/HSM, ARM deployments, or Web PubSub apps, and other Azure Reliability related development tasks. Not for Azure Resiliency (use azure-resiliency), Azure Monitor (use azure-mo",
     "path": "skills/azure-reliability/SKILL.md"
   },
   {
@@ -791,7 +791,7 @@
   },
   {
     "name": "azure-resource-manager",
-    "description": "Expert knowledge for Azure Resource Manager development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when authoring Bicep/ARM templates, running what-if, using CLI/PowerShell, CI/CD deployments, or Key Vault secrets, and other Azure Resource Manager related d",
+    "description": "Expert knowledge for Azure Resource Manager development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when authoring Bicep/ARM templates, using CLI/PowerShell/REST, deploying via CI/CD, or securing with Key Vault/RBAC, and other Azure Resource Manager related ",
     "path": "skills/azure-resource-manager/SKILL.md"
   },
   {
@@ -806,12 +806,12 @@
   },
   {
     "name": "azure-security",
-    "description": "Expert knowledge for Azure Security development including best practices, decision making, security, configuration, integrations & coding patterns, and deployment. Use when securing AKS/VM/SQL workloads, configuring antimalware/TLS/firewalls, or signing SBOM/container images, and other Azure Security related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure ",
+    "description": "Expert knowledge for Azure Security development including best practices, decision making, security, configuration, integrations & coding patterns, and deployment. Use when securing Azure workloads with antimalware, container SBOM/signing, TLS/certs, logging/auditing, or Key Vault/HSM, and other Azure Security related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-clou",
     "path": "skills/azure-security/SKILL.md"
   },
   {
     "name": "azure-sentinel",
-    "description": "Expert knowledge for Azure Sentinel development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring data connectors, KQL analytics, playbooks/Logic Apps, UEBA/TI solutions, or Sentinel data lake, and other Azure Sentinel related development tasks. N",
+    "description": "Expert knowledge for Azure Sentinel development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Sentinel data connectors, ASIM/KQL analytics, playbooks/Logic Apps, UEBA/SAP, or data lake setups, and other Azure Sentinel related development tasks",
     "path": "skills/azure-sentinel/SKILL.md"
   },
   {
@@ -826,7 +826,7 @@
   },
   {
     "name": "azure-service-fabric",
-    "description": "Expert knowledge for Azure Service Fabric development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing clusters, Reliable Services/Actors, reverse proxy/API gateway, backups, or CI/CD deployments, and other Azure Service Fabric related development ",
+    "description": "Expert knowledge for Azure Service Fabric development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing Service Fabric clusters, Reliable Services/Actors, containers, reverse proxy/API gateway, or CI/CD deployments, and other Azure Service Fabric re",
     "path": "skills/azure-service-fabric/SKILL.md"
   },
   {
@@ -836,22 +836,22 @@
   },
   {
     "name": "azure-signalr-service",
-    "description": "Expert knowledge for Azure SignalR Service development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring SignalR modes, auth/network access, scaling multi-region hubs, autoscale, or REST/Event Grid APIs, and other Azure SignalR Service related dev",
+    "description": "Expert knowledge for Azure SignalR Service development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building ASP.NET Core SignalR apps with Azure SignalR modes, upstream endpoints, Event Grid, or management REST APIs, and other Azure SignalR Service rela",
     "path": "skills/azure-signalr-service/SKILL.md"
   },
   {
     "name": "azure-site-recovery",
-    "description": "Expert knowledge for Azure Site Recovery development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when protecting VMware/Hyper‑V/AVS workloads, SAP/SQL apps, encrypted VMs, or automating ASR via PowerShell/Terraform, and other Azure Site Recovery related deve",
+    "description": "Expert knowledge for Azure Site Recovery development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when planning ASR for VMware/Hyper‑V, Azure VM DR, SAP/SQL apps, ADE/CMK encryption, or Terraform/PowerShell automation, and other Azure Site Recovery related de",
     "path": "skills/azure-site-recovery/SKILL.md"
   },
   {
     "name": "azure-sovereign-us",
-    "description": "Expert knowledge for Azure US Government development including decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when choosing Azure Gov vs global, meeting FedRAMP/DoD IL5, using SACA patterns, Gov Marketplace, or sovereign APIs, and other Azure US Government related development tasks. Not for Azure Local (use azure-local)",
+    "description": "Expert knowledge for Azure US Government development including decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when deploying IL5 workloads, using Gov Marketplace/CSP, SACA patterns, DISA CAP baselines, or sovereign Storage APIs, and other Azure US Government related development tasks. Not for Azure Networking (use azure",
     "path": "skills/azure-sovereign-us/SKILL.md"
   },
   {
     "name": "azure-speech",
-    "description": "Expert knowledge for Azure Speech in Foundry Tools development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using STT/TTS containers, SSML and pronunciation, avatars/personal voice, Voice Live, or batch speech APIs, and other Azure Speech in Foundry Tools related development tasks. Not",
+    "description": "Expert knowledge for Azure Speech in Foundry Tools development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Speech STT/TTS, Voice Live avatars/interpreter, SSML/containers, telephony/SIP, or custom voice models, and other Azure Speech in Foundry Tools related development tasks. N",
     "path": "skills/azure-speech/SKILL.md"
   },
   {
@@ -861,17 +861,17 @@
   },
   {
     "name": "azure-sql-database",
-    "description": "Expert knowledge for Azure SQL Database development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless pricing, or CI/CD deployments, and other Azure SQL Database related developmen",
+    "description": "Expert knowledge for Azure SQL Database development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless tiers, or CI/CD/Terraform deployments, and other Azure SQL Database related developm",
     "path": "skills/azure-sql-database/SKILL.md"
   },
   {
     "name": "azure-sql-managed-instance",
-    "description": "Expert knowledge for Azure SQL Managed Instance development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring MI networking/VNET, failover groups/geo-replication, Kerberos auth, backups, or Managed Instance link, and other Azure SQL Managed Instance related development tasks. No",
+    "description": "Expert knowledge for Azure SQL Managed Instance development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring MI networking/endpoints, failover groups, geo-replication, backups/restore, or Managed Instance link, and other Azure SQL Managed Instance related development tasks. Not",
     "path": "skills/azure-sql-managed-instance/SKILL.md"
   },
   {
     "name": "azure-sql-virtual-machines",
-    "description": "Expert knowledge for SQL Server on Azure Virtual Machines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring SQL Server VMs, Always On AG/FCI, SQL IaaS Agent, Key Vault/MI auth, or Blob backup setups, and other SQL Server on Azure Virtu",
+    "description": "Expert knowledge for SQL Server on Azure Virtual Machines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring SQL Server VMs with AG/FCI, SQL IaaS Agent, Ultra Disk, Key Vault/EKM, or Entra auth, and other SQL Server on Azure Virtual Mac",
     "path": "skills/azure-sql-virtual-machines/SKILL.md"
   },
   {
@@ -916,12 +916,12 @@
   },
   {
     "name": "azure-translator",
-    "description": "Expert knowledge for Azure Translator development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Translator REST APIs, document/batch translation, Custom Translator models, glossaries, or Docker containers, and other Azure Translator related development tasks. Not for Azure AI Lang",
+    "description": "Expert knowledge for Azure Translator development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Translator text/document APIs, Custom Translator models, glossaries, Docker containers, or Entra ID auth, and other Azure Translator related development tasks. Not for Azure AI Language",
     "path": "skills/azure-translator/SKILL.md"
   },
   {
     "name": "azure-update-manager",
-    "description": "Expert knowledge for Azure Update Manager development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring VM/Arc patch schedules, Automanage profiles, ESU, RBAC access, or SDK/REST integrations, and other Azure Update Manager related development tasks. Not for Azure Automation (us",
+    "description": "Expert knowledge for Azure Update Manager development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing VM/Arc patching, Automanage profiles, ESU, SDK/REST automation, or RBAC-secured access, and other Azure Update Manager related development tasks. Not for Azure Automation (use az",
     "path": "skills/azure-update-manager/SKILL.md"
   },
   {
@@ -931,12 +931,12 @@
   },
   {
     "name": "azure-virtual-desktop",
-    "description": "Expert knowledge for Azure Virtual Desktop development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing host pools, FSLogix profiles, App Attach apps, Teams/Direct Stream, or WebRTC/MMR clients, and other Azure Virtual Desktop related development ta",
+    "description": "Expert knowledge for Azure Virtual Desktop development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring AVD host pools, autoscale, FSLogix profiles, Teams optimization, or Direct Stream/Multipath, and other Azure Virtual Desktop related developme",
     "path": "skills/azure-virtual-desktop/SKILL.md"
   },
   {
     "name": "azure-virtual-machines",
-    "description": "Expert knowledge for Azure Virtual Machines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when choosing VM sizes, disks/NVMe, Trusted Launch, GPU/HPC or Oracle workloads, or AKS node VMs, and other Azure Virtual Machines related development tasks. ",
+    "description": "Expert knowledge for Azure Virtual Machines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when choosing VM SKUs, configuring disks/GPU/HPC, securing with Trusted Launch/Key Vault, or automating via CLI/REST, and other Azure Virtual Machines related",
     "path": "skills/azure-virtual-machines/SKILL.md"
   },
   {
@@ -946,7 +946,7 @@
   },
   {
     "name": "azure-virtual-network",
-    "description": "Expert knowledge for Azure Virtual Network development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when configuring VNet peering/DNS, public IP/SNAT, NSGs/service endpoints, IPv6/overlap, or VM throughput limits, and other Azure Virtual Network related development tasks. Not for Azure Virtual Network Manag",
+    "description": "Expert knowledge for Azure Virtual Network development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when configuring VNet peering/DNS, AKS/VPN/Firewall integration, NSGs, service endpoints, or public IP upgrades, and other Azure Virtual Network related development tasks. Not for Azure Networking (use azure-",
     "path": "skills/azure-virtual-network/SKILL.md"
   },
   {
@@ -956,12 +956,12 @@
   },
   {
     "name": "azure-vm-scalesets",
-    "description": "Expert knowledge for Azure Virtual Machine Scale Sets development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring autoscale, instance mix/standby pools, zone-aware placement, disk encryption, or VMSS APIs, and other Azure Virtual Machine Scale S",
+    "description": "Expert knowledge for Azure Virtual Machine Scale Sets development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring autoscale, zone-aware placement, standby pools, Spot mix, or VMSS upgrades via CLI/PowerShell/API, and other Azure Virtual Machine ",
     "path": "skills/azure-vm-scalesets/SKILL.md"
   },
   {
     "name": "azure-vmware-solution",
-    "description": "Expert knowledge for Azure VMware Solution development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing AVS networking/HCX, vSAN storage, Horizon/Citrix VDI, JetStream DR, or SQL migrations, and other Azure VMware Solution related development tasks",
+    "description": "Expert knowledge for Azure VMware Solution development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing AVS private clouds, NSX/HCX networking, vSAN storage, Horizon/VDI, or JetStream DR workloads, and other Azure VMware Solution related developmen",
     "path": "skills/azure-vmware-solution/SKILL.md"
   },
   {
@@ -976,17 +976,17 @@
   },
   {
     "name": "azure-web-pubsub",
-    "description": "Expert knowledge for Azure Web PubSub development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building WebSocket/MQTT apps, using Chat SDK/REST, integrating Socket.IO, or scaling multi-region PubSub, and other Azure Web PubSub related development tasks.",
+    "description": "Expert knowledge for Azure Web PubSub development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building WebSocket/MQTT chat, using Chat SDK/REST APIs, Socket.IO, geo-replication, or Premium autoscale, and other Azure Web PubSub related development tasks.",
     "path": "skills/azure-web-pubsub/SKILL.md"
   },
   {
     "name": "azure-well-architected",
-    "description": "Expert guidance for designing, assessing, and optimizing Azure workloads using Azure Well Architected. Covers design review checklists, recommendations, design principles, tradeoffs, service guides, workload patterns, and assessment questions. Use when designing AI/HPC or mission-critical workloads, AVD/AVS setups, DR/CI/CD pipelines, or Azure compute/data services, and other Azure Well Architecte",
+    "description": "Expert guidance for designing, assessing, and optimizing Azure workloads using Azure Well Architected. Covers design review checklists, recommendations, design principles, tradeoffs, service guides, workload patterns, and assessment questions. Use when architecting AI/HPC or mission-critical SaaS, assessing WAF pillars, or optimizing Azure compute/data services, and other Azure Well Architected re",
     "path": "skills/azure-well-architected/SKILL.md"
   },
   {
     "name": "microsoft-foundry-classic",
-    "description": "Expert knowledge for Microsoft Foundry Classic (aka Azure AI Foundry classic) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry hubs/agents, using model router, Azure OpenAI APIs, RAG/search integrations, or RBAC/Private Link, and",
+    "description": "Expert knowledge for Microsoft Foundry Classic (aka Azure AI Foundry classic) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry agents, Azure OpenAI deployments, RAG/tool integrations, secure hubs, or CI/CD pipelines, and other Mi",
     "path": "skills/microsoft-foundry-classic/SKILL.md"
   },
   {
@@ -1001,7 +1001,7 @@
   },
   {
     "name": "microsoft-foundry",
-    "description": "Expert knowledge for Microsoft Foundry (aka Azure AI Foundry) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry agents with Entra auth, VNet hosting, Azure OpenAI, REST APIs, or voice/telephony, and other Microsoft Foundry related",
+    "description": "Expert knowledge for Microsoft Foundry (aka Azure AI Foundry) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry agents with Entra auth, VNet/AKS hosting, Responses API, MCP tools, or telephony/voice, and other Microsoft Foundry re",
     "path": "skills/microsoft-foundry/SKILL.md"
   }
 ]

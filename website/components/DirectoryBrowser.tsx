@@ -6,23 +6,30 @@ import { searchDirectories } from "@/lib/browse";
 import { DIRECTORY_INFO } from "@/lib/directory-config";
 import { plural } from "@/lib/format";
 import { TIER_ORDER } from "@/lib/tiers";
-import type { Category, DirectoryKind, DirectoryLite } from "@/lib/types";
+import type { Category, DirectoryKind, DirectoryLite, SkillRepository, TrendingRepo } from "@/lib/types";
 import { btnQuiet, hueStyle, tagToggle, topCategoryTags } from "@/lib/ui";
+import { BestDirectory } from "./BestDirectory";
 import { BrowseByCategory } from "./BrowseByCategory";
 import { DirectoryCard } from "./DirectoryCard";
 import { FeaturedDirectory } from "./FeaturedDirectory";
 import { FilterIcon, SearchIcon } from "./Icons";
 
-type Props = { kind: DirectoryKind; items: DirectoryLite[]; categories: Category[] };
+type Props = {
+  kind: DirectoryKind;
+  items: DirectoryLite[];
+  categories: Category[];
+  repositories: SkillRepository[];
+  discovery: TrendingRepo[];
+};
 type Sort = "best" | "stars" | "newest" | "name";
 
 const PAGE = 12;
 const SORT_LABEL: Record<Sort, string> = { best: "Best fit", stars: "Most starred", newest: "Newest", name: "Name" };
 
-export function DirectoryBrowser({ kind, items, categories }: Props) {
+export function DirectoryBrowser({ kind, items, categories, repositories, discovery }: Props) {
   const info = DIRECTORY_INFO[kind];
   const params = useSearchParams();
-  const sorts: Sort[] = kind === "agents" || kind === "learning" ? ["best", "newest", "name"] : ["best", "stars", "newest", "name"];
+  const sorts: Sort[] = kind === "learning" ? ["best", "newest", "name"] : ["best", "stars", "newest", "name"];
   const readSort = () => (sorts.includes(params.get("sort") as Sort) ? (params.get("sort") as Sort) : "best");
 
   const [query, setQuery] = useState(params.get("q") ?? "");
@@ -52,6 +59,9 @@ export function DirectoryBrowser({ kind, items, categories }: Props) {
     if (category) next.set("category", category);
     if (tag) next.set("tag", tag);
     if (sort !== "best") next.set("sort", sort);
+    // The Best tab lives in the address as best=github; keep it while filters change.
+    const best = new URLSearchParams(window.location.search).get("best");
+    if (best) next.set("best", best);
     const text = next.toString();
     written.current = text;
     window.history.replaceState(null, "", `${window.location.pathname}${text ? `?${text}` : ""}`);
@@ -249,6 +259,8 @@ export function DirectoryBrowser({ kind, items, categories }: Props) {
         </section>
 
         <FeaturedDirectory plural={info.plural} items={featured} hues={hues} names={names} />
+
+        <BestDirectory kind={kind} repositories={repositories} discovery={discovery} />
 
         <BrowseByCategory
           categories={categories}

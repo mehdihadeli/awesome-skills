@@ -49,6 +49,9 @@ export const btnQuiet = `${button} border-line-strong/40 bg-surface text-ink hov
 export const chip =
   "inline-flex min-h-9 items-center gap-2 rounded-full border border-line bg-surface px-3.5 text-sm font-medium text-ink transition-colors hover:border-accent-fg hover:text-accent-fg";
 
+// Pill toggles for filters and sort options. Pressed state uses the soft accent, like the skills View group.
+export const selectable = `${chip} aria-pressed:border-accent-fg aria-pressed:bg-accent-soft aria-pressed:text-accent-soft-fg`;
+
 // Each tag has its own hue: pass hueStyle(tagHue) alongside these classes.
 export const tagChip = "cat-tile rounded-md px-2 py-0.5 text-xs font-medium";
 export const tagLink =

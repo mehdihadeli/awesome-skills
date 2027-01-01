@@ -1,9 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CopyButton } from "@/components/CopyButton";
 import { DirectoryCard } from "@/components/DirectoryCard";
-import { ForkIcon, GitHubIcon, StarIcon, TagGlyph } from "@/components/Icons";
-import { HighlightedCode } from "@/components/HighlightedCode";
+import { ForkIcon, GitHubIcon, OwnerIcon, StarIcon, TagGlyph } from "@/components/Icons";
 import { HighlightedInstallPanel } from "@/components/HighlightedInstallPanel";
 import type { InstallMethod } from "@/components/InstallPanel";
 import { Markdown } from "@/components/Markdown";
@@ -14,6 +12,7 @@ import { AUTH_LABEL, DEPLOYMENT_LABEL, DIRECTORY_INFO, TRANSPORT_LABEL, TRUST_LA
 import { getDirectoryCategories, getDirectoryItem, getRelatedItems, toDirectoryLite } from "@/lib/directories";
 import { ago, compact, full, longDate } from "@/lib/format";
 import { clientMethods } from "@/lib/mcp-clients";
+import { githubProfileUrl, ownerOf } from "@/lib/owner-links.mjs";
 import { TIER_INFO } from "@/lib/tiers";
 import type { DirectoryKind } from "@/lib/types";
 import { btnPrimary, btnQuiet, hueMap, hueStyle, nameMap, tagLink } from "@/lib/ui";
@@ -30,6 +29,8 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
   const names = nameMap(categories);
   const hues = hueMap(categories);
   const related = getRelatedItems(item).map(toDirectoryLite);
+  const owner = ownerOf(item.repo);
+  const ownerHref = owner ? githubProfileUrl(owner) : undefined;
 
   const methods: InstallMethod[] = [
     ...(item.server ? clientMethods(item.server) : []),
@@ -43,7 +44,7 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
   if (kind === "tools" && item.pricing) stats.push({ label: "Pricing", value: item.pricing });
 
   const facts: Fact[] = [
-    { term: kind === "agents" ? "Author" : kind === "learning" ? "Provider" : "Vendor", value: item.byline },
+    { term: kind === "learning" ? "Provider" : "Vendor", value: item.byline, href: ownerHref },
     { term: "Category", value: category?.name ?? item.category, href: `${info.href}?category=${item.category}` },
     ...(kind === "mcp" && item.trust ? [{ term: "Publisher", value: TRUST_LABEL[item.trust] }] : []),
     ...(kind === "mcp" && item.auth ? [{ term: "Sign-in", value: AUTH_LABEL[item.auth] }] : []),
@@ -94,20 +95,6 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
                   </div>
                 ))}
               </dl>
-            </section>
-          )}
-          {kind === "agents" && item.questions.length > 0 && (
-            <section aria-labelledby="starters">
-              <h2 id="starters" className="mb-3 text-sm font-bold">
-                Starter questions
-              </h2>
-              <ul className="grid gap-2">
-                {item.questions.map((question) => (
-                  <li key={question} className="rounded-xl border border-line bg-surface px-4 py-3 text-sm">
-                    {question}
-                  </li>
-                ))}
-              </ul>
             </section>
           )}
           <section aria-labelledby="facts" className="rounded-2xl border border-line bg-surface p-5">
@@ -166,7 +153,19 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
                 // eslint-disable-next-line @next/next/no-img-element
                 <img className="size-7 rounded-full outline -outline-offset-1 outline-black/10 dark:outline-white/10" src={item.avatar} alt="" width={28} height={28} />
               ) : null}
-              <span className="font-semibold">{item.byline}</span>
+              {kind === "learning" && item.repo ? <OwnerIcon ownerType={item.ownerType} className="size-4 shrink-0 text-muted" /> : null}
+              {ownerHref ? (
+                <a
+                  href={ownerHref}
+                  rel="noreferrer"
+                  title={`${owner} on GitHub`}
+                  className="rounded-sm font-semibold transition hover:text-accent-fg focus-visible:ring-2 focus-visible:ring-accent-fg/40 focus-visible:outline-none"
+                >
+                  {item.byline}
+                </a>
+              ) : (
+                <span className="font-semibold">{item.byline}</span>
+              )}
               <SourceBadge status={item.sourceStatus} iconOnly />
               <Link
                 href="/curation/#tiers"
@@ -203,7 +202,7 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
                   View on GitHub
                 </a>
               )}
-              {item.docs && (
+              {item.docs && item.docs !== item.url && (
                 <a className={item.url ? btnQuiet : btnPrimary} href={item.docs}>
                   {kind === "learning" ? "Start learning" : "Documentation"}
                 </a>
@@ -213,7 +212,6 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
                   Homepage
                 </a>
               )}
-              {kind === "agents" && <CopyButton text={item.body} />}
             </div>
             {kind !== "mcp" && item.tags.length > 0 && (
               <ul className="mt-6 flex flex-wrap gap-2" aria-label="Tags">
@@ -229,17 +227,11 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
             )}
           </div>
 
-          {kind !== "agents" && methods.length > 0 && (
+          {methods.length > 0 && (
             <section aria-labelledby="configuration" className="mt-8 max-w-4xl scroll-mt-24">
               <h2 id="configuration" className="mb-3 text-xl font-semibold">Quick install</h2>
               <HighlightedInstallPanel key={item.slug} methods={methods} requires={item.setup?.requires} docs={item.setup?.docs} />
             </section>
-          )}
-          {kind === "agents" && item.opening && (
-            <div className="mt-10 max-w-3xl rounded-2xl border border-line bg-surface p-5">
-              <p className="mb-2 text-xs font-bold uppercase tracking-wide text-muted">Opening message</p>
-              <p>{item.opening}</p>
-            </div>
           )}
         </div>
       </div>
@@ -252,9 +244,8 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
             <nav aria-label="On this page">
               <ul className="flex flex-wrap gap-2">
                 {[
-                  ...(methods.length > 0 && kind !== "agents" ? [{ id: "configuration", label: "Quick install" }] : []),
+                  ...(methods.length > 0 ? [{ id: "configuration", label: "Quick install" }] : []),
                   { id: "about", label: "About" },
-                  ...(kind === "agents" ? [{ id: "instructions", label: "Instructions" }] : []),
                 ].map(({ id, label }) => (
                   <li key={id}>
                     <a href={`#${id}`} className="inline-flex min-h-9 items-center rounded-full border border-line px-3.5 text-sm font-medium text-muted transition-colors hover:border-line-strong hover:bg-subtle hover:text-ink">{label}</a>
@@ -263,13 +254,6 @@ export function DirectoryDetail({ kind, slug }: { kind: DirectoryKind; slug: str
               </ul>
             </nav>
             {overview}
-            {kind === "agents" && (
-              <section id="instructions" aria-labelledby="instructions-title" className="scroll-mt-24">
-                <h2 id="instructions-title" className="display title-section mb-4"><em className="title-accent">Instructions</em></h2>
-                <p className="mb-4 text-muted">Paste this into a custom agent, a system prompt or your project's instructions file.</p>
-                <HighlightedCode source={item.body} language="markdown" label={item.name} />
-              </section>
-            )}
           </div>
         )}
       </div>

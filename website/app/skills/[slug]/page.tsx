@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CategoryIcon } from "@/components/CategoryIcon";
 import { ForkIcon, GitHubIcon, StarIcon } from "@/components/Icons";
 import { HighlightedInstallPanel } from "@/components/HighlightedInstallPanel";
 import type { InstallMethod } from "@/components/InstallPanel";
@@ -10,7 +11,7 @@ import { Rating } from "@/components/Rating";
 import { SkillBundle } from "@/components/SkillBundle";
 import { SkillCard } from "@/components/SkillCard";
 import { SourceBadge } from "@/components/SourceBadge";
-import { getCategories, getRelated, getSkill, getSkillDocs, getSkills, toLite } from "@/lib/catalog";
+import { getCategories, getCollectionFor, getRelated, getSkill, getSkillDocs, getSkills, toLite } from "@/lib/catalog";
 import { ago, compact, full, longDate } from "@/lib/format";
 import { TIER_INFO } from "@/lib/tiers";
 import { skillSource } from "@/lib/sources";
@@ -40,6 +41,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
   const hues = hueMap(categories);
   const related = getRelated(skill).map(toLite);
   const all = getSkills().map(toLite);
+  const collection = getCollectionFor(skill);
 
   const setup = skill.setup?.methods ?? [];
   const methods: InstallMethod[] = [
@@ -69,6 +71,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
 
   const facts: { term: string; value: string; href?: string }[] = [
     { term: "Category", value: category?.name ?? skill.category, href: `/categories/${skill.category}/` },
+    ...(collection ? [{ term: "Collection", value: collection.name, href: `/skills/${collection.slug}/` }] : []),
     { term: "License", value: skill.license ?? "Not set" },
     { term: "Last push", value: skill.pushedAt ? longDate(skill.pushedAt) : "Unknown" },
     ...(skill.contributors !== null ? [{ term: "Contributors", value: full(skill.contributors) }] : []),
@@ -167,6 +170,26 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
                 ))}
               </ul>
             )}
+            {collection && (
+              <Link
+                href={`/skills/${collection.slug}/`}
+                style={hueStyle(45)}
+                className="group mt-6 flex max-w-2xl items-center gap-3 rounded-2xl border border-accent-fg/40 bg-accent-soft p-4 shadow-lift transition duration-200 hover:border-accent-fg hover:brightness-95"
+              >
+                <span className="cat-tile grid size-10 shrink-0 place-items-center rounded-xl">
+                  <CategoryIcon id="collections" className="size-5" />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-xs font-bold uppercase tracking-wide text-muted">Part of the collection</span>
+                  <span className="mt-0.5 block leading-tight font-bold group-hover:text-accent-fg">{collection.name}</span>
+                  <span className="mt-1 line-clamp-2 text-sm text-muted">{collection.summary}</span>
+                </span>
+                <span className="ms-auto inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent-fg">
+                  View collection
+                  <span aria-hidden="true">→</span>
+                </span>
+              </Link>
+            )}
           </div>
 
           <section aria-labelledby="quick-install" className="mt-8 max-w-4xl scroll-mt-24">
@@ -209,7 +232,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
               <dl className="mt-4 divide-y divide-line">
                 {facts.map(({ term, value, href }) => (
                   <div className="flex items-baseline justify-between gap-4 py-2.5 text-sm" key={term}>
-                    <dt className="shrink-0 text-muted">{term}</dt>
+                    <dt className={`shrink-0 ${term === "Collection" ? "font-semibold text-accent-fg" : "text-muted"}`}>{term}</dt>
                     <dd className="nums min-w-0 break-all text-end font-medium">{href ? <Link href={href} className="underline-offset-4 hover:text-accent-fg hover:underline">{value}</Link> : value}</dd>
                   </div>
                 ))}

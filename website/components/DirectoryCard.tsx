@@ -1,15 +1,17 @@
 import Link from "next/link";
 import { DIRECTORY_INFO } from "@/lib/directory-config";
 import { compact } from "@/lib/format";
+import { githubProfileUrl, ownerOf } from "@/lib/owner-links.mjs";
 import type { DirectoryLite } from "@/lib/types";
 import { hueStyle, tagChip } from "@/lib/ui";
-import { StarIcon, TagGlyph } from "./Icons";
+import { OwnerIcon, StarIcon, TagGlyph } from "./Icons";
 import { Rating } from "./Rating";
 import { SourceBadge } from "./SourceBadge";
 
 type Props = { item: DirectoryLite; hue: number; categoryName: string; badge?: string };
 
 export function DirectoryCard({ item, hue, categoryName, badge }: Props) {
+  const owner = ownerOf(item.repo);
   return (
     <article
       style={hueStyle(hue)}
@@ -32,7 +34,21 @@ export function DirectoryCard({ item, hue, categoryName, badge }: Props) {
           />
         ) : null}
         <div className="flex min-w-0 flex-1 items-center gap-1.5">
-          <p className="truncate text-sm text-muted">{item.byline}</p>
+          {item.kind === "learning" && item.repo ? <OwnerIcon ownerType={item.ownerType} className="size-3.5 shrink-0 text-muted" /> : null}
+          <p className="truncate text-sm text-muted">
+            {owner ? (
+              <a
+                href={githubProfileUrl(owner)}
+                rel="noreferrer"
+                title={`${owner} on GitHub`}
+                className="relative z-10 block truncate rounded-sm transition hover:text-accent-fg focus-visible:ring-2 focus-visible:ring-accent-fg/40 focus-visible:outline-none"
+              >
+                {item.byline}
+              </a>
+            ) : (
+              item.byline
+            )}
+          </p>
           <SourceBadge status={item.sourceStatus} iconOnly />
         </div>
         <Rating tier={item.tier} className="size-3.5" />

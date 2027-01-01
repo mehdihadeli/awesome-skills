@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup v4: Best skills section after Featured skills</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  .page { max-width: 1120px; margin: 0 auto; padding: 32px 24px 64px; }
+  .note { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
+  h1 { font-size: 30px; font-weight: 700; margin: 8px 0 4px; }
+  h1 em { color: var(--accent); font-style: italic; font-weight: 500; }
+  .lede { color: var(--muted); margin: 0 0 20px; max-width: 700px; }
+  .frame { border: 1px dashed var(--line-strong); border-radius: 12px; padding: 24px; margin: 24px 0 40px; background: var(--surface); }
+  .frame-label { font-family: var(--font-mono); font-size: 12px; color: var(--accent-soft-fg); background: var(--accent-soft); display: inline-block; padding: 2px 8px; border-radius: 999px; margin-bottom: 16px; }
+
+  /* Page outline (frame 0) */
+  .outline { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .outline li { display: flex; align-items: center; justify-content: space-between; gap: 12px; border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; font-size: 14px; background: var(--surface); }
+  .outline li.new { border: 2px solid var(--accent); background: var(--accent-soft); }
+  .outline .tag { font-size: 12px; color: var(--muted); }
+  .outline .tag.new { color: var(--accent-soft-fg); font-weight: 600; }
+
+  /* Section head */
+  .section-title { font-size: 26px; font-weight: 700; margin: 0 0 6px; }
+  .section-title em { color: var(--accent); font-style: italic; font-weight: 500; }
+  .section-sub { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+
+  /* Tabs */
+  .tabs { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--subtle); }
+  .tab { border: 0; background: transparent; padding: 8px 16px; border-radius: 999px; cursor: pointer; font-size: 14px; color: var(--muted); }
+  .tab[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-lift); }
+
+  /* Toolbar */
+  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 18px 0 8px; flex-wrap: wrap; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 12px; font-size: 13px; color: var(--muted); cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-soft-fg); border-color: transparent; }
+  .chip .count { font-variant-numeric: tabular-nums; margin-left: 4px; opacity: 0.8; }
+  .sort { border: 1px solid var(--line-strong); border-radius: 10px; padding: 6px 10px; font-size: 13px; background: var(--surface); color: var(--ink); }
+  .hint { font-size: 13px; color: var(--muted); margin: 0 0 12px; max-width: 760px; }
+  .status { font-size: 14px; color: var(--muted); margin: 8px 0; }
+  .stale { font-size: 13px; color: var(--accent-soft-fg); background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; display: inline-block; margin-bottom: 8px; }
+
+  /* Tables (same columns as /repositories/ and the trending skills view) */
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td.rank { color: var(--muted); width: 40px; font-variant-numeric: tabular-nums; }
+  .name { font-weight: 600; color: var(--ink); }
+  .owner { color: var(--muted); font-weight: 400; }
+  .desc { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--subtle); color: var(--muted); border: 1px solid var(--line); }
+  .badge.match { background: var(--accent-soft); color: var(--accent-soft-fg); border-color: transparent; }
+  .growth { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink); }
+  .growth.none { color: var(--muted); font-weight: 400; }
+  .more { display: flex; justify-content: center; margin: 20px 0 4px; }
+  .more button { border: 1px solid var(--line-strong); background: var(--surface); border-radius: 999px; padding: 10px 20px; font-size: 14px; cursor: pointer; color: var(--ink); }
+
+  /* Empty state */
+  .empty { border: 1px dashed var(--line-strong); border-radius: 12px; padding: 32px; text-align: center; color: var(--muted); }
+  .empty strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 6px; }
+  .empty a { color: var(--accent-fg); text-decoration: underline; }
+
+  /* Boundary list */
+  .boundary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px; }
+  .boundary div { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13px; color: var(--muted); }
+  .boundary strong { display: block; color: var(--ink); font-size: 14px; margin-bottom: 4px; }
+
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main class="page">
+  <p class="note">Mockup v4, fixture data only. No website code changes. Served on localhost for review.</p>
+  <h1>Best <em>skills</em> section after Featured</h1>
+  <p class="lede">Frame 0 shows where the section sits on /skills/. Frame 1 is the Best skills tab, modelled on /repositories/. Frame 2 is the GitHub discovery tab, with the stars and growth layout of the /trending/ skills view. Frame 3 is the GitHub discovery empty state. Both tabs page 20 rows at a time; the mockup shows a few fixture rows.</p>
+
+  <!-- Frame 0: placement on /skills/ -->
+  <section class="frame" aria-label="Frame 0: section order on the skills page">
+    <span class="frame-label">/skills/ section order</span>
+    <ol class="outline">
+      <li><span>Filters and sort (existing)</span><span class="tag">Browser</span></li>
+      <li><span>All skills (existing, unchanged, 12 per page)</span><span class="tag">Browser</span></li>
+      <li><span>Featured skills (existing, unchanged)</span><span class="tag">FeaturedSkills</span></li>
+      <li class="new"><span><strong>Best skills (new section)</strong>: tabs Best skills and GitHub discovery</span><span class="tag new">new</span></li>
+      <li><span>Browse by job (existing)</span><span class="tag">BrowseByJob</span></li>
+      <li><span>Browse by category (existing)</span><span class="tag">BrowseByCategory</span></li>
+    </ol>
+  </section>
+
+  <!-- Frame 1 and 2 share one section with tab switching -->
+  <section class="frame" aria-labelledby="best-title" data-best-section>
+    <span class="frame-label">/skills/ new section with two tabs</span>
+    <h2 id="best-title" class="section-title">Best <em>skills</em></h2>
+    <p class="section-sub">Ranked from our catalogue and from GitHub, separate from All skills.</p>
+
+    <div class="tabs" role="tablist" aria-label="Best skills views">
+      <button class="tab" role="tab" id="tab-repos" aria-controls="panel-repos" aria-selected="true" data-tab="repos">Best skills</button>
+      <button class="tab" role="tab" id="tab-github" aria-controls="panel-github" aria-selected="false" tabindex="-1" data-tab="github">GitHub discovery</button>
+    </div>
+
+    <!-- Frame 1: Best skills tab (modelled on /repositories/) -->
+    <div id="panel-repos" role="tabpanel" aria-labelledby="tab-repos" data-panel="repos">
+      <span class="frame-label" style="margin-top:12px">Frame 1: Best skills tab (/repositories/ style)</span>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Category">
+          <button class="chip" aria-pressed="true">All <span class="count">42</span></button>
+          <button class="chip" aria-pressed="false">Coding <span class="count">14</span></button>
+          <button class="chip" aria-pressed="false">Documents <span class="count">9</span></button>
+          <button class="chip" aria-pressed="false">Design <span class="count">6</span></button>
+          <button class="chip" aria-pressed="false">Research <span class="count">5</span></button>
+        </div>
+        <label class="status" style="display:flex;align-items:center;gap:8px;margin:0">
+          Sort
+          <select class="sort" aria-label="Sort repositories">
+            <option>Weighted rank</option>
+            <option>GitHub stars</option>
+          </select>
+        </label>
+      </div>
+      <p class="hint">Weighted rank: stars damped, then skill depth, freshness, editorial tier and official source. GitHub stars: raw star count, highest first.</p>
+      <p class="status" role="status">5 of 42 repositories shown (fixture)</p>
+
+      <table>
+        <thead>
+          <tr><th class="rank">#</th><th>Repository</th><th class="num">Skills</th><th class="num">Stars</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="rank">1</td><td><div class="name">acme-labs <span class="owner">/ skill-kit</span></div><div class="desc">Fixture summary of a bundle with 24 skills.</div><div class="badges"><span class="badge">Coding</span><span class="badge">Documents</span><span class="badge match">Official</span></div></td><td class="num">24</td><td class="num">4,120</td></tr>
+          <tr><td class="rank">2</td><td><div class="name">northwind <span class="owner">/ agent-toolbox</span></div><div class="desc">Fixture summary, 12 skills across coding tasks.</div><div class="badges"><span class="badge">Coding</span></div></td><td class="num">12</td><td class="num">2,870</td></tr>
+          <tr><td class="rank">3</td><td><div class="name">contoso <span class="owner">/ doc-skills</span></div><div class="desc">Fixture summary, 9 skills for documents.</div><div class="badges"><span class="badge">Documents</span></div></td><td class="num">9</td><td class="num">1,460</td></tr>
+          <tr><td class="rank">4</td><td><div class="name">fabrikam <span class="owner">/ ui-skills</span></div><div class="desc">Fixture summary, 7 skills for interface work.</div><div class="badges"><span class="badge">Design</span></div></td><td class="num">7</td><td class="num">980</td></tr>
+          <tr><td class="rank">5</td><td><div class="name">litware <span class="owner">/ research-skills</span></div><div class="desc">Fixture summary, 5 skills for research.</div><div class="badges"><span class="badge">Research</span></div></td><td class="num">5</td><td class="num">610</td></tr>
+        </tbody>
+      </table>
+      <div class="more"><button type="button">Show 20 more (37 left)</button></div>
+    </div>
+
+    <!-- Frame 2: GitHub discovery tab (stars and growth as on /trending/) -->
+    <div id="panel-github" role="tabpanel" aria-labelledby="tab-github" data-panel="github" hidden>
+      <span class="frame-label" style="margin-top:12px">Frame 2: GitHub discovery tab (/trending/ skills style)</span>
+
+      <p class="status"><span class="stale" hidden data-stale>List may be out of date: snapshot older than 14 days.</span></p>
+      <p class="status">Fetched 3 days ago (fixture). Sorted by growth.</p>
+      <div style="margin:8px 0;font-size:13px;color:var(--muted)">Sort <select class="sort" aria-label="Sort GitHub discovery"><option>Growth</option><option>Score</option></select></div>
+      <p class="hint">Growth is the average stars gained per day over the latest week. Only repositories at +10 a day or more are listed, so the list stays empty until two daily snapshots exist. Score: 55% log-scaled stars, 30% recency (halves every 180 days since last push), 15% matched AI skill topics.</p>
+
+      <table>
+        <thead>
+          <tr><th class="rank">#</th><th>Repository</th><th class="num">Stars</th><th class="num">Growth</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="rank">1</td><td><div class="name">fixture-org <span class="owner">/ claude-skill-pack</span></div><div class="desc">Fixture description of a skill collection on GitHub.</div><div class="badges"><span class="badge match">agent-skills</span><span class="badge match">claude-skills</span><span class="badge">Not in catalogue</span></div></td><td class="num">1,240</td><td class="num"><span class="growth">+18 a day</span></td></tr>
+          <tr><td class="rank">2</td><td><div class="name">fixture-dev <span class="owner">/ agent-skill-hub</span></div><div class="desc">Fixture description of a skill hub.</div><div class="badges"><span class="badge match">agent-skills</span><span class="badge">Not in catalogue</span></div></td><td class="num">860</td><td class="num"><span class="growth">+6 a day</span></td></tr>
+        </tbody>
+      </table>
+      <div class="more"><button type="button">Show 20 more (96 left)</button></div>
+    </div>
+  </section>
+
+  <!-- Frame 3: GitHub discovery empty state -->
+  <section class="frame" aria-label="Frame 3: GitHub discovery empty state">
+    <span class="frame-label">Frame 3: GitHub discovery, nothing at +10 a day yet</span>
+    <div class="empty">
+      <strong>No GitHub skill repositories reach +10 a day yet.</strong>
+      Growth needs at least two daily snapshots. The same message covers an empty snapshot. <a href="#tab-repos">See Best skills</a> in the meantime.
+    </div>
+  </section>
+
+  <section class="frame" aria-label="What this mockup does not cover">
+    <span class="frame-label">Boundaries</span>
+    <div class="boundary">
+      <div><strong>Unchanged</strong>All skills (12 per page), Featured skills, /repositories/, /trending/, candidates.json, and the weighted rank formula.</div>
+      <div><strong>Not in scope</strong>Detail pages for discovered repositories, adding them to the catalogue, and runtime GitHub search in the browser.</div>
+    </div>
+  </section>
+</main>
+<script>
+  // Mockup only: switches the two tabs in this section and keeps the ARIA selected state in sync.
+  (function () {
+    const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+    function select(tab) {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById('panel-' + t.dataset.tab).hidden = !on;
+      });
+      tab.focus();
+    }
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(t));
+      t.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          select(tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]);
+        }
+      });
+    });
+  })();
+</script>
+</body>
+</html>

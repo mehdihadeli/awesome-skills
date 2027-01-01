@@ -3,7 +3,6 @@ import type { DirectoryLite, SkillLite, ViewId } from "./types";
 export const VIEWS: { id: ViewId; label: string }[] = [
   { id: "all", label: "All" },
   { id: "featured", label: "Featured" },
-  { id: "trending", label: "Trending" },
   { id: "new", label: "New this week" },
   { id: "latest", label: "Latest" },
   { id: "popular", label: "Most starred" },
@@ -14,18 +13,16 @@ export const byNewest = (a: SkillLite, b: SkillLite) => b.added.localeCompare(a.
 export const byTrend = (a: SkillLite, b: SkillLite) => b.trendScore - a.trendScore || byStars(a, b);
 const byName = (a: SkillLite, b: SkillLite) => a.name.localeCompare(b.name);
 
-export type Sort = "stars" | "trending" | "newest" | "name";
+export type Sort = "stars" | "newest" | "name";
 
 export const SORTS: { id: Sort; label: string }[] = [
   { id: "stars", label: "Most stars" },
-  { id: "trending", label: "Trending" },
   { id: "newest", label: "Newest" },
   { id: "name", label: "Name" },
 ];
 
 const comparators: Record<Sort, (a: SkillLite, b: SkillLite) => number> = {
   stars: byStars,
-  trending: byTrend,
   newest: byNewest,
   name: byName,
 };
@@ -35,8 +32,6 @@ export function applyView(skills: SkillLite[], view: ViewId): { list: SkillLite[
   switch (view) {
     case "featured":
       return { list: skills.filter((skill) => skill.featured), sort: "stars" };
-    case "trending":
-      return { list: skills, sort: "trending" };
     case "new":
       return { list: skills.filter((skill) => skill.isNew), sort: "newest" };
     case "latest":

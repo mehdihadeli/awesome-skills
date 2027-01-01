@@ -28,9 +28,8 @@
     { "id": "responsible-ai", "name": "Responsible AI", "blurb": "Study AI safety, evaluation and responsible development.", "hue": 35 }
   ],
   "agents": [
-    { "id": "programming", "name": "Programming", "blurb": "Reviewers, architects and pair programmers for everyday engineering work.", "hue": 235 },
-    { "id": "writing", "name": "Writing", "blurb": "Editors and writers for interface copy, documentation and long-form text.", "hue": 125 },
-    { "id": "design", "name": "Design", "blurb": "Layout, storytelling and visual guidance for slides and interfaces.", "hue": 320 },
-    { "id": "productivity", "name": "Productivity", "blurb": "Helpers that sharpen your own prompts, plans and notes.", "hue": 45 }
+    { "id": "coding", "name": "Coding agents", "blurb": "Agents that take an issue or a codebase and make the changes themselves.", "hue": 235 },
+    { "id": "research", "name": "Research agents", "blurb": "Agents that search, read and synthesise sources into a cited report.", "hue": 125 },
+    { "id": "computer-use", "name": "Browser and computer use", "blurb": "Agents that drive a real browser or desktop to finish multi-step tasks.", "hue": 320 }
   ]
 }

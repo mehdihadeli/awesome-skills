@@ -7,6 +7,7 @@ tags: ["engineering", "code-review", "testing", "debugging", "performance", "qua
 added: 2026-09-12
 tier: cornerstone
 trust: official
+skillBundle: skills
 setup:
   docs: "https://github.com/addyosmani/agent-skills"
   methods:

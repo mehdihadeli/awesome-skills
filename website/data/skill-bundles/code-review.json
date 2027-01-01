@@ -130,6 +130,11 @@
     "path": "skills/security-review/SKILL.md"
   },
   {
+    "name": "seer-pointer",
+    "description": "Put the Seer mascot on a screenshot so that its hands point at one or more spots. Use when asked to annotate a screenshot with Seer, to make Seer point at something in an image, or to show a reader where to look in a screenshot. Also use when another skill or instruction refers to the seer-pointer skill.",
+    "path": "skills/seer-pointer/SKILL.md"
+  },
+  {
     "name": "skill-scanner",
     "description": "Scan agent skills for security issues. Use when asked to \"scan a skill\", \"audit a skill\", \"review skill security\", \"check skill for injection\", \"validate SKILL.md\", or assess whether an agent skill is safe to install. Checks for prompt injection, malicious scripts, excessive permissions, secret exposure, and supply chain risks.",
     "path": "skills/skill-scanner/SKILL.md"

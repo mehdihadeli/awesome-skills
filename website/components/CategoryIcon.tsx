@@ -27,6 +27,14 @@ const glyphs: Record<string, ReactNode> = {
       <circle cx="15" cy="7.5" r="1" />
     </>
   ),
+  // megaphone
+  growth: (
+    <>
+      <path d="M3 11v2l14 5V6L3 11Z" />
+      <path d="M17 9a4 4 0 0 1 0 6" />
+      <path d="M6 14v3a2 2 0 0 0 2 2h1" />
+    </>
+  ),
   // shield with check
   quality: (
     <>

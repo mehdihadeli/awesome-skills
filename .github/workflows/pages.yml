@@ -7,8 +7,10 @@ on:
       - "website/**"
       - "contents/**"
       - ".github/workflows/pages.yml"
-  schedule:
-    - cron: "0 6 * * *"
+  workflow_run:
+    workflows: ["Refresh GitHub data"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -27,12 +29,15 @@ defaults:
 jobs:
   build:
     runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     env:
       NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
       NEXT_PUBLIC_REPO: ${{ github.repository }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_branch || github.ref }}
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -43,11 +48,6 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
-
-      - name: Refresh GitHub data
-        run: npm run sync
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Validate skills
         run: npm run validate

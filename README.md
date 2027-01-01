@@ -22,6 +22,7 @@ Skill categories include workflows, quality and review, languages and frameworks
 The site is a Next.js app in [website/](website/) that exports to static HTML, so it runs on GitHub Pages without a server. It reads the Markdown in `contents/` and offers these pages:
 
 - **Skills**, **Agents**, **MCP**, **Tools**: browse each kind, with search and filters.
+- **Trending**: repositories ranked by stars gained per day, from the daily star history, including AI repositories discovered by GitHub topic searches that are not in the catalogue yet.
 - **Categories**: one page per category.
 - **Authors** and **Skill directories**: the people and collections behind the entries.
 - **Curation**: how entries are proposed, checked and removed.
@@ -91,7 +92,7 @@ website/           Next.js static site and build scripts
   components/      UI components
   lib/             Catalog loading, search, formatting and types
   scripts/         validate, sync and directory helpers
-  data/            Generated GitHub stats and skill bundle data
+  data/            Generated GitHub stats, discovery candidates and skill bundle data
 mockups/           HTML design explorations, not part of the build
 .github/workflows/ GitHub Pages deployment
 ```

@@ -4,38 +4,49 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { applyView, searchSkills, SORTS, sortSkills, VIEWS, type Sort } from "@/lib/browse";
 import { plural } from "@/lib/format";
-import type { Category, SkillLite, ViewId } from "@/lib/types";
-import { btnQuiet, chip, hueStyle, tagToggle, topCategoryTags } from "@/lib/ui";
+import { getJob, matchesJob } from "@/lib/jobs";
+import type { Category, SkillLite, SkillRepository, TrendingRepo, ViewId } from "@/lib/types";
+import { btnQuiet, hueStyle, selectable, tagToggle, topCategoryTags } from "@/lib/ui";
+import { BestSkills } from "./BestSkills";
 import { BrowseByCategory } from "./BrowseByCategory";
+import { BrowseByJob } from "./BrowseByJob";
 import { FeaturedSkills } from "./FeaturedSkills";
 import { FilterIcon, SearchIcon } from "./Icons";
 import { SkillCard } from "./SkillCard";
 
-type Props = { skills: SkillLite[]; categories: Category[] };
+type Props = { skills: SkillLite[]; categories: Category[]; repositories: SkillRepository[]; discovery: TrendingRepo[] };
 
 const PAGE = 12;
 const isView = (value: string | null): value is ViewId => VIEWS.some((view) => view.id === value);
 const isSort = (value: string | null): value is Sort => SORTS.some((sort) => sort.id === value);
+const isJob = (value: string | null): value is string => value !== null && getJob(value) !== undefined;
+// The Best skills tab owns the best param; filter state never reads or writes it.
+const withoutBest = (search: string) => {
+  const next = new URLSearchParams(search);
+  next.delete("best");
+  return next.toString();
+};
 
-const selectable = `${chip} aria-pressed:border-accent-fg aria-pressed:bg-accent-soft aria-pressed:text-accent-soft-fg`;
-
-export function Browser({ skills, categories }: Props) {
+export function Browser({ skills, categories, repositories, discovery }: Props) {
   const params = useSearchParams();
   const [query, setQuery] = useState(params.get("q") ?? "");
   const [category, setCategory] = useState(params.get("category") ?? "");
+  const [job, setJob] = useState(isJob(params.get("job")) ? (params.get("job") as string) : "");
   const [tag, setTag] = useState(params.get("tag") ?? "");
   const [view, setView] = useState<ViewId>(isView(params.get("view")) ? (params.get("view") as ViewId) : "all");
   const [sort, setSort] = useState<Sort | "auto">(isSort(params.get("sort")) ? (params.get("sort") as Sort) : "auto");
   const [limit, setLimit] = useState(PAGE);
-  const written = useRef(params.toString());
+  const written = useRef(withoutBest(params.toString()));
   const top = useRef<HTMLDivElement>(null);
 
   // A link elsewhere on the page (header, footer) can change the address while this view stays mounted.
   useEffect(() => {
-    if (params.toString() === written.current) return;
-    written.current = params.toString();
+    const search = withoutBest(params.toString());
+    if (search === written.current) return;
+    written.current = search;
     setQuery(params.get("q") ?? "");
     setCategory(params.get("category") ?? "");
+    setJob(isJob(params.get("job")) ? (params.get("job") as string) : "");
     setTag(params.get("tag") ?? "");
     setView(isView(params.get("view")) ? (params.get("view") as ViewId) : "all");
     setSort(isSort(params.get("sort")) ? (params.get("sort") as Sort) : "auto");
@@ -47,13 +58,16 @@ export function Browser({ skills, categories }: Props) {
     const next = new URLSearchParams();
     if (query.trim()) next.set("q", query.trim());
     if (category) next.set("category", category);
+    if (job) next.set("job", job);
     if (tag) next.set("tag", tag);
     if (view !== "all") next.set("view", view);
     if (sort !== "auto") next.set("sort", sort);
+    written.current = next.toString();
+    const best = new URLSearchParams(window.location.search).get("best");
+    if (best) next.set("best", best);
     const search = next.toString();
-    written.current = search;
     window.history.replaceState(null, "", `${window.location.pathname}${search ? `?${search}` : ""}`);
-  }, [query, category, tag, view, sort]);
+  }, [query, category, job, tag, view, sort]);
 
   const names = useMemo(() => Object.fromEntries(categories.map((item) => [item.id, item.name])), [categories]);
   const hues = useMemo(() => Object.fromEntries(categories.map((item) => [item.id, item.hue])), [categories]);
@@ -80,14 +94,15 @@ export function Browser({ skills, categories }: Props) {
     const base = applyView(skills, view);
     let result = base.list;
     if (category) result = result.filter((skill) => skill.category === category);
+    if (job) result = result.filter((skill) => matchesJob(skill, job));
     if (tag) result = result.filter((skill) => skill.tags.includes(tag));
     if (query.trim()) result = searchSkills(result, query, names);
     // Without a chosen order, a search keeps its relevance order and a view keeps its own.
     const order = sort === "auto" ? (query.trim() ? null : (base.sort ?? "stars")) : sort;
     return { list: order ? sortSkills(result, order) : result, effective: order };
-  }, [skills, view, category, tag, query, sort, names]);
+  }, [skills, view, category, job, tag, query, sort, names]);
 
-  const filtered = Boolean(query.trim() || category || tag || view !== "all");
+  const filtered = Boolean(query.trim() || category || job || tag || view !== "all");
   const pendingJump = useRef(false);
 
   // Jump back to the search controls when a section below applies a filter.
@@ -99,7 +114,7 @@ export function Browser({ skills, categories }: Props) {
     const header = document.querySelector("header")?.getBoundingClientRect().height ?? 0;
     const y = top.current.getBoundingClientRect().top + window.scrollY - header - 16;
     window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
-  }, [category, view]);
+  }, [category, job, view]);
   const fromSection = (action: () => void) => {
     pendingJump.current = true;
     action();
@@ -107,6 +122,7 @@ export function Browser({ skills, categories }: Props) {
   const reset = () => {
     setQuery("");
     setCategory("");
+    setJob("");
     setTag("");
     setView("all");
     setSort("auto");
@@ -118,7 +134,7 @@ export function Browser({ skills, categories }: Props) {
       set(value);
       setLimit(PAGE);
     };
-  const ranked = effective === "stars" || effective === "trending";
+  const ranked = effective === "stars";
   const activeFilters = (category ? 1 : 0) + (tag ? 1 : 0);
 
   const filters = (
@@ -246,7 +262,6 @@ export function Browser({ skills, categories }: Props) {
                       hue={hues[skill.category]}
                       categoryName={names[skill.category]}
                       rank={ranked ? index + 1 : undefined}
-                      showDelta={effective === "trending"}
                       showDate={effective === "newest"}
                       badge={skill.isNew && effective !== "newest" ? "New" : undefined}
                     />
@@ -265,6 +280,10 @@ export function Browser({ skills, categories }: Props) {
         </section>
 
         <FeaturedSkills skills={featured} hues={hues} names={names} />
+
+        <BestSkills repositories={repositories} discovery={discovery} />
+
+        <BrowseByJob skills={skills} active={job} onPick={(id) => fromSection(() => change(setJob)(job === id ? "" : id))} />
 
         <BrowseByCategory
           categories={categories}

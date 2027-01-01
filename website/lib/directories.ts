@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { KINDS, loadDirectoryCategories, loadDirectoryFiles, validateDirectory } from "../scripts/directories.mjs";
+import { directoryRepo, KINDS, loadDirectoryCategories, loadDirectoryFiles, validateDirectory } from "../scripts/directories.mjs";
 import { DATA_DIR } from "../scripts/skills.mjs";
 import { DEPLOYMENT_LABEL } from "./directory-config";
 import { directorySource } from "./sources";
@@ -27,6 +27,8 @@ function build() {
   const categories = loadDirectoryCategories();
   const githubFile = path.join(DATA_DIR, "github.json");
   const github: { repos: Record<string, RepoFacts> } = existsSync(githubFile) ? JSON.parse(readFileSync(githubFile, "utf8")) : { repos: {} };
+  const ownersFile = path.join(DATA_DIR, "owners.json");
+  const ownerTypes: Record<string, "user" | "organization"> = existsSync(ownersFile) ? JSON.parse(readFileSync(ownersFile, "utf8")) : {};
 
   const result = {} as Record<DirectoryKind, { items: DirectoryItem[]; categories: Category[] }>;
 
@@ -36,8 +38,10 @@ function build() {
     if (errors.length > 0) throw new Error(`Invalid ${kind} files:\n${errors.join("\n")}`);
 
     const items: DirectoryItem[] = entries.map(({ slug, data, body }) => {
-      const facts = data.repo ? github.repos[data.repo] : undefined;
-      const byline = data.vendor ?? data.author ?? "";
+      const repo = directoryRepo(kind, data);
+      const facts = repo ? github.repos[repo] : undefined;
+      const ownerType = repo ? (ownerTypes[repo.split("/")[0].toLowerCase()] ?? null) : null;
+      const byline = data.vendor ?? "";
       const badges =
         kind === "mcp"
           ? [(data.transports ?? []).map((item) => (item === "http" ? "HTTP" : item === "sse" ? "SSE" : item)).join(" · ")]
@@ -47,7 +51,7 @@ function build() {
 
       return {
         kind,
-        sourceStatus: directorySource(kind, data.trust ?? null, data.repo ?? null),
+        sourceStatus: directorySource(kind, data.trust ?? null, repo ?? null),
         slug,
         name: data.name,
         summary: data.summary,
@@ -59,13 +63,14 @@ function build() {
         isNew: now - Date.parse(data.added) <= NEW_WINDOW_DAYS * DAY,
         stars: facts?.stars ?? null,
         byline,
-        avatar: facts?.avatar ?? (data.repo ? `https://github.com/${data.repo.split("/")[0]}.png?size=96` : null),
+        avatar: facts?.avatar ?? (repo ? `https://github.com/${repo.split("/")[0]}.png?size=96` : null),
         emoji: data.emoji ?? null,
         badges: badges.filter(Boolean),
         body,
-        repo: data.repo ?? null,
+        repo: repo ?? null,
+        ownerType,
         path: data.path ?? null,
-        url: data.repo ? `https://github.com/${data.repo}${data.path ? `/tree/${facts?.defaultBranch ?? "main"}/${data.path}` : ""}` : null,
+        url: repo ? `https://github.com/${repo}${data.path ? `/tree/${facts?.defaultBranch ?? "main"}/${data.path}` : ""}` : null,
         homepage: data.homepage ?? null,
         docs: data.docs ?? null,
         language: data.language ?? facts?.language ?? null,
@@ -85,12 +90,10 @@ function build() {
         languages: data.languages ?? [],
         pricing: data.pricing ?? null,
         why: data.why ?? null,
-        opening: data.opening ?? null,
-        questions: data.questions ?? [],
       };
     });
 
-    // Popular first when GitHub data exists; agents have no repository, so the newest lead.
+    // Popular first when GitHub data exists; entries without facts fall back to the newest.
     items.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1) || b.added.localeCompare(a.added) || a.name.localeCompare(b.name));
 
     // Golden-angle steps over the sorted tag list give every distinct tag its own hue.
@@ -113,8 +116,8 @@ export const getDirectoryItem = (kind: DirectoryKind, slug: string) => directory
 export const getDirectoryCategories = (kind: DirectoryKind) => directory()[kind].categories;
 
 export function toDirectoryLite(item: DirectoryItem): DirectoryLite {
-  const { kind, sourceStatus, slug, name, summary, category, tags, tagHues, tier, added, isNew, stars, byline, avatar, emoji, badges } = item;
-  return { kind, sourceStatus, slug, name, summary, category, tags, tagHues, tier, added, isNew, stars, byline, avatar, emoji, badges };
+  const { kind, sourceStatus, slug, name, summary, category, tags, tagHues, tier, added, isNew, stars, byline, avatar, emoji, repo, ownerType, badges } = item;
+  return { kind, sourceStatus, slug, name, summary, category, tags, tagHues, tier, added, isNew, stars, byline, avatar, emoji, repo, ownerType, badges };
 }
 
 export function getRelatedItems(item: DirectoryItem, limit = 3) {

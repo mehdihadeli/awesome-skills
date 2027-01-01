@@ -40,7 +40,7 @@ Kind-specific fields are checked by the validator. Copy an existing file to see 
 - Tools: `vendor`, `deployment` (`self-hosted`, `hosted` or `hybrid`), `languages`, `pricing` and `why`.
 - Learning resources: `vendor` (the provider) and `docs` (the resource URL).
 
-Copy a real file that matches your kind, such as `contents/skills/workflows/superpowers.md`, rather than writing the structure from memory.
+Copy a real file that matches your kind, such as `contents/skills/workflows/ponytail.md`, rather than writing the structure from memory.
 
 ## Review checklist
 

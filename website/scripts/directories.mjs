@@ -3,7 +3,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import { CONTENTS_DIR, TIERS, validateSetup } from "./skills.mjs";
 
-// MCP servers, tools and agents each live in contents/<kind>/<category>/<slug>.md; their categories are in contents/directories.json.
+// MCP servers, tools, agents and learning resources each live in contents/<kind>/<category>/<slug>.md; their categories are in contents/directories.json.
 export const KINDS = ["mcp", "tools", "agents", "learning"];
 
 export const TRUST = ["official", "verified", "community"];
@@ -15,6 +15,16 @@ const SLUG = /^[a-z0-9][a-z0-9-]*$/;
 const REPO = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const REPO_PATH = /^[A-Za-z0-9_.\/-]+$/;
+
+// Learning resources have no repo field; a GitHub docs link names the repository that hosts the course.
+const GITHUB_REPO_URL = /^https:\/\/github\.com\/([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)(?:[/?#]|$)/;
+
+// The GitHub repository whose stars, owner and avatar an entry shows, if it has one.
+export function directoryRepo(kind, data) {
+  if (data.repo) return data.repo;
+  if (kind !== "learning") return undefined;
+  return GITHUB_REPO_URL.exec(String(data.docs ?? ""))?.[1];
+}
 
 export function loadDirectoryCategories() {
   return JSON.parse(readFileSync(path.join(CONTENTS_DIR, "directories.json"), "utf8"));
@@ -110,11 +120,9 @@ export function validateDirectory(kind, entries, categories) {
     if (data.docs !== undefined && !isUrl(data.docs)) fail("`docs` must be an https URL");
     if (body.length < 60) fail("write the body below the front matter (at least 60 characters)");
 
-    if (kind !== "agents") {
-      if (!isText(data.vendor, 60)) fail("`vendor` is required, up to 60 characters");
-      if (data.docs === undefined) fail("`docs` is required");
-      if (data.language !== undefined && !isText(data.language, 40)) fail("`language` must be text up to 40 characters");
-    }
+    if (!isText(data.vendor, 60)) fail("`vendor` is required, up to 60 characters");
+    if (data.docs === undefined) fail("`docs` is required");
+    if (data.language !== undefined && !isText(data.language, 40)) fail("`language` must be text up to 40 characters");
 
     if (kind === "mcp") {
       if (!TRUST.includes(data.trust)) fail(`\`trust\` must be one of: ${TRUST.join(", ")}`);
@@ -151,13 +159,7 @@ export function validateDirectory(kind, entries, categories) {
     }
 
     if (kind === "agents") {
-      if (!isText(data.emoji, 8)) fail("`emoji` is required");
-      if (!isText(data.author, 60)) fail("`author` is required, up to 60 characters");
-      if (!isText(data.opening, 300, 10)) fail("`opening` must be 10 to 300 characters");
-      const questions = data.questions;
-      if (questions !== undefined && (!Array.isArray(questions) || questions.length > 4 || !questions.every((item) => isText(item, 140)))) {
-        fail("`questions` must list up to 4 starter questions of up to 140 characters");
-      }
+      if (data.repo === undefined) fail("`repo` is required: an agent entry links the GitHub repository that implements it");
     }
   }
 

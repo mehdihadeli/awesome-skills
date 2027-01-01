@@ -100,6 +100,11 @@
     "path": "skills/article-writing/SKILL.md"
   },
   {
+    "name": "audio-plugin-state-recall",
+    "description": "Use when building, changing or reviewing an audio plug-in (VST3, with JUCE, DPF or another kit) to make sure its knobs and its sound come back after a project is saved, closed and reopened.",
+    "path": "skills/audio-plugin-state-recall/SKILL.md"
+  },
+  {
     "name": "automation-audit-ops",
     "description": "Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers are live, broken, redundant, or missing before fixing anything.",
     "path": "skills/automation-audit-ops/SKILL.md"

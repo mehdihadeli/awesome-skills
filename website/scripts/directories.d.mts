@@ -47,15 +47,13 @@ export type DirectoryData = {
   pricing?: string;
   license?: string;
   why?: string;
-  // Agents
+  // Optional icon shown on the card.
   emoji?: string;
-  author?: string;
-  opening?: string;
-  questions?: string[];
 };
 
 export type DirectoryFile = { slug: string; file: string; data: DirectoryData; body: string };
 
 export function loadDirectoryCategories(): Record<DirectoryKind, CategoryRecord[]>;
 export function loadDirectoryFiles(kind: DirectoryKind): DirectoryFile[];
+export function directoryRepo(kind: DirectoryKind, data: DirectoryData): string | undefined;
 export function validateDirectory(kind: DirectoryKind, entries: DirectoryFile[], categories: CategoryRecord[]): string[];

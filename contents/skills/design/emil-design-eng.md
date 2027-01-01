@@ -7,9 +7,9 @@ tags: ["design", "ui", "components", "animation"]
 added: 2026-07-21
 tier: cornerstone
 trust: official
-skillBundle: skills
+skillPath: "skills/emil-design-eng/SKILL.md"
 setup:
-  docs: "https://github.com/emilkowalski/skills"
+  docs: "https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md"
   methods:
     - id: "skills-cli"
       label: "Skills CLI"

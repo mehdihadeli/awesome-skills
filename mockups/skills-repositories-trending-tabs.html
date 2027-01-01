@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup: skills Repositories tab and trending tabs</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  .page { max-width: 1120px; margin: 0 auto; padding: 32px 24px 64px; }
+  .note { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
+  h1 { font-size: 30px; font-weight: 700; margin: 8px 0 4px; }
+  h1 em { color: var(--accent); font-style: italic; font-weight: 500; }
+  .lede { color: var(--muted); margin: 0 0 20px; max-width: 640px; }
+  .frame { border: 1px dashed var(--line-strong); border-radius: 12px; padding: 24px; margin: 24px 0 40px; background: var(--surface); }
+  .frame-label { font-family: var(--font-mono); font-size: 12px; color: var(--accent-soft-fg); background: var(--accent-soft); display: inline-block; padding: 2px 8px; border-radius: 999px; margin-bottom: 16px; }
+  .tabs { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--subtle); }
+  .tab { border: 0; background: transparent; padding: 8px 16px; border-radius: 999px; cursor: pointer; font-size: 14px; color: var(--muted); }
+  .tab[aria-selected="true"], .tab[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-lift); }
+  .tab-count { font-size: 12px; margin-left: 6px; color: var(--muted); }
+  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 20px 0 12px; flex-wrap: wrap; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 12px; font-size: 13px; color: var(--muted); }
+  .chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-soft-fg); border-color: transparent; }
+  .sort { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13px; background: var(--surface); }
+  .status { font-size: 14px; color: var(--muted); margin: 8px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .repo { font-weight: 600; color: var(--ink); }
+  .desc { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--subtle); color: var(--muted); border: 1px solid var(--line); }
+  .badge.out { background: var(--accent-soft); color: var(--accent-soft-fg); border-color: transparent; }
+  .more { display: flex; justify-content: center; margin: 20px 0 4px; }
+  .more button { border: 1px solid var(--line-strong); background: var(--surface); border-radius: 999px; padding: 10px 20px; font-size: 14px; cursor: pointer; color: var(--ink); }
+  .empty { border: 1px dashed var(--line-strong); border-radius: 12px; padding: 32px; text-align: center; color: var(--muted); }
+  .empty strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 6px; }
+  .empty a { color: var(--accent-fg); text-decoration: underline; }
+  .rank-note { font-size: 13px; color: var(--muted); margin-top: 12px; }
+</style>
+</head>
+<body>
+<main class="page">
+  <p class="note">Mockup only. Fixture data, no runtime behaviour. Nothing in the website is changed.</p>
+  <h1>Skills tabs and trending <em>tabs</em></h1>
+  <p class="lede">Frame 1 is the Repositories tab on /skills/. Frame 2 is /trending/ on the Catalogue tab. Frame 3 is the Discovered tab before any repository clears the gate.</p>
+
+  <!-- Frame 1: /skills/?tab=repositories -->
+  <section class="frame" aria-label="Frame 1: skills page, Repositories tab">
+    <span class="frame-label">/skills/?tab=repositories</span>
+    <div class="tabs" role="tablist" aria-label="Skills views">
+      <button class="tab" role="tab" aria-selected="false">Skills <span class="tab-count">163</span></button>
+      <button class="tab" role="tab" aria-selected="true">Repositories <span class="tab-count">91</span></button>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Category">
+        <button class="chip" aria-pressed="true">All</button>
+        <button class="chip" aria-pressed="false">Workflows</button>
+        <button class="chip" aria-pressed="false">Design and UI</button>
+        <button class="chip" aria-pressed="false">Docs and research</button>
+      </div>
+      <label>
+        <span class="note">Sort</span>
+        <select class="sort" aria-label="Sort repositories">
+          <option>Weighted rank</option>
+          <option>GitHub stars</option>
+        </select>
+      </label>
+    </div>
+
+    <p class="status" aria-live="polite">Showing 20 of 91 repositories</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th class="num" scope="col">#</th>
+          <th scope="col">Repository</th>
+          <th class="num" scope="col">Skills</th>
+          <th class="num" scope="col">Stars</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="num">1</td><td><div class="repo">example-org/skills-kit</div><div class="desc">Sample curated set of review and planning skills.</div></td><td class="num">12</td><td class="num">48.2k</td></tr>
+        <tr><td class="num">2</td><td><div class="repo">example-lab/agent-workflows</div><div class="desc">Sample workflow skills for multi-step tasks.</div></td><td class="num">9</td><td class="num">31.7k</td></tr>
+        <tr><td class="num">3</td><td><div class="repo">sample-user/design-skills</div><div class="desc">Sample design and UI skills.</div></td><td class="num">7</td><td class="num">22.4k</td></tr>
+        <tr><td class="num">…</td><td colspan="3" class="desc">Rows 4 to 19 follow the same pattern.</td></tr>
+        <tr><td class="num">20</td><td><div class="repo">sample-team/review-toolkit</div><div class="desc">Sample code review skills.</div></td><td class="num">5</td><td class="num">8.9k</td></tr>
+      </tbody>
+    </table>
+
+    <div class="more">
+      <button>Show 20 more repositories (71 left)</button>
+    </div>
+  </section>
+
+  <!-- Frame 2: /trending/ Catalogue -->
+  <section class="frame" aria-label="Frame 2: trending page, Catalogue tab">
+    <span class="frame-label">/trending/ (Catalogue)</span>
+    <div class="tabs" role="tablist" aria-label="Trending lists">
+      <button class="tab" role="tab" aria-pressed="true">Catalogue <span class="tab-count">42</span></button>
+      <button class="tab" role="tab" aria-pressed="false">Discovered <span class="tab-count">0</span></button>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Type">
+        <button class="chip" aria-pressed="true">All</button>
+        <button class="chip" aria-pressed="false">Skills</button>
+        <button class="chip" aria-pressed="false">Agents</button>
+        <button class="chip" aria-pressed="false">MCP</button>
+        <button class="chip" aria-pressed="false">Tools</button>
+        <button class="chip" aria-pressed="false">Learning</button>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th class="num" scope="col">#</th>
+          <th scope="col">Repository</th>
+          <th scope="col">Kind</th>
+          <th class="num" scope="col">Stars</th>
+          <th class="num" scope="col">Growth</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="num">1</td><td><div class="repo">example-org/skills-kit</div><div class="desc">Sample curated set of review and planning skills.</div></td><td><span class="badge">Skills</span></td><td class="num">48.2k</td><td class="num">+34 a day</td></tr>
+        <tr><td class="num">2</td><td><div class="repo">example-team/mcp-bridge</div><div class="desc">Sample MCP server for issue trackers.</div></td><td><span class="badge">MCP</span></td><td class="num">12.6k</td><td class="num">+21 a day</td></tr>
+        <tr><td class="num">3</td><td><div class="repo">sample-user/tool-runner</div><div class="desc">Sample command runner for agents.</div></td><td><span class="badge">Tools</span></td><td class="num">6.1k</td><td class="num">+14 a day</td></tr>
+      </tbody>
+    </table>
+    <p class="rank-note">Rows rank by growth, then stars, then name. Repositories growing by fewer than 10 stars a day are left out. The "Not in catalogue" chip is gone from this tab.</p>
+  </section>
+
+  <!-- Frame 3: /trending/ Discovered, empty state -->
+  <section class="frame" aria-label="Frame 3: trending page, Discovered tab, empty state">
+    <span class="frame-label">/trending/?tab=discovered (empty state)</span>
+    <div class="tabs" role="tablist" aria-label="Trending lists">
+      <button class="tab" role="tab" aria-pressed="false">Catalogue <span class="tab-count">42</span></button>
+      <button class="tab" role="tab" aria-pressed="true">Discovered <span class="tab-count">0</span></button>
+    </div>
+
+    <div class="empty" style="margin-top: 20px;">
+      <strong>No external repositories have cleared the discovery gate yet.</strong>
+      Discovered repositories need a skill term in their name, description or topics, a description, and at least 3 days of tracking.
+      <br>
+      <a href="#">Suggest a resource</a>
+    </div>
+  </section>
+
+  <!-- Frame 4: Discovered with rows (for comparison once data exists) -->
+  <section class="frame" aria-label="Frame 4: Discovered tab with rows">
+    <span class="frame-label">Discovered (once rows pass the gate)</span>
+    <div class="tabs" role="tablist" aria-label="Trending lists">
+      <button class="tab" role="tab" aria-pressed="false">Catalogue <span class="tab-count">42</span></button>
+      <button class="tab" role="tab" aria-pressed="true">Discovered <span class="tab-count">2</span></button>
+    </div>
+
+    <table style="margin-top: 20px;">
+      <thead>
+        <tr>
+          <th class="num" scope="col">#</th>
+          <th scope="col">Repository</th>
+          <th scope="col">Status</th>
+          <th class="num" scope="col">Stars</th>
+          <th class="num" scope="col">Growth</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="num">1</td><td><div class="repo">external-owner/agent-skills-hub</div><div class="desc">Sample external repository about agent skills.</div></td><td><span class="badge out">Not in the catalogue yet</span></td><td class="num">3.4k</td><td class="num">+18 a day</td></tr>
+        <tr><td class="num">2</td><td><div class="repo">another-owner/skills-index</div><div class="desc">Sample index of skill repositories.</div></td><td><span class="badge out">Not in the catalogue yet</span></td><td class="num">1.9k</td><td class="num">+11 a day</td></tr>
+      </tbody>
+    </table>
+    <p class="rank-note">Suggest it links stay on each row. Rows appear only after the gate passes.</p>
+  </section>
+</main>
+</body>
+</html>

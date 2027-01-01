@@ -31,6 +31,8 @@ export function SiteFooter() {
           <nav aria-label="Discover" className="grid content-start gap-3 text-sm text-muted">
             <h2 className="mb-1 font-semibold text-ink">Discover</h2>
             <Link href="/categories/" className="hover:text-accent-fg">Categories</Link>
+            <Link href="/trending/" className="hover:text-accent-fg">Trending repositories</Link>
+            <Link href="/repositories/" className="hover:text-accent-fg">Best skill repositories</Link>
             <Link href="/skill-directories/" className="hover:text-accent-fg">Skill directories</Link>
             <Link href="/authors/" className="hover:text-accent-fg">Sources and authors</Link>
           </nav>

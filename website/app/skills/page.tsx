@@ -3,6 +3,9 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { Browser } from "@/components/Browser";
 import { getCategories, getSkills, toLite } from "@/lib/catalog";
+import { getRepositories } from "@/lib/repositories";
+import { getTrendingRepos } from "@/lib/trending";
+import { matchesSkillDiscovery } from "@/lib/trending-filter.mjs";
 
 export const metadata: Metadata = {
   title: "Browse skills",
@@ -12,6 +15,8 @@ export const metadata: Metadata = {
 export default function SkillsPage() {
   const skills = getSkills().map(toLite);
   const categories = getCategories();
+  const repositories = getRepositories();
+  const discovery = getTrendingRepos().filter(matchesSkillDiscovery);
 
   return (
     <div className="wrap py-10 sm:py-14">
@@ -19,7 +24,7 @@ export default function SkillsPage() {
       <p className="mt-4 max-w-2xl text-lg text-muted">Reusable instructions and workflows that help your agent tackle specific tasks, from code review to design.</p>
       <div className="mt-10">
         <Suspense fallback={<p className="text-muted">Loading skills…</p>}>
-          <Browser skills={skills} categories={categories} />
+          <Browser skills={skills} categories={categories} repositories={repositories} discovery={discovery} />
         </Suspense>
       </div>
       <section aria-labelledby="about-skills" className="mt-16 border-t border-line pt-10">

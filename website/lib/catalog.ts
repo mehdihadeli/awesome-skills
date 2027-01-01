@@ -103,10 +103,25 @@ function build() {
       skillBase: data.skillPath ? path.posix.dirname(data.skillPath) : "",
       skillBundle: bundleItems?.map((item) => ({ ...item, url: `https://github.com/${data.repo}/blob/${defaultBranch}/${item.path}` })) ?? null,
       rank: 0,
+      collection: null,
     };
   });
 
   skills.sort(byStars).forEach((skill, index) => (skill.rank = index + 1));
+
+  // Link each promoted skill back to the collection entry in the same repository.
+  const byRepo = new Map<string, Skill[]>();
+  for (const skill of skills) {
+    const list = byRepo.get(skill.repo);
+    if (list) list.push(skill);
+    else byRepo.set(skill.repo, [skill]);
+  }
+  for (const skill of skills) {
+    const others = (byRepo.get(skill.repo) ?? []).filter((other) => other.slug !== skill.slug);
+    const member = skill.skillPath ? others.find((other) => other.skillBundle?.some((item) => item.path === skill.skillPath)) : undefined;
+    const parent = member ?? others.find((other) => other.skillBundle !== null || other.category === "collections");
+    skill.collection = parent ? { slug: parent.slug, name: parent.name } : null;
+  }
 
   // Golden-angle steps over the sorted tag list give every distinct tag its own hue, spread far apart.
   const tagHue = new Map([...new Set(skills.flatMap((skill) => skill.tags))].sort().map((tag, index) => [tag, Math.round((index * 137.508) % 360)]));
@@ -184,6 +199,7 @@ export function toLite(skill: Skill): SkillLite {
     isNew: skill.isNew,
     weeklyStars: skill.weeklyStars,
     trendScore: skill.trendScore,
+    collection: skill.collection,
   };
 }
 
@@ -209,4 +225,9 @@ export function getRelated(skill: Skill, limit = 4) {
     .sort((a, b) => b.points - a.points || b.other.stars - a.other.stars)
     .slice(0, limit)
     .map(({ other }) => other);
+}
+
+// The collection entry a skill belongs to, or null when it stands alone.
+export function getCollectionFor(skill: Skill) {
+  return skill.collection ? (getSkill(skill.collection.slug) ?? null) : null;
 }
