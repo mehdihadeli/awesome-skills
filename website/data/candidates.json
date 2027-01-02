@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T20:20:43.109Z",
+  "generatedAt": "2027-01-02T12:47:41.981Z",
   "repos": {
     "1jehuang/jcode": {
-      "stars": 24355,
-      "forks": 2856,
+      "stars": 24369,
+      "forks": 2857,
       "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2027-01-01T19:27:46Z",
+      "pushedAt": "2027-01-02T05:45:43Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
@@ -28,14 +28,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/94247773?v=4",
       "homepage": "https://jcode.sh",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 24316,
-        "2027-01-01": 24355
+        "2027-01-01": 24355,
+        "2027-01-02": 24369
       }
     },
     "1Panel-dev/MaxKB": {
-      "stars": 23808,
+      "stars": 23809,
       "forks": 3324,
       "language": "Python",
       "license": "GPL-3.0",
@@ -60,15 +61,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/109613420?v=4",
       "homepage": "https://maxkb.cn",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 23810,
-        "2027-01-01": 23808
+        "2027-01-01": 23808,
+        "2027-01-02": 23809
       }
     },
     "aaif-goose/goose": {
-      "stars": 58446,
-      "forks": 6877,
+      "stars": 58468,
+      "forks": 6886,
       "language": "Rust",
       "license": "Apache-2.0",
       "pushedAt": "2027-01-01T17:44:36Z",
@@ -85,15 +87,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
       "homepage": "https://goose-docs.ai/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 58432,
-        "2027-01-01": 58446
+        "2027-01-01": 58446,
+        "2027-01-02": 58468
       }
     },
     "agentskills/agentskills": {
-      "stars": 28616,
-      "forks": 2163,
+      "stars": 28628,
+      "forks": 2165,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-11-04T19:47:27Z",
@@ -107,18 +110,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/249824077?v=4",
       "homepage": "https://agentskills.io",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 28596,
-        "2027-01-01": 28616
+        "2027-01-01": 28616,
+        "2027-01-02": 28628
       }
     },
     "ai-job-search-dev/ai-job-search": {
-      "stars": 77574,
-      "forks": 24246,
+      "stars": 77625,
+      "forks": 24257,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T14:46:52Z",
+      "pushedAt": "2027-01-02T06:44:59Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
@@ -140,15 +144,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/345951025?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 77503,
-        "2027-01-01": 77574
+        "2027-01-01": 77574,
+        "2027-01-02": 77625
       }
     },
     "alchaincyf/huashu-design": {
-      "stars": 33135,
-      "forks": 3406,
+      "stars": 33161,
+      "forks": 3405,
       "language": "HTML",
       "license": "MIT",
       "pushedAt": "2026-12-29T09:23:24Z",
@@ -181,18 +186,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
       "homepage": "https://www.huasheng.ai/skills/huashu-design/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 33103,
-        "2027-01-01": 33135
+        "2027-01-01": 33135,
+        "2027-01-02": 33161
       }
     },
     "alchaincyf/nuwa-skill": {
-      "stars": 41744,
-      "forks": 5179,
+      "stars": 41789,
+      "forks": 5180,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-28T09:14:10Z",
+      "pushedAt": "2027-01-02T09:08:09Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
@@ -222,18 +228,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
       "homepage": "https://www.huasheng.ai/skills/nuwa-skill/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 41709,
-        "2027-01-01": 41744
+        "2027-01-01": 41744,
+        "2027-01-02": 41789
       }
     },
     "alibaba/open-code-review": {
-      "stars": 62475,
+      "stars": 62515,
       "forks": 4872,
       "language": "Go",
       "license": "Apache-2.0",
-      "pushedAt": "2027-01-01T11:33:46Z",
+      "pushedAt": "2027-01-01T20:41:36Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
@@ -249,15 +256,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
       "homepage": "https://open-codereview.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 62438,
-        "2027-01-01": 62475
+        "2027-01-01": 62475,
+        "2027-01-02": 62515
       }
     },
     "alirezarezvani/claude-skills": {
-      "stars": 31840,
-      "forks": 4335,
+      "stars": 31869,
+      "forks": 4337,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-31T12:18:00Z",
@@ -290,15 +298,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/5697919?v=4",
       "homepage": "https://alirezarezvani.medium.com/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 31817,
-        "2027-01-01": 31840
+        "2027-01-01": 31840,
+        "2027-01-02": 31869
       }
     },
     "asgeirtj/system_prompts_leaks": {
-      "stars": 75803,
-      "forks": 12266,
+      "stars": 75836,
+      "forks": 12272,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "pushedAt": "2026-12-27T07:16:09Z",
@@ -331,18 +340,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/27446620?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 75750,
-        "2027-01-01": 75803
+        "2027-01-01": 75803,
+        "2027-01-02": 75836
       }
     },
     "AstrBotDevs/AstrBot": {
-      "stars": 49073,
-      "forks": 3942,
+      "stars": 49098,
+      "forks": 3946,
       "language": "Python",
       "license": "AGPL-3.0",
-      "pushedAt": "2027-01-01T18:41:35Z",
+      "pushedAt": "2027-01-02T12:34:12Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
@@ -369,15 +379,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/197911947?v=4",
       "homepage": "https://astrbot.app",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 49047,
-        "2027-01-01": 49073
+        "2027-01-01": 49073,
+        "2027-01-02": 49098
       }
     },
     "ayghri/i-have-adhd": {
-      "stars": 68401,
-      "forks": 4039,
+      "stars": 68445,
+      "forks": 4041,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2027-01-01T11:10:52Z",
@@ -396,18 +407,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/32200675?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 68328,
-        "2027-01-01": 68401
+        "2027-01-01": 68401,
+        "2027-01-02": 68445
       }
     },
     "BaaRai/ARTEX": {
-      "stars": 61728,
-      "forks": 22308,
+      "stars": 62296,
+      "forks": 22507,
       "language": "Go",
       "license": "AGPL-3.0",
-      "pushedAt": "2027-01-01T13:32:24Z",
+      "pushedAt": "2027-01-02T07:25:00Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
@@ -437,15 +449,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 60889,
-        "2027-01-01": 61728
+        "2027-01-01": 61728,
+        "2027-01-02": 62296
       }
     },
     "bojieli/ai-agent-book": {
-      "stars": 62678,
-      "forks": 7431,
+      "stars": 62706,
+      "forks": 7438,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-16T04:07:42Z",
@@ -471,18 +484,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/1421793?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 62638,
-        "2027-01-01": 62678
+        "2027-01-01": 62678,
+        "2027-01-02": 62706
       }
     },
     "bytedance/deer-flow": {
-      "stars": 88577,
-      "forks": 12697,
+      "stars": 88722,
+      "forks": 12725,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T14:21:25Z",
+      "pushedAt": "2027-01-02T10:29:11Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
@@ -510,18 +524,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
       "homepage": "https://deerflow.tech",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 88203,
-        "2027-01-01": 88577
+        "2027-01-01": 88577,
+        "2027-01-02": 88722
       }
     },
     "career-ops-hq/career-ops": {
-      "stars": 92227,
-      "forks": 16608,
+      "stars": 92390,
+      "forks": 16625,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T20:16:22Z",
+      "pushedAt": "2027-01-02T12:42:11Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
@@ -551,18 +566,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/323287742?v=4",
       "homepage": "https://career-ops.org",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 91987,
-        "2027-01-01": 92227
+        "2027-01-01": 92227,
+        "2027-01-02": 92390
       }
     },
     "cathrynlavery/diagram-design": {
-      "stars": 85099,
-      "forks": 5758,
+      "stars": 85168,
+      "forks": 5765,
       "language": "HTML",
       "license": "MIT",
-      "pushedAt": "2027-01-01T09:37:39Z",
+      "pushedAt": "2027-01-01T20:30:42Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
@@ -580,18 +596,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/50469282?v=4",
       "homepage": "https://diagramdesign.dev",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 84982,
-        "2027-01-01": 85099
+        "2027-01-01": 85099,
+        "2027-01-02": 85168
       }
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 88689,
-      "forks": 3633,
+      "stars": 89597,
+      "forks": 3655,
       "language": "Dart",
       "license": "AGPL-3.0",
-      "pushedAt": "2027-01-01T15:49:15Z",
+      "pushedAt": "2027-01-02T11:23:42Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -612,18 +629,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "homepage": "go.chimneys.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 87256,
-        "2027-01-01": 88689
+        "2027-01-01": 88689,
+        "2027-01-02": 89597
       }
     },
     "charmbracelet/crush": {
-      "stars": 29925,
-      "forks": 2456,
+      "stars": 29933,
+      "forks": 2455,
       "language": "Go",
       "license": null,
-      "pushedAt": "2027-01-01T16:19:27Z",
+      "pushedAt": "2027-01-02T06:29:47Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Glamourous agentic coding for all 💘",
@@ -637,18 +655,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/57376114?v=4",
       "homepage": "https://crush.charm.land",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 29918,
-        "2027-01-01": 29925
+        "2027-01-01": 29925,
+        "2027-01-02": 29933
       }
     },
     "cheaper-inference/OmniRoute": {
-      "stars": 98776,
-      "forks": 15869,
+      "stars": 99055,
+      "forks": 15912,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T20:19:45Z",
+      "pushedAt": "2027-01-02T12:45:56Z",
       "defaultBranch": "release/v3.8.58",
       "archived": false,
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
@@ -678,18 +697,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/320819803?v=4",
       "homepage": "https://omniroute.online",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 98402,
-        "2027-01-01": 98776
+        "2027-01-01": 98776,
+        "2027-01-02": 99055
       }
     },
     "CherryHQ/cherry-studio": {
-      "stars": 55056,
-      "forks": 5528,
+      "stars": 55075,
+      "forks": 5540,
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "pushedAt": "2027-01-01T20:17:48Z",
+      "pushedAt": "2027-01-02T12:36:52Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
@@ -712,14 +732,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/187777663?v=4",
       "homepage": "https://cherryai.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 55018,
-        "2027-01-01": 55056
+        "2027-01-01": 55056,
+        "2027-01-02": 55075
       }
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "stars": 65115,
+      "stars": 65155,
       "forks": 4641,
       "language": "TypeScript",
       "license": "BSD-3-Clause",
@@ -741,15 +762,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/11260967?v=4",
       "homepage": "https://developer.chrome.com/docs/devtools/agents",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 65061,
-        "2027-01-01": 65115
+        "2027-01-01": 65115,
+        "2027-01-02": 65155
       }
     },
     "citrolabs/ego-lite": {
-      "stars": 30896,
-      "forks": 1738,
+      "stars": 30943,
+      "forks": 1740,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2027-01-01T04:24:30Z",
@@ -772,18 +794,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/234319236?v=4",
       "homepage": "https://lite.ego.app",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 30776,
-        "2027-01-01": 30896
+        "2027-01-01": 30896,
+        "2027-01-02": 30943
       }
     },
     "code-yeongyu/oh-my-openagent": {
-      "stars": 71681,
-      "forks": 5868,
+      "stars": 71690,
+      "forks": 5869,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2027-01-01T17:12:11Z",
+      "pushedAt": "2027-01-02T12:42:47Z",
       "defaultBranch": "dev",
       "archived": false,
       "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
@@ -808,18 +831,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/11153873?v=4",
       "homepage": "https://omo.dev",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 71677,
-        "2027-01-01": 71681
+        "2027-01-01": 71681,
+        "2027-01-02": 71690
       }
     },
     "codewhale-hq/Codewhale": {
-      "stars": 41317,
-      "forks": 3627,
+      "stars": 41323,
+      "forks": 3631,
       "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2027-01-01T20:19:57Z",
+      "pushedAt": "2027-01-02T07:31:37Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
@@ -847,18 +871,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/326694313?v=4",
       "homepage": "https://codewhale.net/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 41314,
-        "2027-01-01": 41317
+        "2027-01-01": 41317,
+        "2027-01-02": 41323
       }
     },
     "ComposioHQ/composio": {
-      "stars": 31853,
-      "forks": 5070,
+      "stars": 31870,
+      "forks": 5072,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T10:06:25Z",
+      "pushedAt": "2027-01-02T12:27:19Z",
       "defaultBranch": "next",
       "archived": false,
       "description": "The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.",
@@ -885,18 +910,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/128464815?v=4",
       "homepage": "https://docs.composio.dev",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 31839,
-        "2027-01-01": 31853
+        "2027-01-01": 31853,
+        "2027-01-02": 31870
       }
     },
     "CopilotKit/CopilotKit": {
-      "stars": 39485,
-      "forks": 4957,
+      "stars": 39494,
+      "forks": 4959,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T16:28:43Z",
+      "pushedAt": "2027-01-02T01:17:19Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol",
@@ -926,18 +952,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/131273140?v=4",
       "homepage": "https://docs.copilotkit.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 39481,
-        "2027-01-01": 39485
+        "2027-01-01": 39485,
+        "2027-01-02": 39494
       }
     },
     "D4Vinci/Scrapling": {
-      "stars": 111294,
-      "forks": 11758,
+      "stars": 111358,
+      "forks": 11764,
       "language": "Python",
       "license": "BSD-3-Clause",
-      "pushedAt": "2027-01-01T17:05:30Z",
+      "pushedAt": "2027-01-02T12:43:36Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
@@ -967,14 +994,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/20604835?v=4",
       "homepage": "https://scrapling.readthedocs.io/en/latest/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 111220,
-        "2027-01-01": 111294
+        "2027-01-01": 111294,
+        "2027-01-02": 111358
       }
     },
     "dair-ai/Prompt-Engineering-Guide": {
-      "stars": 81132,
+      "stars": 81143,
       "forks": 8849,
       "language": "MDX",
       "license": "MIT",
@@ -999,15 +1027,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/30384625?v=4",
       "homepage": "https://www.promptingguide.ai/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 81118,
-        "2027-01-01": 81132
+        "2027-01-01": 81132,
+        "2027-01-02": 81143
       }
     },
     "dapr/dapr": {
-      "stars": 26286,
-      "forks": 2217,
+      "stars": 26289,
+      "forks": 2225,
       "language": "Go",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-23T20:53:03Z",
@@ -1040,18 +1069,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/51932459?v=4",
       "homepage": "https://dapr.io",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 26285,
-        "2027-01-01": 26286
+        "2027-01-01": 26286,
+        "2027-01-02": 26289
       }
     },
     "davila7/claude-code-templates": {
-      "stars": 35385,
-      "forks": 4575,
+      "stars": 35395,
+      "forks": 4585,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T17:15:10Z",
+      "pushedAt": "2027-01-02T03:36:11Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
@@ -1071,15 +1101,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/6216945?v=4",
       "homepage": "https://www.aitmpl.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 35371,
-        "2027-01-01": 35385
+        "2027-01-01": 35385,
+        "2027-01-02": 35395
       }
     },
     "deepseek-ai/deepseek-harness": {
-      "stars": 303698,
-      "forks": 38290,
+      "stars": 304007,
+      "forks": 38324,
       "language": "TypeScript",
       "license": "MIT",
       "pushedAt": "2027-01-01T09:58:27Z",
@@ -1096,15 +1127,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
       "homepage": "https://deepseek.com/harness",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 303361,
-        "2027-01-01": 303698
+        "2027-01-01": 303698,
+        "2027-01-02": 304007
       }
     },
     "deepset-ai/haystack": {
-      "stars": 27363,
-      "forks": 3697,
+      "stars": 27365,
+      "forks": 3708,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2027-01-01T14:45:38Z",
@@ -1137,18 +1169,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/51827949?v=4",
       "homepage": "https://haystack.deepset.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 27356,
-        "2027-01-01": 27363
+        "2027-01-01": 27363,
+        "2027-01-02": 27365
       }
     },
     "DeusData/codebase-memory-mcp": {
-      "stars": 50538,
-      "forks": 4218,
+      "stars": 50557,
+      "forks": 4221,
       "language": "C",
       "license": "MIT",
-      "pushedAt": "2027-01-01T19:30:34Z",
+      "pushedAt": "2027-01-02T11:52:49Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
@@ -1178,15 +1211,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/81762164?v=4",
       "homepage": "https://deusdata.github.io/codebase-memory-mcp/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 50526,
-        "2027-01-01": 50538
+        "2027-01-01": 50538,
+        "2027-01-02": 50557
       }
     },
     "dipakkr/awesome-ai-engineering": {
-      "stars": 22815,
-      "forks": 4947,
+      "stars": 22820,
+      "forks": 4948,
       "language": null,
       "license": "MIT",
       "pushedAt": "2026-10-21T16:19:25Z",
@@ -1218,17 +1252,18 @@
       "avatar": "https://avatars.githubusercontent.com/u/17788569?v=4",
       "homepage": null,
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
-        "2027-01-01": 22815
+        "2027-01-01": 22815,
+        "2027-01-02": 22820
       }
     },
     "Ebony-Vinyl/dsh-our-free-model": {
-      "stars": 104140,
-      "forks": 3061,
+      "stars": 104440,
+      "forks": 3065,
       "language": "JavaScript",
       "license": null,
-      "pushedAt": "2027-01-01T10:36:36Z",
+      "pushedAt": "2027-01-02T12:16:03Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
@@ -1258,15 +1293,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 103791,
-        "2027-01-01": 104140
+        "2027-01-01": 104140,
+        "2027-01-02": 104440
       }
     },
     "eclipse-theia/theia": {
-      "stars": 21867,
-      "forks": 2983,
+      "stars": 21871,
+      "forks": 2984,
       "language": "TypeScript",
       "license": "EPL-2.0",
       "pushedAt": "2027-01-01T00:24:36Z",
@@ -1295,17 +1331,18 @@
       "avatar": "https://avatars.githubusercontent.com/u/54183333?v=4",
       "homepage": "https://theia-ide.org/",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
-        "2027-01-01": 21867
+        "2027-01-01": 21867,
+        "2027-01-02": 21871
       }
     },
     "elementalsouls/Claude-BugHunter": {
-      "stars": 41462,
-      "forks": 3602,
+      "stars": 41518,
+      "forks": 3611,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T17:03:03Z",
+      "pushedAt": "2027-01-02T04:28:44Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
@@ -1331,15 +1368,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 41401,
-        "2027-01-01": 41462
+        "2027-01-01": 41462,
+        "2027-01-02": 41518
       }
     },
     "esengine/DeepSeek-Reasonix": {
-      "stars": 35794,
-      "forks": 2642,
+      "stars": 35791,
+      "forks": 2643,
       "language": "Go",
       "license": "MIT",
       "pushedAt": "2026-11-12T08:30:31Z",
@@ -1370,18 +1408,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/18465053?v=4",
       "homepage": "http://reasonix.io/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 35805,
-        "2027-01-01": 35794
+        "2027-01-01": 35794,
+        "2027-01-02": 35791
       }
     },
     "firecrawl/firecrawl": {
-      "stars": 228186,
-      "forks": 11915,
+      "stars": 228892,
+      "forks": 11953,
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "pushedAt": "2027-01-01T16:36:40Z",
+      "pushedAt": "2027-01-02T12:40:54Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -1410,15 +1449,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
       "homepage": "https://firecrawl.dev",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 227252,
-        "2027-01-01": 228186
+        "2027-01-01": 228186,
+        "2027-01-02": 228892
       }
     },
     "FlowiseAI/Flowise": {
-      "stars": 55633,
-      "forks": 25050,
+      "stars": 55636,
+      "forks": 25049,
       "language": "TypeScript",
       "license": null,
       "pushedAt": "2026-08-13T12:38:19Z",
@@ -1448,15 +1488,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/128289781?v=4",
       "homepage": "https://flowiseai.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 55636,
-        "2027-01-01": 55633
+        "2027-01-01": 55633,
+        "2027-01-02": 55636
       }
     },
     "Fosowl/agenticSeek": {
-      "stars": 27782,
-      "forks": 3143,
+      "stars": 27784,
+      "forks": 3144,
       "language": "Python",
       "license": "GPL-3.0",
       "pushedAt": "2026-12-24T13:58:39Z",
@@ -1477,15 +1518,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/49105846?v=4",
       "homepage": "http://agenticseek.tech",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 27781,
-        "2027-01-01": 27782
+        "2027-01-01": 27782,
+        "2027-01-02": 27784
       }
     },
     "Gathin23/cleanyourtv": {
-      "stars": 68099,
-      "forks": 9136,
+      "stars": 68307,
+      "forks": 9157,
       "language": "Python",
       "license": null,
       "pushedAt": "2026-12-29T14:22:15Z",
@@ -1515,15 +1557,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/94786511?v=4",
       "homepage": "https://cleanyour.tv",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 67932,
-        "2027-01-01": 68099
+        "2027-01-01": 68099,
+        "2027-01-02": 68307
       }
     },
     "github/awesome-copilot": {
-      "stars": 42613,
-      "forks": 5695,
+      "stars": 42631,
+      "forks": 5697,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2026-12-31T20:42:46Z",
@@ -1544,18 +1587,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
       "homepage": "https://awesome-copilot.github.com/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 42590,
-        "2027-01-01": 42613
+        "2027-01-01": 42613,
+        "2027-01-02": 42631
       }
     },
     "gitroomhq/postiz-app": {
-      "stars": 44987,
-      "forks": 8758,
+      "stars": 45029,
+      "forks": 8765,
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "pushedAt": "2027-01-01T10:05:43Z",
+      "pushedAt": "2027-01-02T08:48:21Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "📨 The ultimate agentic social media scheduling tool 🤖",
@@ -1579,15 +1623,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/128401275?v=4",
       "homepage": "https://postiz.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 44928,
-        "2027-01-01": 44987
+        "2027-01-01": 44987,
+        "2027-01-02": 45029
       }
     },
     "gogs/gogs": {
-      "stars": 48107,
-      "forks": 5086,
+      "stars": 48109,
+      "forks": 5085,
       "language": "Go",
       "license": "MIT",
       "pushedAt": "2027-01-01T14:09:52Z",
@@ -1614,15 +1659,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/6656686?v=4",
       "homepage": "https://gogs.io",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 48102,
-        "2027-01-01": 48107
+        "2027-01-01": 48107,
+        "2027-01-02": 48109
       }
     },
     "google/adk-python": {
-      "stars": 22908,
-      "forks": 4683,
+      "stars": 22921,
+      "forks": 4691,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-31T13:51:45Z",
@@ -1651,14 +1697,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
       "homepage": "https://google.github.io/adk-docs/",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
-        "2027-01-01": 22908
+        "2027-01-01": 22908,
+        "2027-01-02": 22921
       }
     },
     "google/elephant-goldfish-model": {
-      "stars": 28840,
-      "forks": 2175,
+      "stars": 28881,
+      "forks": 2180,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-30T17:39:02Z",
@@ -1687,15 +1734,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
       "homepage": "https://egm.dev",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 28791,
-        "2027-01-01": 28840
+        "2027-01-01": 28840,
+        "2027-01-02": 28881
       }
     },
     "googleworkspace/cli": {
-      "stars": 32990,
-      "forks": 2075,
+      "stars": 32994,
+      "forks": 2076,
       "language": "Rust",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-15T16:08:39Z",
@@ -1724,15 +1772,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/3708359?v=4",
       "homepage": "https://developers.google.com/workspace/guides/workspace-cli",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 32987,
-        "2027-01-01": 32990
+        "2027-01-01": 32990,
+        "2027-01-02": 32994
       }
     },
     "gsd-build/get-shit-done": {
-      "stars": 63977,
-      "forks": 5437,
+      "stars": 63974,
+      "forks": 5436,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2026-05-31T17:46:54Z",
@@ -1749,18 +1798,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/260490621?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 63979,
-        "2027-01-01": 63977
+        "2027-01-01": 63977,
+        "2027-01-02": 63974
       }
     },
     "harvard-edge/cs249r_book": {
-      "stars": 30865,
-      "forks": 3748,
+      "stars": 30869,
+      "forks": 3751,
       "language": "Python",
       "license": null,
-      "pushedAt": "2027-01-01T05:27:44Z",
+      "pushedAt": "2027-01-02T05:24:50Z",
       "defaultBranch": "dev",
       "archived": false,
       "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
@@ -1788,18 +1838,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/47722602?v=4",
       "homepage": "https://mlsysbook.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 30859,
-        "2027-01-01": 30865
+        "2027-01-01": 30865,
+        "2027-01-02": 30869
       }
     },
     "headroomlabs-ai/headroom": {
-      "stars": 82916,
-      "forks": 6607,
+      "stars": 82964,
+      "forks": 6618,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushedAt": "2027-01-01T18:14:32Z",
+      "pushedAt": "2027-01-02T05:25:19Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
@@ -1829,15 +1880,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/294291659?v=4",
       "homepage": "https://docs.headroomlabs.ai/docs",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 82857,
-        "2027-01-01": 82916
+        "2027-01-01": 82916,
+        "2027-01-02": 82964
       }
     },
     "herdrdev/herdr": {
-      "stars": 57125,
-      "forks": 4588,
+      "stars": 57181,
+      "forks": 4592,
       "language": "Rust",
       "license": "Apache-2.0",
       "pushedAt": "2027-01-01T09:53:28Z",
@@ -1868,18 +1920,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/309108654?v=4",
       "homepage": "https://herdr.dev",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 57063,
-        "2027-01-01": 57125
+        "2027-01-01": 57125,
+        "2027-01-02": 57181
       }
     },
     "hindsightai/hindsight": {
-      "stars": 78997,
-      "forks": 9576,
+      "stars": 79321,
+      "forks": 9618,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-31T21:23:56Z",
+      "pushedAt": "2027-01-01T20:54:51Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Hindsight: Agent Memory That Learns",
@@ -1893,18 +1946,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
       "homepage": "https://hindsight.ai/oss",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 77411,
-        "2027-01-01": 78997
+        "2027-01-01": 78997,
+        "2027-01-02": 79321
       }
     },
     "HKUDS/DeepTutor": {
-      "stars": 70249,
-      "forks": 8535,
+      "stars": 70326,
+      "forks": 8550,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushedAt": "2027-01-01T14:12:56Z",
+      "pushedAt": "2027-01-02T10:42:23Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
@@ -1923,18 +1977,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "homepage": "http://arxiv.org/abs/2604.26962",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 70159,
-        "2027-01-01": 70249
+        "2027-01-01": 70249,
+        "2027-01-02": 70326
       }
     },
     "HKUDS/nanobot": {
-      "stars": 51175,
-      "forks": 8885,
+      "stars": 51189,
+      "forks": 8890,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T18:05:34Z",
+      "pushedAt": "2027-01-02T12:23:04Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Your lightweight open-source personal agent.",
@@ -1964,18 +2019,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "homepage": "https://nanobot.wiki",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 51150,
-        "2027-01-01": 51175
+        "2027-01-01": 51175,
+        "2027-01-02": 51189
       }
     },
     "HKUDS/Vibe-Trading": {
-      "stars": 45144,
-      "forks": 7028,
+      "stars": 45213,
+      "forks": 7043,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T19:41:47Z",
+      "pushedAt": "2027-01-02T04:35:43Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
@@ -1995,15 +2051,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "homepage": "https://vibetrading.wiki/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 45080,
-        "2027-01-01": 45144
+        "2027-01-01": 45144,
+        "2027-01-02": 45213
       }
     },
     "huggingface/agents-course": {
-      "stars": 37570,
-      "forks": 2703,
+      "stars": 37615,
+      "forks": 2707,
       "language": "MDX",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-30T15:32:12Z",
@@ -2023,15 +2080,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 37520,
-        "2027-01-01": 37570
+        "2027-01-01": 37570,
+        "2027-01-02": 37615
       }
     },
     "hypit-ai/hypit": {
-      "stars": 33999,
-      "forks": 4077,
+      "stars": 34022,
+      "forks": 4079,
       "language": "TypeScript",
       "license": null,
       "pushedAt": "2026-12-31T21:01:47Z",
@@ -2064,15 +2122,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/274059971?v=4",
       "homepage": "https://hypit.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 33938,
-        "2027-01-01": 33999
+        "2027-01-01": 33999,
+        "2027-01-02": 34022
       }
     },
     "infiniflow/ragflow": {
-      "stars": 97521,
-      "forks": 11971,
+      "stars": 97559,
+      "forks": 11984,
       "language": "Go",
       "license": "Apache-2.0",
       "pushedAt": "2027-01-01T13:47:56Z",
@@ -2101,15 +2160,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/69962740?v=4",
       "homepage": "https://ragflow.io",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 97462,
-        "2027-01-01": 97521
+        "2027-01-01": 97521,
+        "2027-01-02": 97559
       }
     },
     "jeecgboot/JeecgBoot": {
-      "stars": 48944,
-      "forks": 16207,
+      "stars": 48945,
+      "forks": 16206,
       "language": "Java",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-02T12:09:14Z",
@@ -2142,15 +2202,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/86360035?v=4",
       "homepage": "https://jeecg.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 48941,
-        "2027-01-01": 48944
+        "2027-01-01": 48944,
+        "2027-01-02": 48945
       }
     },
     "JuneYaooo/rea-video": {
-      "stars": 23447,
-      "forks": 3238,
+      "stars": 23599,
+      "forks": 3263,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-30T15:29:52Z",
@@ -2181,14 +2242,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/60815510?v=4",
       "homepage": "https://www.reavideo.ai/",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
-        "2027-01-01": 23447
+        "2027-01-01": 23447,
+        "2027-01-02": 23599
       }
     },
     "K-Dense-AI/scientific-agent-skills": {
-      "stars": 62370,
-      "forks": 5427,
+      "stars": 62430,
+      "forks": 5434,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-28T09:16:40Z",
@@ -2218,15 +2280,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/238572432?v=4",
       "homepage": "https://arxiv.org/abs/2609.00065",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 62306,
-        "2027-01-01": 62370
+        "2027-01-01": 62370,
+        "2027-01-02": 62430
       }
     },
     "KKKKhazix/khazix-skills": {
-      "stars": 25029,
-      "forks": 2568,
+      "stars": 25048,
+      "forks": 2572,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-26T11:28:38Z",
@@ -2248,18 +2311,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/239590580?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 25007,
-        "2027-01-01": 25029
+        "2027-01-01": 25029,
+        "2027-01-02": 25048
       }
     },
     "koala73/worldmonitor": {
-      "stars": 96741,
-      "forks": 14826,
+      "stars": 96803,
+      "forks": 14835,
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "pushedAt": "2027-01-01T20:14:10Z",
+      "pushedAt": "2027-01-02T12:44:33Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
@@ -2282,14 +2346,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
       "homepage": "https://www.worldmonitor.app",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 96653,
-        "2027-01-01": 96741
+        "2027-01-01": 96741,
+        "2027-01-02": 96803
       }
     },
     "Kong/kong": {
-      "stars": 44599,
+      "stars": 44606,
       "forks": 5269,
       "language": "Lua",
       "license": "Apache-2.0",
@@ -2323,18 +2388,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/962416?v=4",
       "homepage": "https://konghq.com/install/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 44597,
-        "2027-01-01": 44599
+        "2027-01-01": 44599,
+        "2027-01-02": 44606
       }
     },
     "kortix-ai/CompanyOS": {
-      "stars": 21000,
+      "stars": 21004,
       "forks": 3484,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2027-01-01T20:12:41Z",
+      "pushedAt": "2027-01-02T12:13:20Z",
       "defaultBranch": "dev",
       "archived": false,
       "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
@@ -2364,17 +2430,18 @@
       "avatar": "https://avatars.githubusercontent.com/u/170767358?v=4",
       "homepage": "https://kortix.com",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
-        "2027-01-01": 21000
+        "2027-01-01": 21000,
+        "2027-01-02": 21004
       }
     },
     "langchain-ai/langchain": {
-      "stars": 151433,
-      "forks": 25429,
+      "stars": 151451,
+      "forks": 25431,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T09:08:41Z",
+      "pushedAt": "2027-01-02T08:08:57Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "The agent engineering platform.",
@@ -2404,15 +2471,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
       "homepage": "https://docs.langchain.com/langchain/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 151408,
-        "2027-01-01": 151433
+        "2027-01-01": 151433,
+        "2027-01-02": 151451
       }
     },
     "langgenius/dify": {
-      "stars": 164082,
-      "forks": 26090,
+      "stars": 164117,
+      "forks": 26103,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-31T09:52:14Z",
@@ -2443,15 +2511,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
       "homepage": "https://dify.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 164041,
-        "2027-01-01": 164082
+        "2027-01-01": 164082,
+        "2027-01-02": 164117
       }
     },
     "latent-spaces/brag": {
-      "stars": 25430,
-      "forks": 2015,
+      "stars": 25462,
+      "forks": 2019,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-21T20:56:53Z",
@@ -2470,15 +2539,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/292754346?v=4",
       "homepage": "https://latent-spaces.github.io/brag/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 25355,
-        "2027-01-01": 25430
+        "2027-01-01": 25430,
+        "2027-01-02": 25462
       }
     },
     "lemomo-ai/lemo-opuscar": {
-      "stars": 35090,
-      "forks": 4665,
+      "stars": 35268,
+      "forks": 4692,
       "language": "JavaScript",
       "license": null,
       "pushedAt": "2026-11-26T09:48:06Z",
@@ -2511,18 +2581,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
       "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 34903,
-        "2027-01-01": 35090
+        "2027-01-01": 35090,
+        "2027-01-02": 35268
       }
     },
     "LibreChat-AI/LibreChat": {
-      "stars": 48818,
-      "forks": 10059,
+      "stars": 48836,
+      "forks": 10068,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T20:16:15Z",
+      "pushedAt": "2027-01-02T12:43:56Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
@@ -2552,18 +2623,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/169401942?v=4",
       "homepage": "https://librechat.ai/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 48803,
-        "2027-01-01": 48818
+        "2027-01-01": 48818,
+        "2027-01-02": 48836
       }
     },
     "lobehub/lobehub": {
-      "stars": 87047,
-      "forks": 16519,
+      "stars": 87057,
+      "forks": 16521,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2027-01-01T19:12:51Z",
+      "pushedAt": "2027-01-02T12:42:40Z",
       "defaultBranch": "canary",
       "archived": false,
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
@@ -2583,15 +2655,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/131470832?v=4",
       "homepage": "https://lobehub.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 87036,
-        "2027-01-01": 87047
+        "2027-01-01": 87047,
+        "2027-01-02": 87057
       }
     },
     "luongnv89/claude-howto": {
-      "stars": 48211,
-      "forks": 5821,
+      "stars": 48220,
+      "forks": 5824,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-26T18:04:14Z",
@@ -2607,14 +2680,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/3288457?v=4",
       "homepage": "http://luongnv.com/claude-howto/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 48203,
-        "2027-01-01": 48211
+        "2027-01-01": 48211,
+        "2027-01-02": 48220
       }
     },
     "MemPalace/mempalace": {
-      "stars": 61247,
+      "stars": 61262,
       "forks": 7727,
       "language": "Python",
       "license": "MIT",
@@ -2634,18 +2708,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/275135684?v=4",
       "homepage": "http://mempalaceofficial.com/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 61227,
-        "2027-01-01": 61247
+        "2027-01-01": 61247,
+        "2027-01-02": 61262
       }
     },
     "Mintplex-Labs/anything-llm": {
-      "stars": 69879,
-      "forks": 7992,
+      "stars": 69899,
+      "forks": 8000,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T05:11:11Z",
+      "pushedAt": "2027-01-02T01:16:16Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
@@ -2670,18 +2745,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/134426827?v=4",
       "homepage": "https://anythingllm.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 69837,
-        "2027-01-01": 69879
+        "2027-01-01": 69879,
+        "2027-01-02": 69899
       }
     },
     "mksglu/context-mode": {
-      "stars": 45606,
-      "forks": 3000,
+      "stars": 45728,
+      "forks": 3009,
       "language": "JavaScript",
       "license": null,
-      "pushedAt": "2027-01-01T08:01:19Z",
+      "pushedAt": "2027-01-02T03:25:27Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
@@ -2711,18 +2787,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
       "homepage": "https://contextmode.ai/engine",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 45456,
-        "2027-01-01": 45606
+        "2027-01-01": 45606,
+        "2027-01-02": 45728
       }
     },
     "mudler/LocalAI": {
-      "stars": 51265,
-      "forks": 4769,
+      "stars": 51277,
+      "forks": 4773,
       "language": "Go",
       "license": "MIT",
-      "pushedAt": "2027-01-01T20:14:27Z",
+      "pushedAt": "2027-01-02T12:39:35Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
@@ -2749,18 +2826,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/2420543?v=4",
       "homepage": "https://localai.io",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 51253,
-        "2027-01-01": 51265
+        "2027-01-01": 51265,
+        "2027-01-02": 51277
       }
     },
     "n8n-io/n8n": {
-      "stars": 216236,
-      "forks": 62087,
+      "stars": 216286,
+      "forks": 62100,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2027-01-01T17:05:06Z",
+      "pushedAt": "2027-01-02T12:43:10Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
@@ -2790,15 +2868,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
       "homepage": "https://n8n.io",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 216143,
-        "2027-01-01": 216236
+        "2027-01-01": 216236,
+        "2027-01-02": 216286
       }
     },
     "nanocoai/nanoclaw": {
-      "stars": 31390,
-      "forks": 12519,
+      "stars": 31397,
+      "forks": 12517,
       "language": "TypeScript",
       "license": "MIT",
       "pushedAt": "2027-01-01T18:22:47Z",
@@ -2821,18 +2900,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/255066954?v=4",
       "homepage": "https://nanoclaw.dev",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 31386,
-        "2027-01-01": 31390
+        "2027-01-01": 31390,
+        "2027-01-02": 31397
       }
     },
     "netdata/netdata": {
-      "stars": 82096,
-      "forks": 6806,
+      "stars": 82107,
+      "forks": 6807,
       "language": "Go",
       "license": "GPL-3.0",
-      "pushedAt": "2027-01-01T20:16:33Z",
+      "pushedAt": "2027-01-02T12:10:19Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
@@ -2862,18 +2942,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
       "homepage": "https://www.netdata.cloud",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 82090,
-        "2027-01-01": 82096
+        "2027-01-01": 82096,
+        "2027-01-02": 82107
       }
     },
     "nexu-io/open-design": {
-      "stars": 114330,
-      "forks": 12752,
+      "stars": 114396,
+      "forks": 12759,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushedAt": "2027-01-01T18:42:52Z",
+      "pushedAt": "2027-01-02T12:05:48Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
@@ -2903,15 +2984,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
       "homepage": "https://open-design.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 114248,
-        "2027-01-01": 114330
+        "2027-01-01": 114330,
+        "2027-01-02": 114396
       }
     },
     "NirDiamant/agents-towards-production": {
-      "stars": 22222,
-      "forks": 2913,
+      "stars": 22225,
+      "forks": 2912,
       "language": "Jupyter Notebook",
       "license": null,
       "pushedAt": "2026-11-15T15:18:58Z",
@@ -2943,14 +3025,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/28316913?v=4",
       "homepage": "https://diamant-ai.com",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
-        "2027-01-01": 22222
+        "2027-01-01": 22222,
+        "2027-01-02": 22225
       }
     },
     "NirDiamant/GenAI_Agents": {
-      "stars": 25462,
-      "forks": 4242,
+      "stars": 25471,
+      "forks": 4243,
       "language": "Jupyter Notebook",
       "license": null,
       "pushedAt": "2026-11-24T09:20:28Z",
@@ -2982,18 +3065,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/28316913?v=4",
       "homepage": "https://diamant-ai.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 25456,
-        "2027-01-01": 25462
+        "2027-01-01": 25462,
+        "2027-01-02": 25471
       }
     },
     "nocobase/nocobase": {
-      "stars": 25513,
+      "stars": 25519,
       "forks": 3025,
       "language": "TypeScript",
       "license": null,
-      "pushedAt": "2027-01-01T16:23:35Z",
+      "pushedAt": "2027-01-02T12:27:00Z",
       "defaultBranch": "v3",
       "archived": false,
       "description": "NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
@@ -3023,18 +3107,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/66196787?v=4",
       "homepage": "https://www.nocobase.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 25500,
-        "2027-01-01": 25513
+        "2027-01-01": 25513,
+        "2027-01-02": 25519
       }
     },
     "NousResearch/hermes-agent": {
-      "stars": 278758,
-      "forks": 64115,
+      "stars": 278947,
+      "forks": 64212,
       "language": "Python",
       "license": null,
-      "pushedAt": "2027-01-01T20:17:59Z",
+      "pushedAt": "2027-01-02T12:36:53Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "The agent that grows with you",
@@ -3057,18 +3142,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
       "homepage": "https://hermesagent.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 278555,
-        "2027-01-01": 278758
+        "2027-01-01": 278758,
+        "2027-01-02": 278947
       }
     },
     "open-webui/open-webui": {
-      "stars": 162672,
-      "forks": 23558,
+      "stars": 162731,
+      "forks": 23560,
       "language": "Svelte",
       "license": null,
-      "pushedAt": "2027-01-01T18:25:49Z",
+      "pushedAt": "2027-01-02T05:18:59Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
@@ -3093,15 +3179,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/158137808?v=4",
       "homepage": "https://openwebui.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 162613,
-        "2027-01-01": 162672
+        "2027-01-01": 162672,
+        "2027-01-02": 162731
       }
     },
     "openinterpreter/openinterpreter": {
-      "stars": 69180,
-      "forks": 5961,
+      "stars": 69187,
+      "forks": 5963,
       "language": "Rust",
       "license": "Apache-2.0",
       "pushedAt": "2027-01-01T19:13:29Z",
@@ -3121,15 +3208,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/163192481?v=4",
       "homepage": "https://www.openinterpreter.com/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 69173,
-        "2027-01-01": 69180
+        "2027-01-01": 69180,
+        "2027-01-02": 69187
       }
     },
     "OpenMontageInc/OpenMontage": {
-      "stars": 92506,
-      "forks": 12675,
+      "stars": 92642,
+      "forks": 12707,
       "language": "Python",
       "license": "AGPL-3.0",
       "pushedAt": "2026-12-28T19:48:41Z",
@@ -3161,15 +3249,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/332268629?v=4",
       "homepage": "https://openmontage.video/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 92253,
-        "2027-01-01": 92506
+        "2027-01-01": 92506,
+        "2027-01-02": 92642
       }
     },
     "Panniantong/Agent-Reach": {
-      "stars": 132141,
-      "forks": 11865,
+      "stars": 132459,
+      "forks": 11898,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-28T09:25:09Z",
@@ -3199,18 +3288,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/73925474?v=4",
       "homepage": "https://agent-reach.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 131738,
-        "2027-01-01": 132141
+        "2027-01-01": 132141,
+        "2027-01-02": 132459
       }
     },
     "pascalorg/editor": {
-      "stars": 27167,
-      "forks": 3411,
+      "stars": 27183,
+      "forks": 3410,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T19:59:11Z",
+      "pushedAt": "2027-01-02T05:53:15Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
@@ -3240,18 +3330,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/214160140?v=4",
       "homepage": "https://editor.pascal.app",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 27143,
-        "2027-01-01": 27167
+        "2027-01-01": 27167,
+        "2027-01-02": 27183
       }
     },
     "pingdotgg/t3code": {
-      "stars": 120351,
-      "forks": 19507,
+      "stars": 121014,
+      "forks": 19595,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T20:20:15Z",
+      "pushedAt": "2027-01-02T12:45:34Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
@@ -3269,18 +3360,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
       "homepage": "https://t3.codes",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 119412,
-        "2027-01-01": 120351
+        "2027-01-01": 120351,
+        "2027-01-02": 121014
       }
     },
     "QwenLM/qwen-code": {
-      "stars": 31759,
-      "forks": 3709,
+      "stars": 31776,
+      "forks": 3712,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushedAt": "2027-01-01T19:41:34Z",
+      "pushedAt": "2027-01-02T12:47:08Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
@@ -3302,14 +3394,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/141221163?v=4",
       "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 31736,
-        "2027-01-01": 31759
+        "2027-01-01": 31759,
+        "2027-01-02": 31776
       }
     },
     "reactive-resume/reactive-resume": {
-      "stars": 47111,
+      "stars": 47116,
       "forks": 5095,
       "language": "TypeScript",
       "license": "MIT",
@@ -3333,15 +3426,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
       "homepage": "https://rxresu.me",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 47100,
-        "2027-01-01": 47111
+        "2027-01-01": 47111,
+        "2027-01-02": 47116
       }
     },
     "rohitg00/ai-engineering-from-scratch": {
-      "stars": 84832,
-      "forks": 15356,
+      "stars": 84867,
+      "forks": 15369,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-31T15:00:32Z",
@@ -3374,18 +3468,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/48523873?v=4",
       "homepage": "https://aiengineeringfromscratch.com",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 84790,
-        "2027-01-01": 84832
+        "2027-01-01": 84832,
+        "2027-01-02": 84867
       }
     },
     "router-for-me/CLIProxyAPI": {
-      "stars": 61622,
-      "forks": 9426,
+      "stars": 61670,
+      "forks": 9434,
       "language": "Go",
       "license": "MIT",
-      "pushedAt": "2027-01-01T15:53:17Z",
+      "pushedAt": "2027-01-02T10:46:31Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
@@ -3403,18 +3498,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/233033915?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 61577,
-        "2027-01-01": 61622
+        "2027-01-01": 61622,
+        "2027-01-02": 61670
       }
     },
     "rtk-ai/rtk": {
-      "stars": 92108,
-      "forks": 5993,
+      "stars": 92265,
+      "forks": 6006,
       "language": "Rust",
       "license": "Apache-2.0",
-      "pushedAt": "2027-01-01T20:11:26Z",
+      "pushedAt": "2027-01-02T12:34:14Z",
       "defaultBranch": "develop",
       "archived": false,
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
@@ -3437,18 +3533,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/258253854?v=4",
       "homepage": "https://www.rtk-ai.app",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 91993,
-        "2027-01-01": 92108
+        "2027-01-01": 92108,
+        "2027-01-02": 92265
       }
     },
     "ruvnet/ruflo": {
-      "stars": 85938,
-      "forks": 10095,
+      "stars": 85995,
+      "forks": 10101,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2027-01-01T20:16:35Z",
+      "pushedAt": "2027-01-02T12:34:42Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
@@ -3478,18 +3575,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/2934394?v=4",
       "homepage": "https://cognitum.one/ruPro",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 85842,
-        "2027-01-01": 85938
+        "2027-01-01": 85938,
+        "2027-01-02": 85995
       }
     },
     "ruvnet/RuView": {
-      "stars": 111053,
-      "forks": 14279,
+      "stars": 111107,
+      "forks": 14275,
       "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2027-01-01T18:10:33Z",
+      "pushedAt": "2027-01-02T12:11:41Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
@@ -3518,15 +3616,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/2934394?v=4",
       "homepage": "https://cognitum.one",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 110991,
-        "2027-01-01": 111053
+        "2027-01-01": 111053,
+        "2027-01-02": 111107
       }
     },
     "sansan0/TrendRadar": {
-      "stars": 65307,
-      "forks": 25076,
+      "stars": 65373,
+      "forks": 25092,
       "language": "TypeScript",
       "license": "GPL-3.0",
       "pushedAt": "2026-12-26T12:41:40Z",
@@ -3559,21 +3658,22 @@
       "avatar": "https://avatars.githubusercontent.com/u/77180927?v=4",
       "homepage": "https://trendradar.sandev.cc/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 65117,
-        "2027-01-01": 65307
+        "2027-01-01": 65307,
+        "2027-01-02": 65373
       }
     },
     "sickn33/agentic-awesome-skills": {
-      "stars": 56246,
-      "forks": 8073,
+      "stars": 56297,
+      "forks": 8087,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T19:43:21Z",
+      "pushedAt": "2027-01-02T09:43:18Z",
       "defaultBranch": "main",
       "archived": false,
-      "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "topics": [
         "agent-skills",
         "agentic-skills",
@@ -3600,18 +3700,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/184072420?v=4",
       "homepage": "https://aaskills.tech/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 56147,
-        "2027-01-01": 56246
+        "2027-01-01": 56246,
+        "2027-01-02": 56297
       }
     },
     "Significant-Gravitas/AutoGPT": {
-      "stars": 188879,
-      "forks": 45743,
+      "stars": 188883,
+      "forks": 45741,
       "language": "Python",
       "license": null,
-      "pushedAt": "2027-01-01T20:16:28Z",
+      "pushedAt": "2027-01-02T10:02:24Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
@@ -3641,18 +3742,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/130738209?v=4",
       "homepage": "https://agpt.co",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 188853,
-        "2027-01-01": 188879
+        "2027-01-01": 188879,
+        "2027-01-02": 188883
       }
     },
     "siyuan-note/siyuan": {
-      "stars": 47939,
-      "forks": 3204,
+      "stars": 47944,
+      "forks": 3205,
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "pushedAt": "2027-01-01T15:16:18Z",
+      "pushedAt": "2027-01-02T12:22:54Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
@@ -3672,15 +3774,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/70468694?v=4",
       "homepage": "https://b3log.org/siyuan",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 47923,
-        "2027-01-01": 47939
+        "2027-01-01": 47939,
+        "2027-01-02": 47944
       }
     },
     "Snailclimb/JavaGuide": {
-      "stars": 160159,
-      "forks": 46020,
+      "stars": 160167,
+      "forks": 46021,
       "language": "JavaScript",
       "license": "Apache-2.0",
       "pushedAt": "2027-01-01T10:20:45Z",
@@ -3706,14 +3809,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/29880145?v=4",
       "homepage": "https://javaguide.cn",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 160131,
-        "2027-01-01": 160159
+        "2027-01-01": 160159,
+        "2027-01-02": 160167
       }
     },
     "thedaviddias/Front-End-Checklist": {
-      "stars": 75128,
+      "stars": 75136,
       "forks": 6774,
       "language": "MDX",
       "license": "MIT",
@@ -3742,14 +3846,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/237229?v=4",
       "homepage": "https://frontendchecklist.io",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 75123,
-        "2027-01-01": 75128
+        "2027-01-01": 75128,
+        "2027-01-02": 75136
       }
     },
     "titanwings/distilly": {
-      "stars": 27570,
+      "stars": 27587,
       "forks": 2339,
       "language": "Python",
       "license": "MIT",
@@ -3782,15 +3887,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/85022018?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 27560,
-        "2027-01-01": 27570
+        "2027-01-01": 27570,
+        "2027-01-02": 27587
       }
     },
     "topoteretes/cognee": {
-      "stars": 34355,
-      "forks": 3679,
+      "stars": 34363,
+      "forks": 3681,
       "language": "Python",
       "license": "Apache-2.0",
       "pushedAt": "2027-01-01T14:26:54Z",
@@ -3822,18 +3928,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/125468716?v=4",
       "homepage": "https://www.cognee.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 34347,
-        "2027-01-01": 34355
+        "2027-01-01": 34355,
+        "2027-01-02": 34363
       }
     },
     "tt-a1i/archify": {
-      "stars": 116734,
-      "forks": 8011,
+      "stars": 117062,
+      "forks": 8037,
       "language": "JavaScript",
       "license": "Apache-2.0",
-      "pushedAt": "2027-01-01T13:43:56Z",
+      "pushedAt": "2027-01-02T12:04:27Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
@@ -3863,14 +3970,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
       "homepage": "https://archify.si",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 116269,
-        "2027-01-01": 116734
+        "2027-01-01": 116734,
+        "2027-01-02": 117062
       }
     },
     "unclecode/crawl4ai": {
-      "stars": 89689,
+      "stars": 89714,
       "forks": 9478,
       "language": "Python",
       "license": "Apache-2.0",
@@ -3900,18 +4008,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/12494079?v=4",
       "homepage": "https://crawl4ai.com/signin/?ref=github-about",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 89639,
-        "2027-01-01": 89689
+        "2027-01-01": 89689,
+        "2027-01-02": 89714
       }
     },
     "VectifyAI/PageIndex": {
-      "stars": 41446,
-      "forks": 3569,
+      "stars": 41452,
+      "forks": 3572,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-31T14:41:51Z",
+      "pushedAt": "2027-01-02T00:41:04Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
@@ -3933,15 +4042,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/133959746?v=4",
       "homepage": "https://pageindex.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 41445,
-        "2027-01-01": 41446
+        "2027-01-01": 41446,
+        "2027-01-02": 41452
       }
     },
     "Vincentwei1021/video-shotcraft": {
-      "stars": 30266,
-      "forks": 2792,
+      "stars": 30361,
+      "forks": 2805,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-29T12:47:54Z",
@@ -3968,15 +4078,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/18239147?v=4",
       "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 30147,
-        "2027-01-01": 30266
+        "2027-01-01": 30266,
+        "2027-01-02": 30361
       }
     },
     "virgiliojr94/book-to-skill": {
-      "stars": 41472,
-      "forks": 4463,
+      "stars": 41507,
+      "forks": 4467,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2027-01-01T02:45:54Z",
@@ -4002,15 +4113,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/23645449?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 41423,
-        "2027-01-01": 41472
+        "2027-01-01": 41472,
+        "2027-01-02": 41507
       }
     },
     "VoltAgent/awesome-openclaw-skills": {
-      "stars": 54558,
-      "forks": 5125,
+      "stars": 54563,
+      "forks": 5126,
       "language": null,
       "license": "MIT",
       "pushedAt": "2026-12-31T11:28:21Z",
@@ -4035,15 +4147,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
       "homepage": "https://clawskills.sh/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 54549,
-        "2027-01-01": 54558
+        "2027-01-01": 54558,
+        "2027-01-02": 54563
       }
     },
     "walidboulanouar/freefall": {
-      "stars": 48693,
-      "forks": 7909,
+      "stars": 49061,
+      "forks": 7947,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-12-30T17:25:09Z",
@@ -4074,14 +4187,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/72222865?v=4",
       "homepage": "freefall.run",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 48238,
-        "2027-01-01": 48693
+        "2027-01-01": 48693,
+        "2027-01-02": 49061
       }
     },
     "walkinglabs/learn-harness-engineering": {
-      "stars": 27721,
+      "stars": 27733,
       "forks": 3196,
       "language": "TypeScript",
       "license": "MIT",
@@ -4107,18 +4221,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/271878417?v=4",
       "homepage": "https://walkinglabs.github.io/learn-harness-engineering/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 27709,
-        "2027-01-01": 27721
+        "2027-01-01": 27721,
+        "2027-01-02": 27733
       }
     },
     "Wei-Shaw/sub2api": {
-      "stars": 48464,
-      "forks": 10596,
+      "stars": 48476,
+      "forks": 10600,
       "language": "Go",
       "license": "LGPL-3.0",
-      "pushedAt": "2027-01-01T15:33:01Z",
+      "pushedAt": "2027-01-02T09:12:50Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
@@ -4137,18 +4252,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/26101719?v=4",
       "homepage": null,
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 48443,
-        "2027-01-01": 48464
+        "2027-01-01": 48464,
+        "2027-01-02": 48476
       }
     },
     "yetone/magpie": {
-      "stars": 54217,
-      "forks": 5205,
+      "stars": 54329,
+      "forks": 5214,
       "language": "Go",
       "license": "MIT",
-      "pushedAt": "2027-01-01T20:16:37Z",
+      "pushedAt": "2027-01-02T12:47:09Z",
       "defaultBranch": "main",
       "archived": false,
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
@@ -4173,15 +4289,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
       "homepage": "https://usemagpie.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 54017,
-        "2027-01-01": 54217
+        "2027-01-01": 54217,
+        "2027-01-02": 54329
       }
     },
     "yikart/AiToEarn": {
-      "stars": 31496,
-      "forks": 5462,
+      "stars": 31517,
+      "forks": 5470,
       "language": "TypeScript",
       "license": "MIT",
       "pushedAt": "2026-12-31T06:30:43Z",
@@ -4210,18 +4327,19 @@
       "avatar": "https://avatars.githubusercontent.com/u/194770693?v=4",
       "homepage": "https://aitoearn.ai/",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 31463,
-        "2027-01-01": 31496
+        "2027-01-01": 31496,
+        "2027-01-02": 31517
       }
     },
     "zhayujie/CowAgent": {
-      "stars": 48669,
-      "forks": 10556,
+      "stars": 48694,
+      "forks": 10565,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T16:00:25Z",
+      "pushedAt": "2027-01-02T10:47:45Z",
       "defaultBranch": "master",
       "archived": false,
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
@@ -4248,15 +4366,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/26161723?v=4",
       "homepage": "https://cowagent.ai",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 48639,
-        "2027-01-01": 48669
+        "2027-01-01": 48669,
+        "2027-01-02": 48694
       }
     },
     "ZhuLinsen/daily_stock_analysis": {
-      "stars": 79291,
-      "forks": 60605,
+      "stars": 79332,
+      "forks": 60639,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2027-01-01T13:09:12Z",
@@ -4284,10 +4403,11 @@
       "avatar": "https://avatars.githubusercontent.com/u/42829555?v=4",
       "homepage": "https://dsa.zhulinsen.tech",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": {
         "2026-12-31": 79218,
-        "2027-01-01": 79291
+        "2027-01-01": 79291,
+        "2027-01-02": 79332
       }
     }
   }
